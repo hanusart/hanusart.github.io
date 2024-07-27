@@ -24,7 +24,7 @@ export default function RootLayout({
         <Intro />
         <TopBar />
         <NavBar />
-        <center>{children}</center>
+        {children}
       </body>
     </html>
   );

@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 export default function Home() {
   return (
-    <main className="flex flex-col items-center justify-between w-full text-thispurple">
+    <div className="flex flex-col items-center w-full text-thispurple">
       <div className="bg-navbarpink w-full rounded-2xl flex px-10 py-20 max-w-screen-xl mt-10">
         <div className="flex flex-col text-right justify-between">
           <div>
@@ -29,9 +29,9 @@ export default function Home() {
           alt=""
         />
       </div>
-      <div className="w-full mt-20 max-w-screen-xl">
+      <div className="w-full mt-20 max-w-screen-xl flex flex-col items-center text-center">
         <div className="text-[48px]">معرفی کلاس های هانوس</div>
-        <div className="text-[20px] w-[627px] mt-5">
+        <div className="text-[20px] w-[627px] mt-5 ">
           لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده
           از طراحان گرافیک است. 
         </div>
@@ -54,9 +54,9 @@ export default function Home() {
           />
         </div>
       </div>
-      <div className="bg-thislightgreen text-thisdarkgreen mt-20 w-full h-[720px]">
+      <div className="bg-thislightgreen text-thisdarkgreen mt-20 w-full h-[720px] flex flex-col items-center">
         <div className="text-[48px] mt-20">آشنایی با اساتید هانوس</div>
-        <div className="text-[20px] w-[627px] mt-5">
+        <div className="text-[20px] w-[627px] mt-5 text-center">
           لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده
           از طراحان گرافیک است. 
         </div>
@@ -122,7 +122,48 @@ export default function Home() {
           text="زیر نظر مشاورین و اساتید برتر"
         />
       </div>
-    </main>
+      <div className="w-full mt-20 max-w-screen-xl flex flex-col items-center">
+        <div className="text-[48px]">آشنایی با گروه مشاورین هانوس</div>
+        <div className="text-[20px] w-[627px] mt-5">
+          لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده
+          از طراحان گرافیک است.
+        </div>
+        <div className="flex justify-between w-full">
+          <Moshaver
+            name="نادر امیرخانی"
+            field="کارشناس نقاشی"
+            imgsrc="/pictures/moshavers/nader.png"
+            university="دانشگاه هنر اصفهان"
+            resumeLink=""
+            color='#BEE1FFCC'
+          />
+          <Moshaver
+            name="کوثر کریمی"
+            field="کارشناس نقاشی"
+            imgsrc="/pictures/moshavers/kosar.png"
+            university="دانشگاه الزهرا"
+            resumeLink=""
+            color="#E6C3FFCC"
+          />
+          <Moshaver
+            name="پرنیا محمد زاده"
+            field="کارشناس نقاشی"
+            imgsrc="/pictures/moshavers/parnia.png"
+            university="دانشگاه تهران"
+            resumeLink=""
+            color="#FFCADBCC"
+          />
+          <Moshaver
+            name="زهرا بهاری"
+            field="کارشناس نقاشی"
+            imgsrc="/pictures/moshavers/zahra.png"
+            university="دانشگاه تهران"
+            resumeLink=""
+            color="#D3ECA3CC"
+          />
+        </div>
+      </div>
+    </div>
   );
 }
 function Classes({ text, imgsrc }: { text: string; imgsrc: string }) {
@@ -150,7 +191,7 @@ function Teachers({
   imgsrc: string;
 }) {
   return (
-    <div className="text-thisdarkgreen bg-thislightgreen hover:bg-thisgreen rounded-full overflow-clip group w-[260px] h-[340px] hover:h-fit">
+    <div className="flex flex-col items-center text-thisdarkgreen bg-thislightgreen hover:bg-thisgreen rounded-full overflow-clip group w-[260px] h-[340px] hover:h-fit">
       <div className="text-[30px] mt-10 font-black">{name}</div>
       <div className="text-[20px] group-hover:mb-3 font-semibold opacity-50">
         {field}
@@ -175,6 +216,44 @@ function Property({ text, imgsrc }: { text: string; imgsrc: string }) {
     <div className="flex gap-6 items-center">
       <Image src={imgsrc} width={112} height={100} alt="" />
       <div className="text-right w-[160px] text-[25px]">{text}</div>
+    </div>
+  );
+}
+function Moshaver({
+  name,
+  imgsrc,
+  university,
+  field,
+  resumeLink,
+  color,
+}: {
+  name: string;
+  imgsrc: string;
+  university: string;
+  field: string;
+  resumeLink: string;
+  color: string;
+}) {
+  return (
+    <div>
+      <Image
+        className={`rounded-full bg-[${color}]`}
+        src={imgsrc}
+        height={225}
+        width={225}
+        alt=""
+      />
+      <div className="flex flex-col justify-end">
+        <div className="text-[20px] font-black">{name}</div>
+        <div className="text-[16px] opacity-50">{university}</div>
+        <div className="text-[16px] opacity-50">{field}</div>
+        <Link
+          className="text-[14px] px-5 py-2 bg-[#D18BFF59] rounded-full w-fit"
+          href={resumeLink}
+        >
+          مشاهده رزومه مشاور
+        </Link>
+      </div>
     </div>
   );
 }
