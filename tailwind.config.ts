@@ -21,7 +21,8 @@ const config: Config = {
         navbarpink: "rgba(255, 242, 247, 1)",
         thislightgreen: "rgba(250, 255, 240, 1)",
         thisgreen: "rgba(217, 255, 142, 0.5)",
-        thisdarkgreen: "rgba(53, 92, 70, 1)"
+        thisdarkgreen: "rgba(53, 92, 70, 1)",
+        thislightblue: "rgba(125, 190, 255, 0.1)",
       },
     },
   },

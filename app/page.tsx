@@ -54,9 +54,8 @@ export default function Home() {
           />
         </div>
       </div>
-
-      <div className="bg-thislightgreen text-thisdarkgreen mt-20 w-full">
-        <div className="text-[48px] mt-10">آشنایی با اساتید هانوس</div>
+      <div className="bg-thislightgreen text-thisdarkgreen mt-20 w-full h-[720px]">
+        <div className="text-[48px] mt-20">آشنایی با اساتید هانوس</div>
         <div className="text-[20px] w-[627px] mt-5">
           لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده
           از طراحان گرافیک است. 
@@ -92,6 +91,37 @@ export default function Home() {
           />
         </div>
       </div>
+      <div className="flex w-full mt-20 max-w-screen-xl bg-thislightblue px-10 py-20 rounded-2xl align-middle justify-around">
+        <Image src={"/computerworker.png"} height={289} width={359} alt="" />
+        <div className="flex flex-col w-[512px] justify-between">
+          <div className="text-[30px] text-right">
+            لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
+            استفاده از طراحان گرافیک است.
+          </div>
+          <div className="flex text-[30px] gap-5">
+            <button className="bg-thispurple px-6 rounded-2xl w-[175px] text-thispink h-[80px]">
+              ثبت‌نام
+            </button>
+            <button className="border px-6 border-thispurple rounded-2xl w-[175px] h-[80px]">
+              درباره ما
+            </button>
+          </div>
+        </div>
+      </div>
+      <div className="bg-[#D18BFF59] flex w-full max-w-screen-xl justify-around mt-20 rounded-full py-10">
+        <Property
+          imgsrc="/pictures/property/check.svg"
+          text="تایید شده توسط وزارت علوم"
+        />
+        <Property
+          imgsrc="/pictures/property/graduate.svg"
+          text="۵۰۰+ هنرجو موفق هانوسی"
+        />
+        <Property
+          imgsrc="/pictures/property/laptop.svg"
+          text="زیر نظر مشاورین و اساتید برتر"
+        />
+      </div>
     </main>
   );
 }
@@ -120,14 +150,31 @@ function Teachers({
   imgsrc: string;
 }) {
   return (
-    <div className="text-thisdarkgreen bg-thislightgreen hover:bg-thisgreen rounded-full overflow-clip group">
+    <div className="text-thisdarkgreen bg-thislightgreen hover:bg-thisgreen rounded-full overflow-clip group w-[260px] h-[340px] hover:h-fit">
       <div className="text-[30px] mt-10 font-black">{name}</div>
-      <div className="text-[20px] group-hover:mb-3 font-semibold opacity-50">{field}</div>
-      <div className="text-[16px] h-0 overflow-hidden opacity-50 group-hover:h-fit group-hover:mb-5">{job}</div>
-      <Link className="hidden group-hover:inline border border-thisdarkgreen px-5 py-1 text-[16px] rounded-full font-bold" href={resumeLink}>رزومه استاد</Link>
-      <div>
-        <Image src={imgsrc} height={250} width={250} alt=""/>
+      <div className="text-[20px] group-hover:mb-3 font-semibold opacity-50">
+        {field}
       </div>
+      <div className="text-[16px] h-0 overflow-hidden opacity-50 group-hover:h-fit group-hover:mb-5">
+        {job}
+      </div>
+      <Link
+        className="hidden group-hover:inline border border-thisdarkgreen px-5 py-1 text-[16px] rounded-full font-bold"
+        href={resumeLink}
+      >
+        رزومه استاد
+      </Link>
+      <div>
+        <Image src={imgsrc} height={230} width={230} alt="" />
+      </div>
+    </div>
+  );
+}
+function Property({ text, imgsrc }: { text: string; imgsrc: string }) {
+  return (
+    <div className="flex gap-6 items-center">
+      <Image src={imgsrc} width={112} height={100} alt="" />
+      <div className="text-right w-[160px] text-[25px]">{text}</div>
     </div>
   );
 }
