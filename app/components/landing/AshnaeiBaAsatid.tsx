@@ -56,7 +56,7 @@ function Teachers({
     imgsrc: string;
   }) {
     return (
-      <div className="flex flex-col items-center text-thisdarkgreen bg-thislightgreen hover:bg-thisgreen rounded-full overflow-clip group w-[260px] h-[340px] hover:h-fit">
+      <div className="flex flex-col items-center text-thisdarkgreen bg-thislightgreen hover:bg-thisgreen rounded-full overflow-clip group w-[260px] h-[352px] hover:h-fit justify-between">
         <div className="text-[30px] mt-10 font-black">{name}</div>
         <div className="text-[20px] group-hover:mb-3 font-semibold opacity-50">
           {field}
