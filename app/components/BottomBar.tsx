@@ -1,0 +1,73 @@
+import Image from "next/image";
+import Link from "next/link";
+export default function BottomBar() {
+  return (
+    <div className="bg-[#FFE9E940] text-thispurple mt-20">
+      <div className="flex justify-around py-20 items-center">
+        <div className="w-[460px]">
+          <div className="flex text-[20px] items-center gap-4 mb-6">
+            <Image src={"/logo.png"} height={1} width={50} alt="" />
+            <div>گروه کنکور هنر هانوس</div>
+          </div>
+          <div className="text-thislightpurple">
+            لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
+            استفاده از طراحان گرافیک است. چاپگرها و متون بلکه روزنامه و مجله در
+            ستون
+          </div>
+        </div>
+        <div className="flex w-[300px] gap-20">
+          <div>
+            <LinkItems text="کنکور هنر" link="" />
+            <LinkItems text="آزمون عملی" link="" />
+            <LinkItems text="کلاس‌های ما" link="" />
+            <LinkItems text="اساتید" link="" />
+            <LinkItems text="مشاورین" link="" />
+          </div>
+          <div>
+            <LinkItems text="رتبه های برتر" link="" />
+            <LinkItems text="بلاگ" link="" />
+            <LinkItems text="فروشگاه" link="" />
+            <LinkItems text="درباره ما" link="" />
+            <LinkItems text="تماس با ما" link="" />
+          </div>
+        </div>
+        <div className="h-32 w-32 bg-thislightpurple rounded-lg"></div>
+      </div>
+      <div className="flex justify-center gap-7">
+        <Link
+          href={""}
+          className="h-[60px] w-[60px] bg-[#4719591A] flex justify-center rounded-xl"
+        >
+          <Image src={"/envelope.svg"} height={1} width={30} alt="" />
+        </Link>
+        <Link
+          href={""}
+          className="h-[60px] w-[60px] bg-[#471959BF] flex justify-center rounded-xl"
+        >
+          <Image src={"/instagram.svg"} height={1} width={30} alt="" />
+        </Link>
+        <Link
+          href={""}
+          className="h-[60px] w-[60px] bg-[#4719591A] flex justify-center rounded-xl items-center"
+        >
+          <Image src={"/telegram.svg"} height={1} width={30} alt="" />
+        </Link>
+      </div>
+      <div className="flex flex-col items-center gap-y-3 py-10">
+        <div>شماره تماس: ۰۹۳۳۴۵۹۷۲۹۷</div>
+        <div>Email: Hanus1398@gmail.com</div>
+      </div>
+    </div>
+  );
+}
+function LinkItems({ text, link }: { text: string; link: string }) {
+  return (
+    <Link
+      href={link}
+      className="flex items-center gap-2 text-[20px] text-thislightpurple hover:text-thispurple mb-2"
+    >
+      <div className="w-1.5 h-1.5 rounded-full bg-thispurple"></div>
+      {text}
+    </Link>
+  );
+}

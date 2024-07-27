@@ -5,6 +5,7 @@ import "./globals.css";
 import Intro from "./components/Intro";
 import TopBar from "./components/TopBar";
 import NavBar from "./components/NavBar";
+import BottomBar from "./components/BottomBar";
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -25,6 +26,7 @@ export default function RootLayout({
         <TopBar />
         <NavBar />
         {children}
+        <BottomBar/>
       </body>
     </html>
   );
