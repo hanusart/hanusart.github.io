@@ -1,0 +1,47 @@
+"use client";
+import Image from "next/image";
+import { usePathname } from "next/navigation";
+import clsx from "clsx";
+import Link from "next/link";
+
+export default function NavBar() {
+  return (
+    <div className="bg-navbarpink text-thispurple text-[15px] flex justify-center h-[76px]">
+      <div className="flex text-thispurple gap-6 w-full max-w-screen-xl align-middle px-10 justify-between">
+        <NavItems where="/" text={"خانه"} />
+        <NavCat text={"کنکور هنر"} />
+        <NavCat text={"آزمون عملی"} />
+        <NavCat text={"کلاس‌های ما"} />
+        <NavCat text={"مشاوره و برنامه‌ریزی"} />
+        <NavItems where="/ranks" text={"رتبه‌های برتر"} />
+        <NavItems where="/blog" text={"بلاگ"} />
+        <NavItems where="/store" text={"فروشگاه"} />
+        <NavItems where="/about" text={"درباره ما"} />
+        <NavItems where="/contact" text={"تماس با ما"} />
+      </div>
+    </div>
+  );
+}
+
+function NavItems({ text, where }: { text: string; where: string }) {
+  const pathName = usePathname();
+  return (
+    <Link
+      href={where}
+      className={clsx(
+        "flex items-center hover:border-b-2 cursor-pointer border-thispurple align-middle text-thislightpurple hover:text-thispurple",
+        {"text-thispurple border-b-2": pathName == where }
+      )}
+    >
+      <span>{text}</span>
+    </Link>
+  );
+}
+function NavCat({ text }: { text: string }) {
+  return (
+    <div className="flex items-center cursor-pointer gap-2 text-thislightpurple hover:text-thispurple">
+      <span>{text}</span>
+      <Image src={"/arrow.svg"} height={6} width={10} alt="" />
+    </div>
+  );
+}

@@ -2,6 +2,10 @@ import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
 
+import Intro from "./components/Intro";
+import TopBar from "./components/TopBar";
+import NavBar from "./components/NavBar";
+
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
@@ -15,8 +19,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body className={inter.className}>{children}</body>
+    <html lang="en" dir="rtl">
+      <body className={inter.className}>
+        <Intro />
+        <TopBar />
+        <NavBar />
+        <center>{children}</center>
+      </body>
     </html>
   );
 }
