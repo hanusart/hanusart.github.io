@@ -82,7 +82,7 @@ function Moshaver({
         <div className="text-[16px] opacity-50 mt-2">{university}</div>
         <div className="text-[16px] opacity-50 h-0 overflow-hidden group-hover:h-7 group-hover:mt-4">{field}</div>
         <Link
-          className={`mt-2 text-[14px] px-5 bg-[#D18BFF59] rounded-full w-fit h-0 overflow-hidden group-hover:py-2 group-hover:h-fit ${color}`}
+          className={`mt-2 text-[14px] px-5 rounded-full w-fit h-0 overflow-hidden group-hover:py-2 group-hover:h-fit ${color}`}
           href={resumeLink}
         >
           مشاهده رزومه مشاور

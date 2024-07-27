@@ -65,7 +65,7 @@ function Teachers({
           {job}
         </div>
         <Link
-          className="hidden group-hover:inline border border-thisdarkgreen px-5 py-1 text-[16px] rounded-full font-bold"
+          className="h-0 overflow-hidden group-hover:inline group-hover:h-fit group-hover:border border-thisdarkgreen px-5 group-hover:py-1 text-[16px] rounded-full font-bold"
           href={resumeLink}
         >
           رزومه استاد
