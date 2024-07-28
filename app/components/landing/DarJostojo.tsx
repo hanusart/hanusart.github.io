@@ -1,7 +1,7 @@
 import Image from "next/image";
 export default function DarJostojo() {
   return (
-    <div className="bg-navbarpink w-full rounded-2xl flex px-10 py-20 max-w-screen-xl mt-10">
+    <div className="bg-navbarpink w-full rounded-2xl flex px-10 py-20 max-w-screen-xl">
       <div className="flex flex-col text-right justify-between">
         <div>
           <div className="text-[60px]">هانوس در جست و جوی هنرمندان آینده</div>

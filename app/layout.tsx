@@ -25,8 +25,8 @@ export default function RootLayout({
         <Intro />
         <TopBar />
         <NavBar />
-        {children}
-        <BottomBar/>
+        <div className="flex flex-col items-center mt-10 text-thispurple">{children}</div>
+        <BottomBar />
       </body>
     </html>
   );
