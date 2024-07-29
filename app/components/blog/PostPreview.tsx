@@ -34,10 +34,18 @@ export default function PostPreview({
             src={imgsrc}
             height={1}
             width={320}
+            objectFit="cover"
             alt=""
           />
-          <div className="absolute bottom-0 -left-32 group-hover:left-0 px-5 py-4 text-white text-[20px]">
-            مشاهده بیشتر
+          <div className="flex gap-x-2 justify-center items-center absolute bottom-0 -left-44 group-hover:left-0 px-5 py-4 text-white text-[20px]">
+            <div>مشاهده بیشتر</div>
+            <Image
+              className="mt-1.5"
+              src={"/pictures/blog/leftarrow.svg"}
+              width={16}
+              height={1}
+              alt=""
+            />
           </div>
         </div>
       </div>
