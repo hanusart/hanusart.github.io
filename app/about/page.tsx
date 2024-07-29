@@ -1,5 +1,6 @@
 import InfoBox from "../components/InfoBox";
 import Image from "next/image";
+import TeamHanus from "../components/TeamHanus";
 export default function page() {
   const ErtebatBaMoshaver = {
     link: "",
@@ -86,6 +87,7 @@ export default function page() {
         primaryButton={TamasBaMa}
         secondaryButton={ChannelTelegram}
       />
+      <TeamHanus/>
       <InfoBox
         title={<div className="text-[#355C46]">ارزش‌های ما</div>}
         desc={

@@ -16,7 +16,7 @@ export default function AshnaeiMoshaverin() {
           university="دانشگاه هنر اصفهان"
           resumeLink=""
           bgColor="bg-[#BEE1FFCC]"
-          resumeHoverColor="hover:bg-[#BEE1FFCC]"
+          resumeHoverColor="hover:bg-[#BEE1FFCC] hover:border-[#BEE1FFCC]"
           borderColor="border-[#7DBEFF]"
         />
         <Moshaver
@@ -26,7 +26,7 @@ export default function AshnaeiMoshaverin() {
           university="دانشگاه الزهرا"
           resumeLink=""
           bgColor="bg-[#E6C3FFCC]"
-          resumeHoverColor="hover:bg-[#E6C3FFCC]"
+          resumeHoverColor="hover:bg-[#E6C3FFCC] hover:border-[#E6C3FFCC]"
           borderColor="border-[#D18BFF]"
         />
         <Moshaver
@@ -36,7 +36,7 @@ export default function AshnaeiMoshaverin() {
           university="دانشگاه تهران"
           resumeLink=""
           bgColor="bg-[#FFCADBCC]"
-          resumeHoverColor="hover:bg-[#FFCADBCC]"
+          resumeHoverColor="hover:bg-[#FFCADBCC] hover:border-[#FFCADBCC]"
           borderColor="border-[#FFAFC8]"
         />
         <Moshaver
@@ -46,7 +46,7 @@ export default function AshnaeiMoshaverin() {
           university="دانشگاه تهران"
           resumeLink=""
           bgColor="bg-[#D3ECA3CC]"
-          resumeHoverColor="hover:bg-[#D3ECA3CC]"
+          resumeHoverColor="hover:bg-[#D3ECA3CC] hover:border-[#D3ECA3CC]"
           borderColor="border-[#ACC866]"
         />
       </div>
@@ -75,8 +75,9 @@ function Moshaver({
 }) {
   return (
     <div className="group">
+      <div className={`h-[250px] w-[250px] absolute mix-blend-color -mb-[250px] ${bgColor} rounded-full`}></div>
       <Image
-        className={`rounded-full ${bgColor}`}
+        className={`rounded-full ${bgColor} `}
         src={imgsrc}
         height={250}
         width={250}
@@ -94,7 +95,7 @@ function Moshaver({
           {field}
         </div>
         <Link
-          className={`group-hover:mt-4 text-[14px] px-5 rounded-full w-fit h-0 overflow-hidden group-hover:py-2 group-hover:h-fit group-hover:border-[0.5px] hover:border-none border-thispurple ${resumeHoverColor}`}
+          className={`group-hover:mt-4 text-[14px] px-5 rounded-full w-fit h-0 overflow-hidden group-hover:py-2 group-hover:h-fit group-hover:border-[0.5px] border-thispurple ${resumeHoverColor}`}
           href={resumeLink}
         >
           مشاهده رزومه مشاور
