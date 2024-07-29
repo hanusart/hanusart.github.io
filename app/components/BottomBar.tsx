@@ -4,18 +4,18 @@ export default function BottomBar() {
   return (
     <div className="bg-[#FFE9E940] text-thispurple mt-20">
       <div className="flex justify-around py-20 items-center">
-        <div className="w-[460px]">
+        <div className="w-[410px]">
           <div className="flex text-[20px] items-center gap-4 mb-6">
-            <Image src={"/logo.png"} height={1} width={50} alt="" />
-            <div>گروه کنکور هنر هانوس</div>
+            <Image src={"/logo.png"} height={1} width={72} alt="" />
+            <div className="text-[30px] font-[600]">گروه کنکور هنر هانوس</div>
           </div>
-          <div className="text-thislightpurple">
+          <div className="text-thislightpurple text-[25px]">
             لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
             استفاده از طراحان گرافیک است. چاپگرها و متون بلکه روزنامه و مجله در
             ستون
           </div>
         </div>
-        <div className="flex w-[300px] gap-20">
+        <div className="flex gap-20">
           <div>
             <LinkItems text="کنکور هنر" link="" />
             <LinkItems text="آزمون عملی" link="" />
@@ -53,7 +53,7 @@ export default function BottomBar() {
           <Image src={"/telegram.svg"} height={1} width={30} alt="" />
         </Link>
       </div>
-      <div className="flex flex-col items-center gap-y-3 py-10">
+      <div className="flex flex-col items-center gap-y-5 py-12 text-[20px]">
         <div>شماره تماس: ۰۹۳۳۴۵۹۷۲۹۷</div>
         <div>Email: Hanus1398@gmail.com</div>
       </div>
@@ -64,7 +64,7 @@ function LinkItems({ text, link }: { text: string; link: string }) {
   return (
     <Link
       href={link}
-      className="flex items-center gap-2 text-[20px] text-thislightpurple hover:text-thispurple mb-2"
+      className="flex items-center gap-2 text-[30px] text-thislightpurple hover:text-thispurple mb-2"
     >
       <div className="w-1.5 h-1.5 rounded-full bg-thispurple"></div>
       {text}

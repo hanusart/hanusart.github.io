@@ -25,12 +25,15 @@ export default function TopBar() {
             />
           </button>
         </form>
-        <button className="border px-6 border-thispurple rounded-2xl w-[175px]">
-          مشاوره رایگان
-        </button>
-        <button className="bg-thispink px-6 rounded-2xl w-[175px]">ورود / ثبت‌نام</button>
+        <div className="flex gap-6 text-[20px] font-[600]">
+          <button className="border px-6 border-thispurple rounded-2xl w-[175px]">
+            مشاوره رایگان
+          </button>
+          <button className="bg-thispink px-6 rounded-2xl w-[175px]">
+            ورود / ثبت‌نام
+          </button>
+        </div>
       </div>
     </div>
   );
 }
-

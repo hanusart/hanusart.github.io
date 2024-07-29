@@ -7,7 +7,7 @@ import Link from "next/link";
 export default function NavBar() {
   return (
     <div className="bg-navbarpink text-thispurple text-[15px] flex justify-center h-[76px]">
-      <div className="flex text-thispurple gap-6 w-full max-w-screen-xl align-middle px-10 justify-between">
+      <div className="flex text-thispurple gap-6 w-full max-w-screen-xl align-middle px-10 justify-between text-[20px] font-[600]">
         <NavItems where="/" text={"خانه"} />
         <NavCat text={"کنکور هنر"} />
         <NavCat text={"آزمون عملی"} />
@@ -41,7 +41,7 @@ function NavCat({ text }: { text: string }) {
   return (
     <div className="flex items-center cursor-pointer gap-2 text-thislightpurple hover:text-thispurple">
       <span>{text}</span>
-      <Image src={"/arrow.svg"} height={6} width={10} alt="" />
+      <Image className="mt-2" src={"/arrow.svg"} height={6} width={10} alt="" />
     </div>
   );
 }

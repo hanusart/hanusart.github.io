@@ -3,12 +3,12 @@ export default function MorefiClasses(){
     return(
 
       <div className="w-full mt-20 max-w-screen-xl flex flex-col items-center text-center">
-      <div className="text-[48px]">معرفی کلاس های هانوس</div>
-      <div className="text-[20px] w-[627px] mt-5 ">
+      <div className="text-[48px] font-[600]">معرفی کلاس های هانوس</div>
+      <div className="text-[30px] font-[400] opacity-75 w-[627px] mt-8 ">
         لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده
         از طراحان گرافیک است. 
       </div>
-      <div className="flex justify-between w-full mt-10">
+      <div className="flex justify-between w-full mt-12">
         <Classes
           text={"درک عمومی هنر"}
           imgsrc="/pictures/classes/darkhonar.png"
@@ -36,7 +36,7 @@ function Classes({ text, imgsrc }: { text: string; imgsrc: string }) {
         <div className="p-5 bg-thisextralightpurple rounded-2xl hover:bg-thispink hover:rounded-full transition-all duration-500">
           <Image src={imgsrc} height={225} width={225} alt="" />
         </div>
-        <div className="text-[20px] mt-5 font-black">{text}</div>
+        <div className="text-[30px] mt-5 font-[600]">{text}</div>
       </div>
     );
   }
