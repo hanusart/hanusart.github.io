@@ -1,28 +1,34 @@
 import Image from "next/image";
 import Link from "next/link";
+import InfoBox from "../components/InfoBox";
 export default function Page() {
+  const ErtebatBaMoshaver = {
+    link: "",
+    name: "ارتباط با مشاور ",
+  };
+  const ChannelTelegram = {
+    link: "https://google.com",
+    name: "کانال تلگرام",
+  };
   return (
+    
     <div>
-      <div className="bg-[#7DBEFF1A] w-full rounded-2xl flex px-10 py-20 max-w-screen-xl">
-        <div className="flex flex-col text-right justify-between">
-          <div>
-            <div className="text-[60px]">پاسخگوی هانوس بفرمایید!</div>
-            <div className="text-[30px] text-thislightpurple w-[70%]">
-              لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
-              استفاده از طراحان گرافیک است.
-            </div>
-          </div>
-          <div className="flex text-[30px] gap-5">
-            <button className="bg-thispurple px-6 rounded-2xl text-thispink h-[80px]">
-              ارتباط با مشاور
-            </button>
-            <button className="border px-6 border-thispurple rounded-2xl h-[80px]">
-              کانال تلگرام
-            </button>
-          </div>
-        </div>
-        <Image src={"/customer-service.png"} height={1} width={412} alt="" />
-      </div>
+      <InfoBox
+        title="پاسخگوی هانوس بفرمایید!
+"
+        desc={
+          <span className="opacity-50">
+            لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
+            استفاده از طراحان گرافیک است.
+          </span>
+        }
+        imgsrc="/pictures/InfoBoxPic/InfoBoxPic00.png"
+        bgColor="bg-[#7DBEFF1A]"
+        hasButtons
+        primaryButton={ErtebatBaMoshaver}
+        secondaryButton={ChannelTelegram}
+      />
+
       <div className="flex justify-between mt-20">
         <ContactCard
           name="ایمیل"
@@ -72,8 +78,8 @@ function ContactCard({
         />
       </div>
       <div className="w-[65%] group-hover:mr-[-50%]">
-        <div className="font-black text-[30px]">{name}</div>
-        <div className="h-0 overflow-hidden group-hover:h-fit">{address}</div>
+        <div className="font-[600] text-[30px] group-hover:opacity-50">{name}</div>
+        <div className="text-[25px] h-0 overflow-hidden group-hover:h-fit">{address}</div>
       </div>
     </Link>
   );

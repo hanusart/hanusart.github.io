@@ -11,8 +11,8 @@ export default function InfoBox({
   primaryButton,
   secondaryButton,
 }: {
-  title: string;
-  desc: string;
+  title: any;
+  desc: any;
   imgsrc: string;
   bgColor: string;
   PictureLeft: boolean; //if PictureLeft => picture on Left.
