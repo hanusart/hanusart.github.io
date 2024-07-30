@@ -1,7 +1,7 @@
 import Image from "next/image";
 export default function SefrTaSad() {
   return (
-    <div className="flex flex-col items-center justify-center bg-[#7DBEFF1A] w-full py-20">
+    <div className="flex flex-col items-center justify-center bg-[#7DBEFF1A] w-[100dvw] py-20">
       <div className="flex gap-x-12">
         <div className="w-[650px]">
           <div className="text-[48px] font-[600]">پکیج صفر تا صد کنکور هنر</div>

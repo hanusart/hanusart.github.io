@@ -55,7 +55,7 @@ export default function InfoBox({
         className={clsx("-ml-20", { "-mr-32 ml-0": PictureLeft })}
         src={imgsrc}
         height={460}
-        width={600}
+        width={580}
         alt=""
       />
     </div>

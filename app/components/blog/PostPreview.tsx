@@ -26,7 +26,7 @@ export default function PostPreview({
   return (
     <Link href={link}>
       <div className="group flex flex-col justify-between w-[340px] h-[470px] rounded-2xl hover:bg-[#D9FF8E33] p-4">
-        <div className="text-[27px] text-[600] text-thisdarkgreen">{title}</div>
+        <div className="text-[27px] text-thisdarkgreen font-[600]">{title}</div>
         <div className="relative overflow-hidden">
           <div className="flex flex-wrap gap-2 mb-4">{tagSet}</div>
           <Image

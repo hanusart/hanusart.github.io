@@ -8,7 +8,7 @@ import SefrTaSad from "./components/landing/SefrTaSad";
 import RotbeHayeBartar from "./components/landing/RotbeHayeBartar";
 export default function Home() {
   return (
-    <div className="flex flex-col items-center w-full text-thispurple">
+    <div className="flex flex-col items-center w-full text-thispurple max-w-screen-xl px-10">
       <DarJostojo/>
       <MorefiClasses/>
       <AshnaeiBaAsatid/>

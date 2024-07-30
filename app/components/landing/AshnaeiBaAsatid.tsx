@@ -8,7 +8,7 @@ export default function AshnaeiBaAsatid(){
             لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده
             از طراحان گرافیک است. 
           </div>
-          <div className="flex justify-between w-full mt-12 max-w-screen-xl">
+          <div className="flex justify-around w-full mt-12 max-w-screen-xl px-10">
             <Teachers
               name={"آیلین شباهنگ"}
               field={"خلاقیت تصویری"}

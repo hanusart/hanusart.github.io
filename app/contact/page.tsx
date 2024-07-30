@@ -12,7 +12,7 @@ export default function Page() {
   };
   return (
     
-    <div>
+    <div className="max-w-screen-xl px-10">
       <InfoBox
         title="پاسخگوی هانوس بفرمایید!
 "

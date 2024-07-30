@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
 import "./globals.css";
 
 import Intro from "./components/Intro";
@@ -7,7 +6,6 @@ import TopBar from "./components/TopBar";
 import NavBar from "./components/NavBar";
 import BottomBar from "./components/BottomBar";
 
-const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   title: "Create Next App",
@@ -20,8 +18,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" dir="rtl">
-      <body className={inter.className}>
+    <html lang="en" dir="rtl" className="w-[100dvw] overflow-x-hidden">
+      <body>
         <Intro />
         <TopBar />
         <NavBar />

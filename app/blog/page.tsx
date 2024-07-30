@@ -3,55 +3,11 @@ import { useEffect, useState, useRef } from "react";
 import PostPreview from "../components/blog/PostPreview";
 import Slide from "../components/blog/Slide";
 import Image from "next/image";
-
+import blogData from "@/blogData.json";
 export default function Page() {
-  const PrePosts = [
-    [
-      "",
-      "هر آنچه که باید درباره‌ی شب پرستاره باید بدانید ...",
-      "لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است.",
-      ["گرافیک دیزاین", "خلاقیت تصویری"],
-      "/pictures/blog/1.png",
-    ],
-    [
-      "",
-      "سینما و تاثیر مستقیم آن بر دستاورد های فرهنگی جامعه",
-      "لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است.",
-      ["گرافیک دیزاین", "خلاقیت تصویری"],
-      "/pictures/blog/2.png",
-    ],
-    [
-      "",
-      "درس‌های بازاریابی از سالوادور فیلیپ دالی",
-      "لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است.",
-      ["گرافیک دیزاین", "خلاقیت تصویری"],
-      "/pictures/blog/3.png",
-    ],
-    [
-      "",
-      "تاریخچه رسم الخط قرآن و سیر تحول آن",
-      "لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است.",
-      ["گرافیک دیزاین", "خلاقیت تصویری", "گالری آثار"],
-      "/pictures/blog/4.png",
-    ],
-    [
-      "",
-      "ژان ژاک روسو فیلسوفی تاثیرگذار در امر تعلیم و تربیت",
-      "لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است.",
-      ["درک عمومی هنر"],
-      "/pictures/blog/5.png",
-    ],
-    [
-      "",
-      "چگونه فریدا کالو به محبوب ترین نقاش زن تبدیل شد؟",
-      "لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است.",
-      ["خلاقیت تصویری"],
-      "/pictures/blog/6.png",
-    ],
-  ];
+  const PrePosts = blogData;
   const SlideCount = PrePosts.length;
   const [currentSlide, setSlide] = useState(1);
-  //const slider = document.getElementById("slider");
   const slider = useRef<HTMLDivElement>(null);
   useEffect(() => {
     const incrementSlide = () => {
@@ -115,17 +71,16 @@ export default function Page() {
         </div>
         <div
           className="flex absolute w-fit transition-all ease-in-out duration-300"
-          //id="slider"
           ref={slider}
         >
           {PrePosts.map((item, index) => (
             <Slide
-              key={index}
-              link={item[0].toString()}
-              title={item[1].toString()}
-              desc={item[2].toString()}
-              tags={item[3]}
-              imgsrc={item[4].toString()}
+              key={item.id}
+              link={item.link}
+              title={item.title}
+              desc={item.desc}
+              tags={item.tags}
+              imgsrc={item.imgsrc}
             />
           ))}
         </div>
@@ -133,12 +88,12 @@ export default function Page() {
       <div className="flex flex-wrap max-w-screen-xl justify-between gap-y-5">
         {PrePosts.map((item, index) => (
           <PostPreview
-            key={index}
-            link={item[0].toString()}
-            title={item[1].toString()}
-            desc={item[2].toString()}
-            tags={item[3]}
-            imgsrc={item[4].toString()}
+            key={item.id}
+            link={item.link}
+            title={item.title}
+            desc={item.desc}
+            tags={item.tags}
+            imgsrc={item.imgsrc}
           />
         ))}
       </div>

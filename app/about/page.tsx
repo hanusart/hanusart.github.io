@@ -15,7 +15,7 @@ export default function page() {
     name: "تماس با ما",
   };
   return (
-    <div>
+    <div className="max-w-screen-xl px-10">
       <InfoBox
         title="درباره‌ی ما"
         desc={
