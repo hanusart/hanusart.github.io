@@ -31,7 +31,6 @@ export default function Slide({
           src={imgsrc}
           alt=""
           fill
-          objectFit="cover"
         />
         <div className="flex justify-between p-16 items-end bottom-0 absolute w-full">
           <div className="z-10 text-white">

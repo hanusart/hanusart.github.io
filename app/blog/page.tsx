@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useState } from "react";
+import { useEffect, useState, useRef } from "react";
 import PostPreview from "../components/blog/PostPreview";
 import Slide from "../components/blog/Slide";
 import Image from "next/image";
@@ -51,10 +51,11 @@ export default function Page() {
   ];
   const SlideCount = PrePosts.length;
   const [currentSlide, setSlide] = useState(1);
-  const slider = document.getElementById("slider");
+  //const slider = document.getElementById("slider");
+  const slider = useRef<HTMLDivElement>(null);
   useEffect(() => {
     const incrementSlide = () => {
-      setSlide(prevSlide => {
+      setSlide((prevSlide) => {
         const newSlide = prevSlide + 1;
         return newSlide > SlideCount ? 1 : newSlide;
       });
@@ -65,13 +66,10 @@ export default function Page() {
 
   useEffect(() => {
     console.log(currentSlide);
-    const slider = document.getElementById("slider");
-    if (slider) {
-      slider.style.right = `${-1200 * (currentSlide - 1)}px`; // Use template literal correctly
+    if (slider.current) {
+      slider.current.style.right = `${-1200 * (currentSlide - 1)}px`; // Use template literal correctly
     }
   }, [currentSlide]);
-
-
   useEffect(() => {
     console.log(currentSlide);
     if (currentSlide >= SlideCount + 1) {
@@ -79,8 +77,8 @@ export default function Page() {
     } else if (currentSlide <= 0) {
       setSlide(SlideCount);
     }
-    if (slider) {
-      slider.style.right = `${-1200 * (currentSlide - 1)}px`;
+    if (slider.current) {
+      slider.current.style.right = `${-1200 * (currentSlide - 1)}px`;
     }
   }, [currentSlide, SlideCount]);
 
@@ -117,7 +115,8 @@ export default function Page() {
         </div>
         <div
           className="flex absolute w-fit transition-all ease-in-out duration-300"
-          id="slider"
+          //id="slider"
+          ref={slider}
         >
           {PrePosts.map((item, index) => (
             <Slide
