@@ -18,8 +18,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" dir="rtl" className="w-[100dvw] overflow-x-hidden">
-      <body>
+    <html lang="en" dir="rtl" className="w-[100vw] overflow-x-hidden m-0 p-0">
+      <body className="w-[100vw] overflow-x-hidden">
         <Intro />
         <TopBar />
         <NavBar />

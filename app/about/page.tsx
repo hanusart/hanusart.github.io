@@ -87,7 +87,7 @@ export default function page() {
         primaryButton={TamasBaMa}
         secondaryButton={ChannelTelegram}
       />
-      <TeamHanus/>
+      <TeamHanus />
       <InfoBox
         title={<div className="text-[#355C46]">ارزش‌های ما</div>}
         desc={
@@ -106,10 +106,22 @@ export default function page() {
         title="دستاوردهای ما"
         desc={
           <>
-            <Points text="آموزش بالای ۵۰۰ دانش‌آموز" imgsrc="/pictures/property/student.svg"/>
-            <Points text="نرخ قبولی بالا" imgsrc="/pictures/property/star.svg"/>
-            <Points text="همکاری با اساتید برجسته" imgsrc="/pictures/property/person.svg"/>
-            <Points text="داشتن تاییدیه از وزارت علوم" imgsrc="/pictures/property/badge.svg"/>
+            <Points
+              text="آموزش بالای ۵۰۰ دانش‌آموز"
+              imgsrc="/pictures/property/student.svg"
+            />
+            <Points
+              text="نرخ قبولی بالا"
+              imgsrc="/pictures/property/star.svg"
+            />
+            <Points
+              text="همکاری با اساتید برجسته"
+              imgsrc="/pictures/property/person.svg"
+            />
+            <Points
+              text="داشتن تاییدیه از وزارت علوم"
+              imgsrc="/pictures/property/badge.svg"
+            />
             <div className="opacity-50 mt-10">
               دستاورهای ما نه تنها افتخار، بلکه انگیزه‌ای برای ادامه مسیر و
               ارائه خدمات بهتر به جامعه هنری کشور می‌باشند.

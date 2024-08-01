@@ -43,7 +43,7 @@ export default function InfoBox({
               {primaryButton.name}
             </Link>
             <Link
-              className="border-2 px-6 border-thispurple rounded-2xl w-[210px] h-[80px] flex  justify-center items-center"
+              className="border-2 px-6 border-thispurple rounded-2xl min-w-[210px] h-[80px] flex  justify-center items-center "
               href={secondaryButton.link}
             >
               {secondaryButton.name}
