@@ -1,0 +1,14 @@
+import MenuBarTitle from "./MenuBarTitle";
+export default function KelasHayeMa() {
+  return (
+    <div className="absolute z-50 bg-white top-18 rounded-2xl p-6 drop-shadow-2xl w-[300px] h-fit">
+      <MenuBarTitle name="مشاوره و برنامه ریزی ماهانه" link="" />
+      <hr className="border my-5 border-thislightpurple rounded-full opacity-60"></hr>
+      <MenuBarTitle name="مشاوره تلفنی رایگان" link="" />
+      <hr className="border my-5 border-thislightpurple rounded-full opacity-60"></hr>
+      <MenuBarTitle name="انتخاب رشته" link="" />
+      <hr className="border my-5 border-thislightpurple rounded-full opacity-60"></hr>
+      <MenuBarTitle name="معرفی مشاورین" link="" />
+    </div>
+  );
+}
