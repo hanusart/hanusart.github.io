@@ -14,8 +14,7 @@ export default function Page() {
     
     <div className="max-w-screen-xl px-10">
       <InfoBox
-        title="پاسخگوی هانوس بفرمایید!
-"
+        title="پاسخگوی هانوس بفرمایید!"
         desc={
           <span className="opacity-50">
             لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
@@ -27,6 +26,7 @@ export default function Page() {
         hasButtons
         primaryButton={ErtebatBaMoshaver}
         secondaryButton={ChannelTelegram}
+        PictureLeft={false}
       />
 
       <div className="flex justify-between mt-20">

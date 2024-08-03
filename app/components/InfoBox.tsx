@@ -30,9 +30,7 @@ export default function InfoBox({
       <div className="flex flex-col text-right justify-around mx-10 min-h-[550px]">
         <div>
           <div className="text-[60px] font-[600]">{title}</div>
-          <div className="text-[30px] mt-5 font-[400] w-[605px]">
-            {desc}
-          </div>
+          <div className="text-[30px] mt-5 font-[400] w-[605px]">{desc}</div>
         </div>
         {hasButtons == true ? (
           <div className="flex text-[30px] gap-5 font-[600] mt-10">
@@ -42,12 +40,14 @@ export default function InfoBox({
             >
               {primaryButton.name}
             </Link>
-            <Link
-              className="border-2 px-6 border-thispurple rounded-2xl min-w-[210px] h-[80px] flex  justify-center items-center "
-              href={secondaryButton.link}
-            >
-              {secondaryButton.name}
-            </Link>
+            {secondaryButton != null ? (
+              <Link
+                className="border-2 px-6 border-thispurple rounded-2xl min-w-[210px] h-[80px] flex  justify-center items-center "
+                href={secondaryButton.link}
+              >
+                {secondaryButton.name}
+              </Link>
+            ) : null}
           </div>
         ) : null}
       </div>
