@@ -31,6 +31,7 @@ export default function page() {
         hasButtons
         primaryButton={ErtebatBaMoshaver}
         secondaryButton={ChannelTelegram}
+        PictureLeft={false}
       />
       <InfoBox
         title="ماموریت ما"
@@ -45,6 +46,9 @@ export default function page() {
         imgsrc="/pictures/InfoBoxPic/InfoBoxPic07.png"
         bgColor="bg-[#FAFFF0]"
         PictureLeft
+        hasButtons={false}
+        primaryButton={null}
+        secondaryButton={null}
       />
       <InfoBox
         title="خدمات ما"
@@ -68,6 +72,10 @@ export default function page() {
         }
         imgsrc="/pictures/InfoBoxPic/InfoBoxPic06.png"
         bgColor="bg-[#7DBEFF1A]"
+        PictureLeft={false}
+        hasButtons={false}
+        primaryButton={null}
+        secondaryButton={null}
       />
       <InfoBox
         title="تیم ما"
@@ -101,6 +109,10 @@ export default function page() {
         }
         imgsrc="/pictures/InfoBoxPic/InfoBoxPic02.png"
         bgColor="bg-[#FAFFF0]"
+        PictureLeft={false}
+        hasButtons={false}
+        primaryButton={null}
+        secondaryButton={null}
       />
       <InfoBox
         title="دستاوردهای ما"
@@ -131,6 +143,9 @@ export default function page() {
         imgsrc="/pictures/InfoBoxPic/InfoBoxPic01.png"
         bgColor="bg-[#7DBEFF1A]"
         PictureLeft
+        hasButtons={false}
+        primaryButton={null}
+        secondaryButton={null}
       />
     </div>
   );

@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import blogData from "@/blogData.json";
+import blogData from "@/Data/blogData.json";
 export default function ListPostPreview() {
   return (
     <div className="h-fit w-[380px] flex flex-col bg-[#FFE7EF80] p-5 gap-8 rounded-2xl -mb-6 max-md:hidden">

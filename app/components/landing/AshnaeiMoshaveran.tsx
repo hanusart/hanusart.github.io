@@ -4,7 +4,7 @@ export default function AshnaeiMoshaverin() {
   return (
     <div className="w-full mt-20 max-w-screen-xl flex flex-col items-center">
       <div className="text-[48px] font-[600]">آشنایی با گروه مشاورین هانوس</div>
-      <div className="text-[30px] font-[400] w-[627px] mt-8 text-center opacity-75">
+      <div className="text-[30px] font-[400] w-[627px] mt-8 text-center text-[#47195980]">
         لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده
         از طراحان گرافیک است.
       </div>

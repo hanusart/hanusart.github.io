@@ -2,7 +2,7 @@
 import Image from "next/image";
 import parse from "html-react-parser";
 import ListPostPreview from "@/app/components/blog/ListPostPreview";
-import blogData from "@/blogData.json";
+import blogData from "@/Data/blogData.json";
 export default function page() {
   const data = blogData[0];
   return (

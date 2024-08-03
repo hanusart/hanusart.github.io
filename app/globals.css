@@ -2,71 +2,74 @@
 @tailwind components;
 @tailwind utilities;
 @font-face {
-  font-family: 'Kalameh';
-  src: url("../fonts/Kalameh-Thin.ttf") format('truetype'); /* Thin */
+  font-family: "Kalameh";
+  src: url("../fonts/Kalameh-Thin.ttf") format("truetype"); /* Thin */
   font-weight: 100;
   font-style: normal;
 }
 
 @font-face {
-  font-family: 'Kalameh';
-  src: url("../fonts/Kalameh-ExtraLight.ttf") format('truetype'); /* Extra Light */
+  font-family: "Kalameh";
+  src: url("../fonts/Kalameh-ExtraLight.ttf") format("truetype"); /* Extra Light */
   font-weight: 200;
   font-style: normal;
 }
 
 @font-face {
-  font-family: 'Kalameh';
-  src: url("../fonts/Kalameh-Light.ttf") format('truetype'); /* Light */
+  font-family: "Kalameh";
+  src: url("../fonts/Kalameh-Light.ttf") format("truetype"); /* Light */
   font-weight: 300;
   font-style: normal;
 }
 
 @font-face {
-  font-family: 'Kalameh';
-  src: url("../fonts/Kalameh-Regular.ttf") format('truetype'); /* Regular */
+  font-family: "Kalameh";
+  src: url("../fonts/Kalameh-Regular.ttf") format("truetype"); /* Regular */
   font-weight: 400;
   font-style: normal;
 }
 
 @font-face {
-  font-family: 'Kalameh';
-  src: url("../fonts/Kalameh-Medium.ttf") format('truetype'); /* Medium */
+  font-family: "Kalameh";
+  src: url("../fonts/Kalameh-Medium.ttf") format("truetype"); /* Medium */
   font-weight: 500;
   font-style: normal;
 }
 
 @font-face {
-  font-family: 'Kalameh';
-  src: url("../fonts/Kalameh-SemiBold.ttf") format('truetype'); /* Semi Bold */
+  font-family: "Kalameh";
+  src: url("../fonts/Kalameh-SemiBold.ttf") format("truetype"); /* Semi Bold */
   font-weight: 600;
   font-style: normal;
 }
 
 @font-face {
-  font-family: 'Kalameh';
-  src: url("../fonts/Kalameh-Bold.ttf") format('truetype'); /* Bold */
+  font-family: "Kalameh";
+  src: url("../fonts/Kalameh-Bold.ttf") format("truetype"); /* Bold */
   font-weight: 700;
   font-style: normal;
 }
 
 @font-face {
-  font-family: 'Kalameh';
-  src: url("../fonts/Kalameh-ExtraBold.ttf") format('truetype'); /* Extra Bold */
+  font-family: "Kalameh";
+  src: url("../fonts/Kalameh-ExtraBold.ttf") format("truetype"); /* Extra Bold */
   font-weight: 800;
   font-style: normal;
 }
 
 @font-face {
-  font-family: 'Kalameh';
-  src: url("../fonts/Kalameh-Black.ttf") format('truetype'); /* Black */
+  font-family: "Kalameh";
+  src: url("../fonts/Kalameh-Black.ttf") format("truetype"); /* Black */
   font-weight: 900;
   font-style: normal;
 }
 * {
   transition: all 0.15s ease-in-out;
-  font-family: 'Kalameh';
+  font-family: "Kalameh";
 }
 :root {
   dir: rtl;
+}
+.slider {
+  transition: right 2s linear;
 }

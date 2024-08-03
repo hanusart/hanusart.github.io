@@ -3,7 +3,7 @@ import { useEffect, useState, useRef } from "react";
 import PostPreview from "../components/blog/PostPreview";
 import Slide from "../components/blog/Slide";
 import Image from "next/image";
-import blogData from "@/blogData.json";
+import blogData from "@/Data/blogData.json";
 export default function Page() {
   const PrePosts = blogData;
   const SlideCount = PrePosts.length;
