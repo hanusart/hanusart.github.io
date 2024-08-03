@@ -6,8 +6,8 @@ import Link from "next/link";
 
 import KonkourHonar from "./menuBar/KonkourHonar";
 import AzmoonAmali from "./menuBar/AzmoonAmali";
-import KelasHayeMa from "./menuBar/KelasHayeMa";
 import MoshaverehBarnamehRizi from "./menuBar/MoshaverehBarnamehRizi";
+import KelasHayeMa from "./menuBar/KelasHayeMa";
 
 export default function NavBar() {
   return (

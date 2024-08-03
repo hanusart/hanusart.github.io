@@ -2,13 +2,13 @@ import MenuBarTitle from "./MenuBarTitle";
 export default function KelasHayeMa() {
   return (
     <div className="absolute z-50 bg-white top-18 rounded-2xl p-6 drop-shadow-2xl w-[300px] h-fit">
-      <MenuBarTitle name="مشاوره و برنامه ریزی ماهانه" link="" />
+      <MenuBarTitle name="کلاس های آنلاین (به زودی)" link="" />
       <hr className="border my-5 border-thislightpurple rounded-full opacity-60"></hr>
-      <MenuBarTitle name="مشاوره تلفنی رایگان" link="" />
+      <MenuBarTitle name="کلاس‌های آفلاین" link="" />
       <hr className="border my-5 border-thislightpurple rounded-full opacity-60"></hr>
-      <MenuBarTitle name="انتخاب رشته" link="" />
+      <MenuBarTitle name=" کلاس‌های کنکور عملی" link="" />
       <hr className="border my-5 border-thislightpurple rounded-full opacity-60"></hr>
-      <MenuBarTitle name="معرفی مشاورین" link="" />
+      <MenuBarTitle name="معرفی اساتید" link="" />
     </div>
   );
 }
