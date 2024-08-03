@@ -33,10 +33,10 @@ export default function PersonLineIntroduction({
       >
         <div className="h-[80px] w-1"></div>
         <div className="text-[20px] font-[600]">{name}</div>
-        <div className="text-[15px] font-[400] opacity-50 mt-2">
+        <div className="text-[17px] font-[400] mt-2">
           {role}
         </div>
-        <div className="text-[15px] font-[400] opacity-50 h-0 overflow-hidden group-hover:h-12 group-hover:mt-4">
+        <div className="text-[17px] font-[400] h-0 overflow-hidden group-hover:h-12 group-hover:mt-4">
           <div>{field}</div>
           <div>{university}</div>
         </div>

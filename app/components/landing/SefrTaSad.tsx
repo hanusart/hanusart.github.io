@@ -40,7 +40,7 @@ export default function SefrTaSad() {
 }
 function Points({ text, imgsrc }: { text: string; imgsrc: string }) {
   return (
-    <div className="flex gap-5">
+    <div className="flex gap-5 items-center">
       <Image src={imgsrc} width={30} height={30} alt=""/>
       <div className="text-[30px] font-[500]">{text}</div>
     </div>

@@ -11,7 +11,6 @@ export default function Page() {
     name: "کانال تلگرام",
   };
   return (
-    
     <div className="max-w-screen-xl px-10">
       <InfoBox
         title="پاسخگوی هانوس بفرمایید!"
@@ -29,7 +28,7 @@ export default function Page() {
         PictureLeft={false}
       />
 
-      <div className="flex justify-between mt-20">
+      <div className="flex justify-between my-20">
         <ContactCard
           name="ایمیل"
           imgsrc="/email-buble.png"
@@ -49,6 +48,35 @@ export default function Page() {
           link=""
         />
       </div>
+
+      <InfoBox
+        title="مشاوره رایگان هانوس"
+        desc={
+          <>
+            <span className="text-[#47195980]">
+              لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
+              استفاده از طراحان گرافیک است. چاپگرها و متون بلکه روزنامه و مجله
+              در ستون و سطر آن چنان که لازم است
+            </span>
+            <div className="flex flex-col gap-4 mt-14 text-[30px] font-[600]">
+              <Point
+                text="شماره تماس: ۰۹۳۳۴۵۹۷۲۹۷ "
+                imgsrc="pictures/icons/phone.svg"
+              />
+              <Point
+                text="زمان پاسخگویی: ۸ الی ۱۷"
+                imgsrc="pictures/icons/clock.svg"
+              />
+            </div>
+          </>
+        }
+        imgsrc="/pictures/InfoBoxPic/InfoBoxPic19.png"
+        bgColor="bg-[#FAFFF0]"
+        hasButtons={false}
+        primaryButton={null}
+        secondaryButton={null}
+        PictureLeft={true}
+      />
     </div>
   );
 }
@@ -78,9 +106,21 @@ function ContactCard({
         />
       </div>
       <div className="w-[65%] group-hover:mr-[-50%]">
-        <div className="font-[600] text-[30px] group-hover:opacity-50">{name}</div>
-        <div className="text-[25px] h-0 overflow-hidden group-hover:h-fit">{address}</div>
+        <div className="font-[600] text-[30px] group-hover:opacity-50">
+          {name}
+        </div>
+        <div className="text-[25px] h-0 overflow-hidden group-hover:h-fit">
+          {address}
+        </div>
       </div>
     </Link>
+  );
+}
+function Point({ text, imgsrc }: { text: string; imgsrc: string }) {
+  return (
+    <div className="flex gap-6 items-end">
+      <Image src={imgsrc} width={38} height={35} alt="" />
+      <div className="text-[30px] font-[500]">{text}</div>
+    </div>
   );
 }
