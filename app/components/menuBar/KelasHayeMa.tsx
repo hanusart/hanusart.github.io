@@ -6,7 +6,10 @@ export default function KelasHayeMa() {
       <hr className="border my-5 border-thislightpurple rounded-full opacity-60"></hr>
       <MenuBarTitle name="کلاس‌های آفلاین" link="/classes/offline" />
       <hr className="border my-5 border-thislightpurple rounded-full opacity-60"></hr>
-      <MenuBarTitle name=" کلاس‌های کنکور عملی" link="" />
+      <MenuBarTitle
+        name=" کلاس‌های کنکور عملی"
+        link="/classes/practical_test"
+      />
       <hr className="border my-5 border-thislightpurple rounded-full opacity-60"></hr>
       <MenuBarTitle name="معرفی اساتید" link="" />
     </div>
