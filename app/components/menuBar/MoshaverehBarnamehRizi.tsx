@@ -8,7 +8,7 @@ export default function MoshaverehBarnamehRizi() {
       <hr className="border my-5 border-thislightpurple rounded-full opacity-60"></hr>
       <MenuBarTitle name="انتخاب رشته" link="" />
       <hr className="border my-5 border-thislightpurple rounded-full opacity-60"></hr>
-      <MenuBarTitle name="معرفی مشاورین" link="" />
+      <MenuBarTitle name="معرفی مشاورین" link="/advising/introductions" />
     </div>
   );
 }

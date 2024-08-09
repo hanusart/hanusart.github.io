@@ -11,7 +11,7 @@ export default function KelasHayeMa() {
         link="/classes/practical_test"
       />
       <hr className="border my-5 border-thislightpurple rounded-full opacity-60"></hr>
-      <MenuBarTitle name="معرفی اساتید" link="" />
+      <MenuBarTitle name="معرفی اساتید" link="/classes/teachers" />
     </div>
   );
 }
