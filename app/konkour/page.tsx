@@ -43,7 +43,7 @@ export default function page() {
         PictureLeft={false}
       />
       <InfoBox
-        title={<span className="text-[#355C46]">کنکور هنر</span>}
+        title={<span className="text-thisdarkgreen">کنکور هنر</span>}
         desc={
           <span className="text-[#355C4680]">
             به سایت هانوس خوش آمدید! ما تیمی از متخصصان و علاقمندان به هنر هستیم

@@ -97,7 +97,7 @@ export default function page() {
       />
       <TeamHanus />
       <InfoBox
-        title={<div className="text-[#355C46]">ارزش‌های ما</div>}
+        title={<div className="text-thisdarkgreen">ارزش‌های ما</div>}
         desc={
           <span className="text-[#355C4680]">
             هانوس ، در جست و جوی هنرمندان آینده ما بر این باوریم که هر فردی با
