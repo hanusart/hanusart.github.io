@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 export default function TopBar() {
   return (
     <div className="flex justify-center">
@@ -26,12 +27,18 @@ export default function TopBar() {
           </button>
         </form>
         <div className="flex gap-6 text-[20px] font-[600]">
-          <button className="border px-6 border-thispurple rounded-2xl w-[175px]">
+          <Link
+            href={"/"}
+            className="border border-thispurple rounded-2xl w-[175px] text-center content-center"
+          >
             مشاوره رایگان
-          </button>
-          <button className="bg-thispink px-6 rounded-2xl w-[175px]">
+          </Link>
+          <Link
+            href={"/signup"}
+            className="bg-thispink rounded-2xl w-[175px] text-center content-center"
+          >
             ورود / ثبت‌نام
-          </button>
+          </Link>
         </div>
       </div>
     </div>

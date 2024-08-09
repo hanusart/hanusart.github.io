@@ -73,3 +73,14 @@
 .slider {
   transition: right 2s linear;
 }
+input {
+  background-color: #ffe7ef;
+  border-radius: 12px;
+  font-size: 24px;
+  padding: 20px;
+  width: 100%;
+}
+label {
+  font-size: 24px;
+  margin-bottom:20px;
+}
