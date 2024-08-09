@@ -1,19 +1,12 @@
 import InfoBox from "../components/InfoBox";
 import Image from "next/image";
 import TeamHanus from "../components/TeamHanus";
+import {
+  ErtebatBaMoshaver,
+  TamasBaMa,
+  ChannelTelegram,
+} from "@/Data/buttonLinks";
 export default function page() {
-  const ErtebatBaMoshaver = {
-    link: "",
-    name: "ارتباط با مشاور ",
-  };
-  const ChannelTelegram = {
-    link: "",
-    name: "کانال تلگرام",
-  };
-  const TamasBaMa = {
-    link: "",
-    name: "تماس با ما",
-  };
   return (
     <div className="max-w-screen-xl px-10">
       <InfoBox

@@ -36,21 +36,36 @@ export default function BottomBar() {
       <div className="flex justify-center gap-7">
         <Link
           href={""}
-          className="h-[60px] w-[60px] bg-[#4719591A] flex justify-center rounded-xl"
+          className="h-[60px] w-[60px] bg-[#4719591A] flex justify-center rounded-xl hover:bg-[#471959BF]"
         >
-          <Image src={"/envelope.svg"} height={1} width={30} alt="" />
+          <Image
+            src={"pictures/icons/envelope.svg"}
+            height={1}
+            width={30}
+            alt=""
+          />
         </Link>
         <Link
           href={""}
-          className="h-[60px] w-[60px] bg-[#471959BF] flex justify-center rounded-xl"
+          className="h-[60px] w-[60px] bg-[#4719591A] flex justify-center rounded-xl hover:bg-[#471959BF]"
         >
-          <Image src={"/instagram.svg"} height={1} width={30} alt="" />
+          <Image
+            src={"pictures/icons/instagram.svg"}
+            height={1}
+            width={30}
+            alt=""
+          />
         </Link>
         <Link
           href={""}
-          className="h-[60px] w-[60px] bg-[#4719591A] flex justify-center rounded-xl items-center"
+          className="h-[60px] w-[60px] bg-[#4719591A] flex justify-center rounded-xl items-center hover:bg-[#471959BF]"
         >
-          <Image src={"/telegram.svg"} height={1} width={30} alt="" />
+          <Image
+            src={"pictures/icons/telegram.svg"}
+            height={1}
+            width={30}
+            alt=""
+          />
         </Link>
       </div>
       <div className="flex flex-col items-center gap-y-5 py-12 text-[20px]">

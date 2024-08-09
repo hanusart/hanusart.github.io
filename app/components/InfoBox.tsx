@@ -34,12 +34,14 @@ export default function InfoBox({
         </div>
         {hasButtons == true ? (
           <div className="flex text-[30px] gap-5 font-[600] mt-10">
-            <Link
-              className="bg-thispurple px-6 rounded-2xl min-w-[320px] text-thispink h-[80px] flex justify-center items-center"
-              href={primaryButton.link}
-            >
-              {primaryButton.name}
-            </Link>
+            {primaryButton != null ? (
+              <Link
+                className="bg-thispurple px-6 rounded-2xl min-w-[320px] text-thispink h-[80px] flex justify-center items-center"
+                href={primaryButton.link}
+              >
+                {primaryButton.name}
+              </Link>
+            ) : null}
             {secondaryButton != null ? (
               <Link
                 className="border-2 px-6 border-thispurple rounded-2xl min-w-[210px] h-[80px] flex  justify-center items-center "

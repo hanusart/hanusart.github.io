@@ -1,25 +1,11 @@
 import InfoBox from "../components/InfoBox";
+import {
+  MoshaverRaigan,
+  ErtebatBaMoshaver,
+  SabtName,
+  SabtNameClass,
+} from "@/Data/buttonLinks";
 export default function page() {
-  const MoshaverRaigan = {
-    link: "",
-    name: "مشاوره رایگان",
-  };
-  const ErtebatBaMoshaver = {
-    link: "",
-    name: "ارتباط با مشاور ",
-  };
-  const ChannelTelegram = {
-    link: "",
-    name: "کانال تلگرام",
-  };
-  const SabtName = {
-    link: "",
-    name: "ثبت‌نام",
-  };
-  const SabtNameClass = {
-    link: "",
-    name: "ثبت‌نام کلاس",
-  };
   return (
     <div className="max-w-screen-xl px-10">
       <InfoBox

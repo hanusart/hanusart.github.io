@@ -1,24 +1,17 @@
 import Image from "next/image";
 import Link from "next/link";
 import InfoBox from "../components/InfoBox";
+import { ErtebatBaMoshaver, ChannelTelegram } from "@/Data/buttonLinks";
 export default function Page() {
-  const ErtebatBaMoshaver = {
-    link: "",
-    name: "ارتباط با مشاور ",
-  };
-  const ChannelTelegram = {
-    link: "https://google.com",
-    name: "کانال تلگرام",
-  };
   return (
     <div className="max-w-screen-xl px-10">
       <InfoBox
         title="پاسخگوی هانوس بفرمایید!"
         desc={
-          <span className="opacity-50">
+          <div className="opacity-50 w-[506px]">
             لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
             استفاده از طراحان گرافیک است.
-          </span>
+          </div>
         }
         imgsrc="/pictures/InfoBoxPic/InfoBoxPic00.png"
         bgColor="bg-[#7DBEFF1A]"
