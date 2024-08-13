@@ -28,62 +28,58 @@ export default function ClassWithTeacher({
   return (
     <div
       className={
-        "relative bg-thislightgreen w-full h-fit rounded-2xl flex px-10 py-20 max-w-screen-xl mb-12 items-center"
+        "flex flex-col gap-y-10 bg-thislightgreen rounded-2xl w-[48%] p-10  max-w-screen-xl mb-12 items-center text-thisdarkgreen"
       }
     >
-      <div className="flex flex-col text-right justify-around mx-10 min-h-[550px] text-thisdarkgreen">
-        <div>
-          <div className="text-[60px] font-[600]">{title}</div>
-          <div className="text-[30px] mt-5 font-[400] w-[670px] opacity-50">
-            {desc}
-          </div>
-        </div>
-        <div className="mt-10">
-          <div className="flex items-center gap-8">
-            <div className="flex items-center gap-3">
-              <div className="h-fit w-fit bg-[#ACC86680] rounded-full overflow-hidden">
-                <Image src={tImgSrc} height={60} width={60} alt={tName} />
-              </div>
-              <span className="text-[25px] font-[600]">{tName}</span>
+      <Image
+        className={"-mt-24"}
+        src={imgsrc}
+        height={300}
+        width={300}
+        alt=""
+      />
+      <div className="flex flex-col gap-3 items-center w-full">
+        <div className="text-[40px] font-[600]">{title}</div>
+        <div className="flex items-center justify-between w-full px-10">
+          <div className="flex items-center gap-3">
+            <div className="h-fit w-fit bg-[#ACC86680] rounded-full overflow-hidden">
+              <Image src={tImgSrc} height={50} width={50} alt={tName} />
             </div>
-            <Link
-              href={tResumeLink}
-              className="border border-thisdarkgreen px-5 py-0.5 h-fit rounded-full hover:bg-thisdarkgreen hover:text-thislightgreen"
-            >
-              رزومه استاد
-            </Link>
+            <span className="text-[25px] font-[600] w-fit">{tName}</span>
           </div>
-          <div className="mt-7 flex flex-col gap-2 mr-4">
-            <Points text={jalasat} imgsrc={"/pictures/icons/clockgreen.svg"} />
-            <Points text={hours} imgsrc="/pictures/icons/calendar.svg" />
-          </div>
-        </div>
-        <div className="font-[600] mt-3 mb-40">
-          <span className="text-[40px]">قیمت کلاس: </span>
-          <span className="text-[60px]">{price}</span>
-        </div>
-        <div className="flex text-[30px] gap-5 font-[600] absolute bottom-20">
           <Link
-            className="bg-thisdarkgreen px-6 rounded-2xl min-w-[480px] text-thislightgreen h-[80px] flex justify-center items-center"
-            href={sabtNameLink}
+            href={tResumeLink}
+            className="border border-thisdarkgreen text-[16px] px-5 py-0.5 h-fit rounded-full hover:bg-thisdarkgreen hover:text-thislightgreen"
           >
-            ثبت‌نام کلاس
-          </Link>
-          <Link
-            className="border-2 px-6 border-thisdarkgreen rounded-2xl min-w-[277px] h-[80px] flex  justify-center items-center "
-            href={infoLink}
-          >
-            اطلاعات بیشتر
+            رزومه استاد
           </Link>
         </div>
       </div>
-      <Image
-        className={"-ml-20"}
-        src={imgsrc}
-        height={460}
-        width={580}
-        alt=""
-      />
+      <div className="flex gap-5 items-center">
+        <Image
+          src={"/pictures/icons/clockgreen.svg"}
+          width={30}
+          height={30}
+          alt=""
+        />
+        <div className="text-[25px] font-[500]">{hours}</div>
+      </div>
+      <div className="mt-3 flex gap-2 items-end">
+        <span className="text-[50px] font-[700]  leading-7">{price}</span>
+        <span className="text-[25px] font-[600] leading-3">تومان</span>
+      </div>
+      <Link
+        className="text-[25px] font-[600] opacity-75 mt-3 underline"
+        href={infoLink}
+      >
+        مشاهده اطلاعات بیشتر دوره
+      </Link>
+      <Link
+        className="bg-thisdarkgreen px-6 rounded-2xl w-full text-thislightgreen h-[80px] flex justify-center items-center text-[30px] font-[600]"
+        href={sabtNameLink}
+      >
+        ثبت‌نام کلاس
+      </Link>
     </div>
   );
 }
