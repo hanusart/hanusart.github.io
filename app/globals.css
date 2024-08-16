@@ -95,3 +95,13 @@ input::-webkit-inner-spin-button {
 input[type=number] {
   -moz-appearance: textfield;
 }
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden; /* Prevent horizontal scrolling */
+}
+
+.scaling-container {
+  transform-origin: top left; /* Ensure scaling happens from the top-left corner */
+  width: 100vw; /* Make the container width 100% of the viewport */
+}

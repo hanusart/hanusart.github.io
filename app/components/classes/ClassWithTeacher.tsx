@@ -2,24 +2,20 @@ import Link from "next/link";
 import Image from "next/image";
 export default function ClassWithTeacher({
   title,
-  desc,
   imgsrc,
   tName,
   tResumeLink,
   tImgSrc,
-  jalasat,
   hours,
   price,
   infoLink,
   sabtNameLink,
 }: {
   title: any;
-  desc: any;
   imgsrc: string;
   tName: string;
   tResumeLink: string;
   tImgSrc: string;
-  jalasat: string;
   hours: string;
   price: string;
   infoLink: string;

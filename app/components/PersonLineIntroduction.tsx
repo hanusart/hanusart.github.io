@@ -4,43 +4,38 @@ export default function PersonLineIntroduction({
   imgsrc,
   university,
   field,
-  bgColor,
-  borderColor,
+  colorCode,
   role,
 }: {
   name: string;
   imgsrc: string;
   university: string;
   field: string;
-  bgColor: string;
-  borderColor: string;
+  colorCode: string;
   role: string;
 }) {
   return (
     <div className="group mb-40">
       <div
-        className={`h-[250px] w-[250px] absolute mix-blend-color -mb-[250px] ${bgColor} rounded-full`}
+        className={`h-[250px] w-[250px] absolute mix-blend-color -mb-[250px] bg-[${colorCode}] rounded-full`}
       ></div>
       <Image
-        className={`rounded-full ${bgColor}`}
+        className={`rounded-full bg-[#${colorCode}]`}
         src={imgsrc}
         height={250}
         width={250}
         alt=""
       />
       <div
-        className={`flex flex-col mr-10 border-r-[3px] pr-5 m-[-60px] absolute z-10 ${borderColor}`}
+        className={`flex flex-col mr-10 border-r-[3px] pr-5 m-[-60px] absolute z-10 border-[#${colorCode}]`}
       >
         <div className="h-[80px] w-1"></div>
         <div className="text-[20px] font-[600]">{name}</div>
-        <div className="text-[17px] font-[400] mt-2">
-          {role}
-        </div>
+        <div className="text-[17px] font-[400] mt-2">{role}</div>
         <div className="text-[17px] font-[400] h-0 overflow-hidden group-hover:h-12 group-hover:mt-4">
           <div>{field}</div>
           <div>{university}</div>
         </div>
-
       </div>
     </div>
   );

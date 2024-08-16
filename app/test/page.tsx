@@ -1,12 +1,9 @@
 import InfoBox from "../components/InfoBox";
 import ClassWithPoints from "../components/classes/ClassWithPoints";
-import {
-  MoshaverRaigan,
-  ErtebatBaMoshaver,
-  SabtName,
-  SabtNameClass,
-} from "@/Data/buttonLinks";
-export default function page() {
+import { MoshaverRaigan, SabtName } from "@/Data/buttonLinks";
+import { getClassWithPoints } from "@/services/getClassWithPoints";
+export default async function page() {
+  const data = await getClassWithPoints();
   return (
     <div className="max-w-screen-xl px-10">
       <InfoBox
@@ -70,7 +67,7 @@ export default function page() {
         secondaryButton={null}
         PictureLeft={false}
       />
-       <InfoBox
+      <InfoBox
         title={<span className="text-nowrap">لورم ایپسوم متن ساختگی</span>}
         desc={
           <span className="opacity-50">
@@ -90,20 +87,31 @@ export default function page() {
         secondaryButton={null}
         PictureLeft
       />
-      <ClassWithPoints
-          title="کلاس طراحی هانوس / ویژه آزمون عملی"
-          desc={
-            "به سایت هانوس خوش آمدید! ما تیمی از متخصصان و علاقمندان به هنر هستیم که با هدف کمک به داوطلبان کنکور هنر تشکیل شده‌ایم. سایت ما منابع، مشاوره‌ها و نیاز های یک کنکوری  را برای هنرجویانی که قصد دارند."
-          }
+      {data.data[0] && (
+        <ClassWithPoints
+          key={data.data[0].id}
+          title={data.data[0].attributes.name}
+          desc={data.data[0].attributes.description}
           imgsrc="/pictures/InfoBoxPic/InfoBoxPic20.png"
-          tName={"مدرس: نادر امیرخانی"}
-          jalasat={"تعداد جلسات : ۲۰ جلسه"}
-          hours={"۴۰ ساعت آموزش مفید و کاربردی"}
-          price={"۷/۵۰۰/۰۰۰"}
+          tName={
+            "مدرس: " + data.data[0].attributes.teacher.data.attributes.name
+          }
+          jalasat={
+            "تعداد جلسات: " +
+            data.data[0].attributes.number_of_sessions +
+            " جلسه"
+          }
+          hours={
+            data.data[0].attributes.number_of_hours +
+            " ساعت آموزش مفید و کاربردی"
+          }
+          support={data.data[0].attributes.support}
+          price={data.data[0].attributes.price}
           sabtNameLink=""
           infoLink=""
-          bgColor="bg-[#FAF3FF]"
+          colorCode={"bg-[#FAF3FF]"}
         />
+      )}
     </div>
   );
 }

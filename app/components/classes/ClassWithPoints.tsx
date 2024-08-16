@@ -10,7 +10,8 @@ export default function ClassWithPoints({
   price,
   infoLink,
   sabtNameLink,
-  bgColor,
+  support,
+  colorCode,
 }: {
   title: any;
   desc: any;
@@ -21,15 +22,18 @@ export default function ClassWithPoints({
   price: string;
   infoLink: string;
   sabtNameLink: string;
-  bgColor: string;
+  support: string;
+  colorCode: string;
 }) {
   return (
     <div
-      className={`relative w-full h-fit rounded-2xl flex px-10 py-20 max-w-screen-xl items-center ${bgColor}`}
+      className={`relative w-full h-fit rounded-2xl flex px-10 py-20 max-w-screen-xl items-center ${colorCode}`}
     >
       <div className="flex flex-col text-right justify-around mx-10 min-h-[550px]">
         <div>
-          <div className="absolute text-[60px] font-[600] text-nowrap top-20">{title}</div>
+          <div className="absolute text-[60px] font-[600] text-nowrap top-20">
+            {title}
+          </div>
           <div className="text-[30px] font-[400] w-[620px] opacity-50 mt-32">
             {desc}
           </div>
@@ -39,10 +43,7 @@ export default function ClassWithPoints({
             <Points text={tName} imgsrc={"/pictures/icons/teacher.svg"} />
             <Points text={jalasat} imgsrc={"/pictures/icons/clock.svg"} />
             <Points text={hours} imgsrc="/pictures/icons/calendarpurple.svg" />
-            <Points
-              text={"پشتیبانی کامل برای اطمینان خاطر هنرجویان"}
-              imgsrc="/pictures/icons/userheadset.svg"
-            />
+            <Points text={support} imgsrc="/pictures/icons/userheadset.svg" />
           </div>
         </div>
         <div className="font-[600] mt-10 mb-32">

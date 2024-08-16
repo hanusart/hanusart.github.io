@@ -2,8 +2,10 @@ import InfoBox from "@/app/components/InfoBox";
 import Image from "next/image";
 import Link from "next/link";
 import ClassWithPoints from "@/app/components/classes/ClassWithPoints";
-import { ErtebatBaMoshaver, MoshaverRaigan, SabtNameClass } from "@/Data/buttonLinks";
-export default function page() {
+import { MoshaverRaigan } from "@/Data/buttonLinks";
+import { getClassWithPoints } from "@/services/getClassWithPoints";
+export default async function page() {
+  const data = await getClassWithPoints();
   return (
     <div className="max-w-[1200px] flex flex-col items-center scale-to-view">
       <InfoBox
@@ -26,20 +28,31 @@ export default function page() {
         secondaryButton={MoshaverRaigan}
         PictureLeft={false}
       />
-      <ClassWithPoints
-        title="کلاس طراحی هانوس / ویژه آزمون عملی"
-        desc={
-          "به سایت هانوس خوش آمدید! ما تیمی از متخصصان و علاقمندان به هنر هستیم که با هدف کمک به داوطلبان کنکور هنر تشکیل شده‌ایم. سایت ما منابع، مشاوره‌ها و نیاز های یک کنکوری  را برای هنرجویانی که قصد دارند."
-        }
-        imgsrc="/pictures/InfoBoxPic/InfoBoxPic20.png"
-        tName={"مدرس: نادر امیرخانی"}
-        jalasat={"تعداد جلسات : ۱۰۰ جلسه"}
-        hours={"۳۰۰ ساعت آموزش مفید و کاربردی"}
-        price={"۷/۵۰۰/۰۰۰"}
-        sabtNameLink=""
-        infoLink=""
-        bgColor="bg-[#FAF3FF]"
-      />
+      {data.data[0] && (
+        <ClassWithPoints
+          key={data.data[0].id}
+          title={data.data[0].attributes.name}
+          desc={data.data[0].attributes.description}
+          imgsrc="/pictures/InfoBoxPic/InfoBoxPic20.png"
+          tName={
+            "مدرس: " + data.data[0].attributes.teacher.data.attributes.name
+          }
+          jalasat={
+            "تعداد جلسات: " +
+            data.data[0].attributes.number_of_sessions +
+            " جلسه"
+          }
+          hours={
+            data.data[0].attributes.number_of_hours +
+            " ساعت آموزش مفید و کاربردی"
+          }
+          support={data.data[0].attributes.support}
+          price={data.data[0].attributes.price}
+          sabtNameLink=""
+          infoLink=""
+          colorCode={"bg-[#FAF3FF]"}
+        />
+      )}
     </div>
   );
 }

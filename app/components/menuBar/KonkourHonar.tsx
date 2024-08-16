@@ -8,7 +8,7 @@ export default function KonkourHonar() {
   });
   return (
     <div className="absolute z-50 bg-white top-18 rounded-2xl p-6 drop-shadow-2xl w-[810px] h-fit">
-      <MenuBarTitle name="درباره کنکور هنر" link="konkour/" />
+      <MenuBarTitle name="درباره کنکور هنر" link="/konkour" />
       <hr className="border my-5 border-thislightpurple rounded-full opacity-60"></hr>
       <MenuBarTitle name="رشته‌های کنکور هنر" link="" />
       <div className="flex flex-wrap justify-between gap-y-2 mt-5">{options}</div>

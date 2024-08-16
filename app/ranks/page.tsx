@@ -1,20 +1,10 @@
 import InfoBox from "../components/InfoBox";
 import Image from "next/image";
 import { SabtName, ErtebatBaMoshaver } from "@/Data/buttonLinks";
-export default function Page() {
-  const componentsArray = [];
-  for (let i = 0; i < 20; i++) {
-    componentsArray.push(
-      <Ranks
-        key={i}
-        imgsrc="/stockperson.png"
-        name="فاطمه زهرا کریمی"
-        rank="۱۰"
-        field="نقاشی"
-        university="دانشگاه هنر"
-      />
-    );
-  }
+import { getTopStudents } from "@/services/getTopStudents";
+import { TopStudentType } from "@/Types/TopStudentType";
+export default async function Page() {
+  const data = await getTopStudents();
   return (
     <div className="max-w-screen-xl px-10 flex flex-col items-center">
       <InfoBox
@@ -39,23 +29,32 @@ export default function Page() {
         از طراحان گرافیک است.
       </div>
       <div className="flex flex-wrap w-full justify-around gap-y-10 gap-x-3">
-        {componentsArray}
+        {Array.isArray(data.data) &&
+          data.data.map((student: TopStudentType) => (
+            <Ranks
+              key={student.id}
+              name={student.attributes.name}
+              rank={student.attributes.rank}
+              major={student.attributes.major}
+              university={student.attributes.university}
+              imgsrc=""
+            />
+          ))}
       </div>
     </div>
   );
 }
-
 function Ranks({
   name,
   imgsrc,
   rank,
-  field,
+  major,
   university,
 }: {
   name: string;
   imgsrc: string;
   rank: string;
-  field: string;
+  major: string;
   university: string;
 }) {
   return (
@@ -69,7 +68,7 @@ function Ranks({
       />
       <div className="text-thislightpurple my-5">{name}</div>
       <div className="font-[700] text-[25px] mt-2">رتبه {rank}</div>
-      <div className="text-thislightpurple mt-2">{field}</div>
+      <div className="text-thislightpurple mt-2">{major}</div>
       <div className="text-thislightpurple mt-2 mb-2">{university}</div>
     </div>
   );
