@@ -19,16 +19,21 @@ export default function DanestaniHonar() {
     );
   }
   return (
-    <div className="bg-thislightgreen text-thisdarkgreen mt-20 w-dvw h-fit flex flex-col items-center">
-      <div className="text-[48px] mt-20 font-[600]">آشنایی با اساتید هانوس</div>
-      <div className="text-[30px] w-[627px] mt-8 text-center opacity-75">
+    <div className="bg-thislightgreen text-thisdarkgreen mt-20 w-dvw h-fit flex flex-col items-center px-10">
+      <div className="text-[48px] font-[600] max-md:text-[32px] w-full text-center mt-20">
+        دانستنی های هنر
+      </div>
+      <div className="text-[30px] w-[627px] mt-8 text-center opacity-75 max-md:w-full max-md:text-[20px]">
         لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده
         از طراحان گرافیک است.
       </div>
-      <div className="flex justify-between mt-10 w-[1200px]">
+      <div className="flex justify-around mt-10 w-full max-w-[1300px] flex-wrap gap-y-4">
         {prepre}
       </div>
-      <Link href={"/blog"} className="flex items-center gap-2 text-[25px] text-[#355C4680] font-[600] w-[1200px] justify-end my-10">
+      <Link
+        href={"/blog"}
+        className="flex items-center gap-2 text-[25px] text-[#355C4680] font-[600] w-[1200px] justify-end my-10"
+      >
         <div>مشاهده بیشتر</div>
         <svg
           width="25"

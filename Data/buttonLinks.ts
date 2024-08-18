@@ -22,3 +22,11 @@ export const TamasBaMa = {
   link: "/contact",
   name: "تماس با ما",
 };
+export const DarbareMa = {
+  link: "/about",
+  name: "درباره ما",
+};
+export const KharidPKG = {
+  link: "/classes/offline",
+  name: "خرید پکیج",
+};

@@ -2,13 +2,13 @@ import Link from "next/link";
 import Image from "next/image";
 export default function AshnaeiMoshaverin() {
   return (
-    <div className="w-full mt-20 max-w-screen-xl flex flex-col items-center max-md:w-screen overflow-x-hidden scro">
-      <div className="text-[48px] font-[600]">آشنایی با گروه مشاورین هانوس</div>
-      <div className="text-[30px] font-[400] w-[627px] mt-8 text-center text-[#47195980]">
+    <div className="w-full mt-20 max-w-screen-xl flex flex-col items-center max-md:w-screen max-md:mt-10 max-md:px-10">
+      <div className="text-[48px] font-[600] max-md:text-[32px] w-full text-center">آشنایی با گروه مشاورین هانوس</div>
+      <div className="text-[30px] w-[627px] mt-8 text-center opacity-75 max-md:w-full max-md:text-[20px]">
         لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده
         از طراحان گرافیک است.
       </div>
-      <div className="flex justify-between w-full h-[500px] mt-12">
+      <div className="flex justify-between w-full h-[500px] mt-12 flex-wrap max-md:mt-0 max-md:h-fit max-md:mb-28">
         <Moshaver
           name="نادر امیرخانی"
           field="کارشناس نقاشی"
@@ -74,7 +74,7 @@ function Moshaver({
   borderColor: string;
 }) {
   return (
-    <div className="group">
+    <div className="group max-md:scale-[60%] max-md:-mx-[60px] max-md:mb-12">
       <div className={`h-[250px] w-[250px] absolute mix-blend-color -mb-[250px] ${bgColor} rounded-full`}></div>
       <Image
         className={`rounded-full ${bgColor} `}
@@ -91,11 +91,11 @@ function Moshaver({
         <div className="text-[20px] font-[400] opacity-50 mt-2">
           {university}
         </div>
-        <div className="text-[20px] font-[400] opacity-50 h-0 overflow-hidden group-hover:h-7 group-hover:mt-4">
+        <div className="text-[20px] font-[400] opacity-50 h-0 overflow-hidden group-hover:h-7 group-hover:mt-4 max-md:h-7 max-md:mt-4">
           {field}
         </div>
         <Link
-          className={`group-hover:mt-4 text-[14px] px-5 rounded-full w-fit h-0 overflow-hidden group-hover:py-2 group-hover:h-fit group-hover:border-[0.5px] border-thispurple ${resumeHoverColor}`}
+          className={`text-[14px] px-5 rounded-full w-fit h-0 overflow-hidden group-hover:mt-4 group-hover:py-2 group-hover:h-fit group-hover:border-[0.5px] max-md:mt-4 max-md:py-2 max-md:h-fit max-md:border-[0.5px] border-thispurple ${resumeHoverColor}`}
           href={resumeLink}
         >
           مشاهده رزومه مشاور
