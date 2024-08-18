@@ -3,11 +3,11 @@ import Link from "next/link";
 export default function TopBar() {
   return (
     <div className="w-full flex justify-center">
-      <div className="flex text-thispurple gap-6 w-full max-w-screen-xl align-middle px-10 my-10">
+      <div className="flex text-thispurple gap-6 w-full max-w-screen-xl align-middle px-10 max-md:px-5 my-10">
         <Image src={"/logo.png"} height={80} width={80} alt="hanus logo" />
         <form className="flex w-full">
           <input
-            className="w-full bg-thisextralightpurple h-[80px] placeholder-thislightpurple px-6 rounded-r-2xl"
+            className="w-full bg-thisextralightpurple h-[80px] placeholder-thislightpurple px-6 rounded-r-2xl rounded-l-none text-[18px]"
             type="search"
             name="searchBox"
             id="searchBox"
@@ -26,7 +26,7 @@ export default function TopBar() {
             />
           </button>
         </form>
-        <div className="flex gap-6 text-[20px] font-[600]">
+        <div className="max-md:hidden flex gap-6 text-[20px] font-[600]">
           <Link
             href={"/"}
             className="border border-thispurple rounded-2xl w-[175px] text-center content-center"

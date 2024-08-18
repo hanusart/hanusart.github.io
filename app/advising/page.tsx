@@ -12,7 +12,7 @@ export default function page() {
     name: "ثبت‌نام کلاس",
   };
   return (
-    <div className="w-full">
+    <div className="w-full flex flex-col items-center">
       <InfoBox
         title={<span>گروه مشاوره و برنامه ریزی تیم هانوس</span>}
         desc={<LoremDesc />}

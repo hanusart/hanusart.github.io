@@ -14,7 +14,7 @@ export default function KonkourHonar() {
     );
   });
   return (
-    <div className="absolute z-50 bg-white top-18 rounded-2xl p-6 drop-shadow-2xl w-[810px] h-fit">
+    <div className="md:absolute z-50 bg-white top-18 rounded-2xl p-6 drop-shadow-2xl w-[810px] max-md:w-fit h-fit max-md:h-[300px] overflow-scroll max-md:mt-5">
       <MenuBarTitle name="درباره آزمون عملی" link="/test" />
       <hr className="border my-5 border-thislightpurple rounded-full opacity-60"></hr>
       <MenuBarTitle name="رشته‌های آزمون عملی" link="" />

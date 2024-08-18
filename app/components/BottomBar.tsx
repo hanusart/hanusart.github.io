@@ -3,19 +3,19 @@ import Link from "next/link";
 export default function BottomBar() {
   return (
     <div className="w-full bg-[#FFE9E940] text-thispurple mt-20">
-      <div className="flex justify-around py-20 items-center">
-        <div className="w-[410px]">
-          <div className="flex text-[20px] items-center gap-4 mb-6">
+      <div className="flex justify-around py-20 items-center max-md:flex-col max-md:px-10">
+        <div className="w-[410px] max-md:w-full">
+          <div className="flex items-center gap-4 mb-6 max-md:justify-center">
             <Image src={"/logo.png"} height={1} width={72} alt="" />
-            <div className="text-[30px] font-[600]">گروه کنکور هنر هانوس</div>
+            <div className="text-[30px] font-[600] max-md:text-[20px]">گروه کنکور هنر هانوس</div>
           </div>
-          <div className="text-thislightpurple text-[25px]">
+          <div className="text-thislightpurple text-[25px] max-md:text-[18px] max-md:text-center">
             لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
             استفاده از طراحان گرافیک است. چاپگرها و متون بلکه روزنامه و مجله در
             ستون
           </div>
         </div>
-        <div className="flex gap-20">
+        <div className="flex gap-x-20 max-md:flex-col max-md:w-full max-md:my-10">
           <div>
             <LinkItems text="کنکور هنر" link="" />
             <LinkItems text="آزمون عملی" link="" />
@@ -79,7 +79,7 @@ function LinkItems({ text, link }: { text: string; link: string }) {
   return (
     <Link
       href={link}
-      className="flex items-center gap-2 text-[30px] text-thislightpurple hover:text-thispurple mb-2"
+      className="flex items-center gap-2 text-[30px] max-md:text-[20px] text-thislightpurple hover:text-thispurple mb-2"
     >
       <div className="w-1.5 h-1.5 rounded-full bg-thispurple"></div>
       {text}

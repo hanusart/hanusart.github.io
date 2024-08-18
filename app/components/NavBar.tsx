@@ -11,7 +11,7 @@ import KelasHayeMa from "./menuBar/KelasHayeMa";
 
 export default function NavBar() {
   return (
-    <div className="w-full bg-navbarpink text-thispurple text-[15px] flex justify-center h-[76px]">
+    <div className="max-md:hidden w-full bg-navbarpink text-thispurple text-[15px] flex justify-center h-[76px]">
       <div className="flex text-thispurple gap-6 w-full max-w-screen-xl align-middle px-10 justify-between text-[20px] font-[600]">
         <NavItems where="/" text={"خانه"} />
         <NavCat text={"کنکور هنر"} menu={<KonkourHonar />} />

@@ -27,18 +27,18 @@ export default function ClassWithPoints({
 }) {
   return (
     <div
-      className={`relative w-full h-fit rounded-2xl flex px-10 py-20 max-w-screen-xl items-center ${colorCode}`}
+      className={`relative  w-full h-fit rounded-2xl flex px-10 max-md:px-5 py-20 max-md:py-5 max-w-screen-xl items-center max-md:flex-col-reverse ${colorCode}`}
     >
-      <div className="flex flex-col text-right justify-around mx-10 min-h-[550px]">
+      <div className="flex flex-col text-right justify-around mx-10 min-h-[550px] max-md:w-full">
         <div>
-          <div className="absolute text-[60px] font-[600] text-nowrap top-20">
+          <div className="absolute text-[60px] font-[600] text-nowrap top-20 max-md:relative max-md:text-[30px] w-full max-md:text-center">
             {title}
           </div>
-          <div className="text-[30px] font-[400] w-[620px] opacity-50 mt-32">
+          <div className="text-[30px] font-[400] w-[620px] opacity-50 mt-32 max-md:text-[20px] max-md:w-full max-md:text-center">
             {desc}
           </div>
         </div>
-        <div className="mt-10">
+        <div className="my-10">
           <div className="flex flex-col gap-2 mr-4">
             <Points text={tName} imgsrc={"/pictures/icons/teacher.svg"} />
             <Points text={jalasat} imgsrc={"/pictures/icons/clock.svg"} />
@@ -46,40 +46,51 @@ export default function ClassWithPoints({
             <Points text={support} imgsrc="/pictures/icons/userheadset.svg" />
           </div>
         </div>
-        <div className="font-[600] mt-10 mb-32">
-          <span className="text-[40px]">قیمت کلاس: </span>
-          <span className="text-[60px]">{price}</span>
+        <div className="w-full flex mb-36 mt-4 max-md:mb-10 gap-2 items-end max-md:mt-0 max-md:justify-center">
+          <span className="text-[50px] font-[700]  leading-7 max-md:text-[35px] max-md:leading-5">
+            {price}
+          </span>
+          <span className="text-[25px] font-[600] leading-3 max-md:text-[20px]">
+            تومان
+          </span>
         </div>
-        <div className="flex text-[30px] gap-5 font-[600] absolute bottom-20">
+
+        <div className="flex items-center text-[30px] gap-x-5 gap-y-5 font-[600] md:absolute md:bottom-20 max-md:text-[20px] max-md:flex-col text-nowrap">
           <Link
-            className="bg-thispurple px-6 rounded-2xl min-w-[480px] text-thispink h-[80px] flex justify-center items-center"
-            href={sabtNameLink}
+            className="text-[25px] font-[600] opacity-75 mt-3 max-md:mt-0 underline max-md:text-[18px] md:hidden"
+            href={infoLink}
+          >
+            مشاهده اطلاعات بیشتر دوره
+          </Link>
+          <Link
+            className="bg-thispurple px-6 rounded-xl w-[482px] text-thispink h-[80px] flex justify-center items-center max-md:w-full max-md:h-fit py-4"
+            href={""}
           >
             ثبت‌نام کلاس
           </Link>
           <Link
-            className="border-2 px-6 border-thispurple rounded-2xl min-w-[277px] h-[80px] flex  justify-center items-center "
-            href={infoLink}
+            className="max-md:hidden border-2 px-6 border-thispurple rounded-xl w-[277px] h-[80px] flex  justify-center items-center max-md:w-full max-md:h-fit py-3"
+            href={""}
           >
             اطلاعات بیشتر
           </Link>
         </div>
       </div>
-      <Image
-        className={"-ml-20"}
-        src={imgsrc}
-        height={460}
-        width={580}
-        alt=""
-      />
+      <div className="w-[580px] max-md:w-[80%] aspect-square relative -ml-20 max-md:ml-0 max-md:-mt-20 max-md:-mb-16">
+        <Image src={imgsrc} fill alt="" objectFit="contain" />
+      </div>
     </div>
   );
 }
 function Points({ text, imgsrc }: { text: string; imgsrc: string }) {
   return (
-    <div className="flex gap-5 items-center">
-      <Image src={imgsrc} width={30} height={30} alt="" />
-      <div className="text-[25px] font-[500]">{text}</div>
+    <div className="flex items-start gap-5 mt-5 max-md:mt-3 max-md:gap-3">
+      <div className="h-8 max-md:h-6 aspect-square relative">
+        <Image src={imgsrc} fill alt="" />
+      </div>
+      <div className="text-[30px] leading-8 font-[500] max-md:text-[18px] max-md:leading-6">
+        {text}
+      </div>
     </div>
   );
 }
