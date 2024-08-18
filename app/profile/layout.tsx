@@ -7,7 +7,7 @@ export default function ProfileLayout({
   params: { id: string }
 }) {
   return (
-    <div className="flex w-full max-w-screen-xl px-10 gap-10">
+    <div className="flex w-full gap-10">
       <SideBar id={params.id}/>
       <>{children}</>
     </div>

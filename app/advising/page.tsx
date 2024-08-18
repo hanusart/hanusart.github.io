@@ -1,6 +1,7 @@
 import InfoBox from "../components/InfoBox";
 import AshnaeiMoshaveran from "../components/landing/AshnaeiMoshaveran";
 import Image from "next/image";
+import LoremDesc from "../components/loremDesc";
 export default function page() {
   const MoshaverRaigan = {
     link: "",
@@ -11,15 +12,10 @@ export default function page() {
     name: "ثبت‌نام کلاس",
   };
   return (
-    <div className="max-w-screen-xl px-10">
+    <div className="w-full">
       <InfoBox
         title={<span>گروه مشاوره و برنامه ریزی تیم هانوس</span>}
-        desc={
-          <div className="text-[#47195980] w-[506px]">
-            لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
-            استفاده از طراحان گرافیک است.
-          </div>
-        }
+        desc={<LoremDesc />}
         imgsrc="/pictures/InfoBoxPic/InfoBoxPic17.png"
         bgColor="bg-[#FFE7EF80]"
         hasButtons={true}
@@ -45,7 +41,7 @@ export default function page() {
         secondaryButton={null}
         PictureLeft={true}
       />
-      <div className="flex justify-between">
+      <div className="flex justify-between gap-5">
         <AdviseType
           text="مشاوره و برنامه ریزی ماهیانه"
           imgsrc="/pictures/InfoBoxPic/BoxPic1.png"
@@ -60,9 +56,13 @@ export default function page() {
 }
 function AdviseType({ text, imgsrc }: { text: string; imgsrc: string }) {
   return (
-    <div className="w-fit p-16 flex items-center bg-[#D9FF8E33] hover:bg-[#D9FF8E80] rounded-3xl hover:rounded-full gap-10">
-      <Image src={imgsrc} height={220} width={220} alt="" />
-      <div className="text-[35px] font-[600] w-[180px]">{text}</div>
+    <div className="w-fit p-16 flex items-center bg-[#D9FF8E33] hover:bg-[#D9FF8E80] rounded-3xl hover:rounded-full gap-x-10 max-md:flex-col max-md:p-7">
+      <div className="w-[220px] aspect-square relative max-md:w-full max-md:-mt-20 max-md:mb-2">
+        <Image src={imgsrc} fill alt="" objectFit="contain" />
+      </div>
+      <div className="text-[35px] font-[600] w-[180px] max-md:text-center max-md:text-[20px] max-md:w-full">
+        {text}
+      </div>
     </div>
   );
 }

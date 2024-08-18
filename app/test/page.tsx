@@ -2,10 +2,11 @@ import InfoBox from "../components/InfoBox";
 import ClassWithPoints from "../components/classes/ClassWithPoints";
 import { MoshaverRaigan, SabtName } from "@/Data/buttonLinks";
 import { getClassWithPoints } from "@/services/getClassWithPoints";
+import LoremDesc from "../components/loremDesc";
 export default async function page() {
   const data = await getClassWithPoints();
   return (
-    <div className="max-w-screen-xl px-10">
+    <div className="w-full">
       <InfoBox
         title={
           <>
@@ -13,12 +14,7 @@ export default async function page() {
             <div>با تیم هانوس</div>
           </>
         }
-        desc={
-          <div className="opacity-50 w-[500px]">
-            لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
-            استفاده از طراحان گرافیک است.
-          </div>
-        }
+        desc={<LoremDesc />}
         imgsrc="/pictures/InfoBoxPic/InfoBoxPic22.png"
         bgColor="bg-[#FFE7EF80]"
         hasButtons
@@ -47,7 +43,7 @@ export default async function page() {
         PictureLeft
       />
       <InfoBox
-        title={<div className="w-[650px]">لورم ایپسوم متن ساختگی</div>}
+        title={<div className="text-nowrap">لورم ایپسوم متن ساختگی</div>}
         desc={
           <div className="opacity-50">
             <div>

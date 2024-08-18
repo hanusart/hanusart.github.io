@@ -4,7 +4,7 @@ export default function NoClass() {
   return (
     <div className="w-full flex flex-col gap-y-10 justify-center items-center h-[90%] mt-20">
       <div className="text-[#47195980] text-[30px] font-[600]">
-        شما هنوز در دوره ای ثبت نام نکرده اید
+        شما هنوز در دوره ای ثبت‌نام نکرده اید
       </div>
       <Image
         src={"/pictures/profile/noclass.png"}

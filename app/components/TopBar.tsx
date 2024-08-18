@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 export default function TopBar() {
   return (
-    <div className="flex justify-center">
+    <div className="w-full flex justify-center">
       <div className="flex text-thispurple gap-6 w-full max-w-screen-xl align-middle px-10 my-10">
         <Image src={"/logo.png"} height={80} width={80} alt="hanus logo" />
         <form className="flex w-full">

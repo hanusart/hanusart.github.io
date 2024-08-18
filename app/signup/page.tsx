@@ -1,6 +1,6 @@
 export default function page() {
   return (
-    <div className="max-w-screen-xl px-10">
+    <div className="w-full">
       <form
         id="informationForm"
         action="post"

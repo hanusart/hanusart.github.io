@@ -9,7 +9,7 @@ import RotbeHayeBartar from "./components/landing/RotbeHayeBartar";
 import DanestaniHonar from "./components/landing/DanestaniHonar";
 export default function Home() {
   return (
-    <div className="flex flex-col items-center w-full text-thispurple max-w-screen-xl px-10">
+    <div className="flex flex-col items-center w-full">
       <DarJostojo/>
       <MorefiClasses/>
       <AshnaeiBaAsatid/>

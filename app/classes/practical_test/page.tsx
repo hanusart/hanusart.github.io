@@ -4,23 +4,19 @@ import Link from "next/link";
 import ClassWithPoints from "@/app/components/classes/ClassWithPoints";
 import { MoshaverRaigan } from "@/Data/buttonLinks";
 import { getClassWithPoints } from "@/services/getClassWithPoints";
+import LoremDesc from "@/app/components/loremDesc";
 export default async function page() {
   const data = await getClassWithPoints();
   return (
-    <div className="max-w-[1200px] flex flex-col items-center scale-to-view">
+    <div className="w-full flex flex-col items-center">
       <InfoBox
         title={
           <>
-            <div className="text-nowrap">ثبت نام کلاس کنکور عملی</div>
+            <div className="text-nowrap">ثبت‌نام کلاس کنکور عملی</div>
             <div className="text-nowrap">طراحی با تیم هانوس</div>
           </>
         }
-        desc={
-          <div className="opacity-50 w-[500px]">
-            لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
-            استفاده از طراحان گرافیک است.
-          </div>
-        }
+        desc={<LoremDesc />}
         imgsrc="/pictures/InfoBoxPic/InfoBoxPic25.png"
         bgColor="bg-[#FFE7EF80]"
         hasButtons

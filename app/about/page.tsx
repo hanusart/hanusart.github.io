@@ -8,7 +8,7 @@ import {
 } from "@/Data/buttonLinks";
 export default function page() {
   return (
-    <div className="max-w-screen-xl px-10">
+    <div className="w-full">
       <InfoBox
         title="درباره‌ی ما"
         desc={
@@ -145,9 +145,11 @@ export default function page() {
 }
 function Points({ text, imgsrc }: { text: string; imgsrc: string }) {
   return (
-    <div className="flex gap-5 mt-4">
-      <Image src={imgsrc} width={30} height={30} alt="" />
-      <div className="text-[30px] font-[500]">{text}</div>
+    <div className="flex gap-5 mt-4 max-md:gap-3">
+      <div className="w-8 max-md:w-6 aspect-square relative">
+        <Image src={imgsrc} fill alt="" />
+      </div>
+      <div className="text-[30px] font-[500] max-md:text-[18px]">{text}</div>
     </div>
   );
 }

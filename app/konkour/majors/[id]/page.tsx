@@ -3,7 +3,7 @@ export default async function page({ params }: { params: { id: string } }) {
   const data = await getMajorIntro(params.id);
   console.log(data);
   return (
-    <div className="max-w-screen-xl w-full px-10">
+    <div className="w-full">
       {data.data != null ? (
         <>
           <div className="w-full text-[30px] font-[600]">

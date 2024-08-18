@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 export default function BottomBar() {
   return (
-    <div className="bg-[#FFE9E940] text-thispurple mt-20">
+    <div className="w-full bg-[#FFE9E940] text-thispurple mt-20">
       <div className="flex justify-around py-20 items-center">
         <div className="w-[410px]">
           <div className="flex text-[20px] items-center gap-4 mb-6">

@@ -3,20 +3,16 @@ import Image from "next/image";
 import { SabtName, ErtebatBaMoshaver } from "@/Data/buttonLinks";
 import { getTopStudents } from "@/services/getTopStudents";
 import { TopStudentType } from "@/Types/TopStudentType";
+import LoremDesc from "../components/loremDesc";
 export default async function Page() {
   const data = await getTopStudents();
   return (
-    <div className="max-w-screen-xl px-10 flex flex-col items-center">
+    <div className="w-full flex flex-col items-center">
       <InfoBox
         title=<div>
           رتبه های برتر <br></br>خانواده هانوس
         </div>
-        desc={
-          <div className="opacity-50 w-[506px]">
-            لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
-            استفاده از طراحان گرافیک است.
-          </div>
-        }
+        desc={<LoremDesc />}
         imgsrc="/pictures/InfoBoxPic/InfoBoxPic09.png"
         bgColor="bg-[#D18BFF1A]"
         PictureLeft={false}

@@ -3,11 +3,11 @@ import PeopleIntroduction from "@/app/components/PeopleIntroduction";
 import { SabtName, MoshaverRaigan } from "@/Data/buttonLinks";
 import { getTeachers } from "@/services/getTeachers";
 import { TeachersType } from "@/Types/TeachersType";
-
+import LoremDesc from "@/app/components/loremDesc";
 export default async function page() {
   const teachers = await getTeachers();
   return (
-    <div className="max-w-screen-xl px-10">
+    <div className="w-full">
       <InfoBox
         title={
           <>
@@ -15,12 +15,7 @@ export default async function page() {
             <div>تیم هانوس</div>
           </>
         }
-        desc={
-          <div className="text-[#47195980] w-[506px]">
-            لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
-            استفاده از طراحان گرافیک است.
-          </div>
-        }
+        desc={<LoremDesc />}
         imgsrc="/pictures/InfoBoxPic/InfoBoxPic24.png"
         bgColor="bg-[#FFE7EF80]"
         hasButtons={true}

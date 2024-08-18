@@ -1,4 +1,5 @@
 import InfoBox from "../components/InfoBox";
+import LoremDesc from "../components/loremDesc";
 import {
   MoshaverRaigan,
   ErtebatBaMoshaver,
@@ -7,7 +8,7 @@ import {
 } from "@/Data/buttonLinks";
 export default function page() {
   return (
-    <div className="max-w-screen-xl px-10">
+    <div className="w-full">
       <InfoBox
         title={
           <>
@@ -15,12 +16,7 @@ export default function page() {
             <div>با تیم هانوس</div>
           </>
         }
-        desc={
-          <div className="opacity-50 w-[500px]">
-            لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
-            استفاده از طراحان گرافیک است.
-          </div>
-        }
+        desc={<LoremDesc />}
         imgsrc="/pictures/InfoBoxPic/InfoBoxPic10.png"
         bgColor="bg-[#FFE7EF80]"
         hasButtons
@@ -49,7 +45,7 @@ export default function page() {
         PictureLeft
       />
       <InfoBox
-        title={<div className="w-[650px]">لورم ایپسوم متن ساختگی</div>}
+        title={<div className="text-nowrap">لورم ایپسوم متن ساختگی</div>}
         desc={
           <div className="opacity-50">
             <div>
@@ -72,18 +68,14 @@ export default function page() {
       <InfoBox
         title={<span>درک عمومی هنر</span>}
         desc={
-          <div className="text-[#47195980] w-[650px]">
+          <div className="text-[#47195980] w-[650px] max-md:w-full">
             <span>
               به سایت هانوس خوش آمدید! ما تیمی از متخصصان و علاقمندان به هنر
               هستیم که با هدف کمک به داوطلبان کنکور هنر تشکیل شده‌ایم. سایت ما
               منابع، مشاوره‌ها و نیاز های یک کنکوری را برای هنرجویانی که قصد
               دارند در مسیر کنکور هنر به اهداف رنگی خود برسند، ارائه می‌دهد.
             </span>
-            <div className="text-[25px] w-[700px] mt-10 flex flex-col gap-y-2">
-              <Point text={"لورم ایپسوم متن ساختگی با تولید سادگی"} />
-              <Point text={"لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم"} />
-              <Point text={"لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم"} />
-            </div>
+            <ListPoints />
           </div>
         }
         imgsrc="/pictures/InfoBoxPic/InfoBoxPic13.png"
@@ -103,11 +95,7 @@ export default function page() {
               منابع، مشاوره‌ها و نیاز های یک کنکوری را برای هنرجویانی که قصد
               دارند در مسیر کنکور هنر به اهداف رنگی خود برسند، ارائه می‌دهد.
             </span>
-            <div className="text-[25px] w-[700px] mt-10 flex flex-col gap-y-2">
-              <Point text={"لورم ایپسوم متن ساختگی با تولید سادگی"} />
-              <Point text={"لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم"} />
-              <Point text={"لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم"} />
-            </div>
+            <ListPoints />
           </div>
         }
         imgsrc="/pictures/InfoBoxPic/InfoBoxPic14.png"
@@ -127,11 +115,7 @@ export default function page() {
               منابع، مشاوره‌ها و نیاز های یک کنکوری را برای هنرجویانی که قصد
               دارند در مسیر کنکور هنر به اهداف رنگی خود برسند، ارائه می‌دهد.
             </span>
-            <div className="text-[25px] w-[700px] mt-10 flex flex-col gap-y-2">
-              <Point text={"لورم ایپسوم متن ساختگی با تولید سادگی"} />
-              <Point text={"لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم"} />
-              <Point text={"لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم"} />
-            </div>
+            <ListPoints />
           </div>
         }
         imgsrc="/pictures/InfoBoxPic/InfoBoxPic15.png"
@@ -151,11 +135,7 @@ export default function page() {
               منابع، مشاوره‌ها و نیاز های یک کنکوری را برای هنرجویانی که قصد
               دارند در مسیر کنکور هنر به اهداف رنگی خود برسند، ارائه می‌دهد.
             </span>
-            <div className="text-[25px] w-[700px] mt-10 flex flex-col gap-y-2">
-              <Point text={"لورم ایپسوم متن ساختگی با تولید سادگی"} />
-              <Point text={"لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم"} />
-              <Point text={"لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم"} />
-            </div>
+            <ListPoints />
           </div>
         }
         imgsrc="/pictures/InfoBoxPic/InfoBoxPic16.png"
@@ -170,9 +150,18 @@ export default function page() {
 }
 function Point({ text }: { text: string }) {
   return (
-    <div className="flex items-center gap-x-2">
-      <div className="h-3 w-3 rounded-full bg-thispurple"></div>
-      <div className="w-fit">{text}</div>
+    <div className="flex items-start gap-x-2">
+      <div className="w-3 max-md:w-2 aspect-square mt-3.5 rounded-full bg-thispurple"></div>
+      <div className="w-fit text-right">{text}</div>
+    </div>
+  );
+}
+function ListPoints() {
+  return (
+    <div className="text-[25px] max-md:text-[18px] w-[700px] max-md:w-full mt-10 flex flex-col gap-y-2">
+      <Point text={"لورم ایپسوم متن ساختگی با تولید سادگی"} />
+      <Point text={"لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم"} />
+      <Point text={"لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم"} />
     </div>
   );
 }

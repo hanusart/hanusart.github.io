@@ -1,3 +1,3 @@
 export default function Page() {
-  return <div>store</div>;
+  return <div className="w-full">store</div>;
 }

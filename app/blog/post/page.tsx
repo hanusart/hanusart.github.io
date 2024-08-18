@@ -6,7 +6,7 @@ import blogData from "@/Data/blogData.json";
 export default function page() {
   const data = blogData[0];
   return (
-    <div className="flex w-full max-w-screen-xl justify-between px-10 gap-8">
+    <div className="flex w-full justify-between gap-8">
       <div className="w-[790px]" key={data.id}>
         <Image
           className="rounded-2xl"

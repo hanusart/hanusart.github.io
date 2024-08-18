@@ -5,23 +5,16 @@ import { MoshaverRaigan } from "@/Data/buttonLinks";
 import { getClasses } from "@/services/getClasses";
 import { ClassesType } from "@/Types/ClassesType";
 import { getClassWithPoints } from "@/services/getClassWithPoints";
+import LoremDesc from "@/app/components/loremDesc";
 export default async function page() {
   const data = await getClasses();
   const data2 = await getClassWithPoints();
   return (
-    <div className="max-w-[1200px] flex flex-col items-center scale-to-view">
+    <div className="w-full flex flex-col items-center">
       <InfoBox
-        title={
-          <>
-            <div>ثبت نام کلاس های آفلاین</div>
-            <div>کنکور هنر با تیم هانوس</div>
-          </>
-        }
+        title={"ثبت‌نام کلاس‌های آفلاین کنکور هنر با تیم هانوس"}
         desc={
-          <div className="opacity-50 w-[500px]">
-            لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
-            استفاده از طراحان گرافیک است.
-          </div>
+          <LoremDesc/>
         }
         imgsrc="/pictures/InfoBoxPic/InfoBoxPic10.png"
         bgColor="bg-[#FFE7EF80]"

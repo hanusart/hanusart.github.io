@@ -2,17 +2,13 @@ import Image from "next/image";
 import Link from "next/link";
 import InfoBox from "../components/InfoBox";
 import { ErtebatBaMoshaver, ChannelTelegram } from "@/Data/buttonLinks";
+import LoremDesc from "../components/loremDesc";
 export default function Page() {
   return (
-    <div className="max-w-screen-xl px-10">
+    <div className="w-full">
       <InfoBox
         title="پاسخگوی هانوس بفرمایید!"
-        desc={
-          <div className="opacity-50 w-[506px]">
-            لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
-            استفاده از طراحان گرافیک است.
-          </div>
-        }
+        desc={<LoremDesc />}
         imgsrc="/pictures/InfoBoxPic/InfoBoxPic00.png"
         bgColor="bg-[#7DBEFF1A]"
         hasButtons

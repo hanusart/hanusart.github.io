@@ -38,7 +38,7 @@ export default function Page() {
   }, [currentSlide, SlideCount]);
 
   return (
-    <div className="max-w-[1200px] flex flex-col items-center scale-to-view">
+    <div className="w-full flex flex-col items-center">
       <div className="flex h-[784px] relative overflow-hidden rounded-3xl mb-20 max-xl:scale-90 max-xl:-my-10 max-lg:scale-75 max-lg:-my-20 max-md:scale-50 max-md:-my-44 max-sm:scale-[30%] max-sm:-my-64">
         <div className="flex justify-between w-[1200px] p-10 mt-[310px]">
           <div

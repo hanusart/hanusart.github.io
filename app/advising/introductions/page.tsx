@@ -3,17 +3,15 @@ import PeopleIntroduction from "@/app/components/PeopleIntroduction";
 import { SabtNameClass, MoshaverRaigan } from "@/Data/buttonLinks";
 import { getAdvisors } from "@/services/getAdvisors";
 import { AdvisorType } from "@/Types/AdvisorType";
+import LoremDesc from "@/app/components/loremDesc";
 export default async function page() {
   const data = await getAdvisors();
   return (
-    <div className="max-w-screen-xl px-10">
+    <div className="w-full">
       <InfoBox
         title={<span>گروه مشاوره و برنامه ریزی تیم هانوس</span>}
         desc={
-          <div className="text-[#47195980] w-[506px]">
-            لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
-            استفاده از طراحان گرافیک است.
-          </div>
+          <LoremDesc/>
         }
         imgsrc="/pictures/InfoBoxPic/InfoBoxPic17.png"
         bgColor="bg-[#FFE7EF80]"
