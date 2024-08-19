@@ -19,7 +19,7 @@ export default function SideBar({ id }: { id: string }) {
         <div className="">فاطمه زهرا کریمی</div>
         <div className="text-thislightpurple">۰۹۱۹۸۹۳۲۹۵۹</div>
       </div>
-      <div className="flex flex-col gap-y-3 rounded-2xl">
+      <div className="flex md:flex-col gap-y-3 rounded-2xl w-full max-md:flex-wrap justify-between">
         <Items
           link={`/profile/${id}`}
           name="کلاس های شما"
@@ -66,7 +66,7 @@ export default function SideBar({ id }: { id: string }) {
           red={false}
           iconUrl="/profile_icons/logout.svg"
           active={false}
-          textCSS="text-[#DF5D86]"
+          textCSS="text-red-400"
         />
       </div>
     </div>
@@ -90,14 +90,16 @@ function Items({
   return (
     <Link
       href={link}
-      className={` flex items-center justify-between px-3 py-4 gap-5 rounded-xl border border-[#FFE7EF] hover:bg-thisextralightpurple ${
+      className={` flex items-center justify-between px-3 py-4 gap-1 rounded-xl border border-[#FFE7EF] hover:bg-thisextralightpurple ${textCSS} w-full ${
         active ? "bg-[#4719591A]" : "bg-white/70"
       }`}
     >
-      <div className="flex gap-3 items-center">
-        <Image src={iconUrl} height={20} width={20} alt="" />
+      <div className="flex gap-3 items-center w-full">
+        <div className="h-[20px] aspect-square relative">
+          <Image src={iconUrl} fill alt="" />
+        </div>
         <div
-          className={`${textCSS} text-[20px] font-[600] text-thispurple/75 text-nowrap`}
+          className={`text-[20px] font-[600] text-thispurple/75 text-nowrap max-md:text-[15px] w-full`}
         >
           {name}
         </div>
