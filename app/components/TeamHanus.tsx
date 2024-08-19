@@ -4,13 +4,13 @@ import { getTeamHanus } from "@/services/getTeamHanus";
 export default async function TeamHanus() {
   const teamMembers = await getTeamHanus();
   return (
-    <div className="flex flex-col items-center mb-10">
-      <div className="text-[48px] font-[600]">تیم هانوس</div>
-      <div className="text-[30px] font-[400] opacity-75 w-[627px] mt-8 ">
+    <div className="flex flex-col items-center mb-10 max-md:mb-20 max-md:w-full px-5">
+      <div className="text-[48px] font-[600] max-md:text-[32px] ">تیم هانوس</div>
+      <div className="text-[30px] font-[400] opacity-75 w-[627px] mt-8 max-md:w-full max-md:text-[20px] text-center">
         لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده
         از طراحان گرافیک است. 
       </div>
-      <div className="gap-x-16 gap-y-10 mt-12 flex flex-wrap justify-center items-center max-w-screen-xl">
+      <div className="gap-x-10 gap-y-10 mt-12 flex flex-wrap justify-center items-center max-w-screen-xl max-md:gap-x-3">
         {Array.isArray(teamMembers.data) &&
           teamMembers.data.map((member: HanusTeamType) => (
             <PersonLineIntroduction

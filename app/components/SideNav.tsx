@@ -30,14 +30,14 @@ export default function SideNav() {
   const [showNav, setNav] = useState(false);
   return (
     <div className="md:hidden w-full bg-navbarpink text-thispurple text-[15px] flex items-center h-[76px] px-5 justify-between">
-      <div
+      <button
         className="w-8 aspect-square relative"
         onClick={() => {
           setNav((current) => !current);
         }}
       >
         <Image src={"/Menu.svg"} fill alt="" />
-      </div>
+      </button>
       <Link
         href={"/signup"}
         className="bg-thispurple text-thispink rounded-xl w-[175px] text-center content-center h-fit py-3 text-[18px]"

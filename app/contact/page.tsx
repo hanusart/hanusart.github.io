@@ -17,7 +17,7 @@ export default function Page() {
         PictureLeft={false}
       />
 
-      <div className="flex justify-between my-20">
+      <div className="flex justify-between my-20 max-md:flex-col gap-y-4 max-md:-mt-10">
         <ContactCard
           name="ایمیل"
           imgsrc="/email-buble.png"
@@ -47,7 +47,7 @@ export default function Page() {
               استفاده از طراحان گرافیک است. چاپگرها و متون بلکه روزنامه و مجله
               در ستون و سطر آن چنان که لازم است
             </span>
-            <div className="flex flex-col gap-4 mt-14 text-[30px] font-[600]">
+            <div className="flex flex-col gap-4 mt-14 font-[600] max-md:gap-2 max-md:mb-2">
               <Point
                 text="شماره تماس: ۰۹۳۳۴۵۹۷۲۹۷ "
                 imgsrc="pictures/icons/phone.svg"
@@ -83,22 +83,20 @@ function ContactCard({
   return (
     <Link
       href={link}
-      className="group flex bg-[#D18BFF1A] hover:bg-[#7DBEFF1A] w-[30%] h-[150px] items-center justify-around rounded-2xl px-5"
+      className="group flex bg-[#D18BFF1A] hover:bg-[#7DBEFF1A] w-[30%] h-[150px] items-center justify-around rounded-2xl px-5 max-md:w-full max-md:h-[100px]"
     >
-      <div className="w-[90px] group-hover:w-[60px] group-hover:mt-[-150px]">
+      <div className="relative w-[90px] aspect-square group-hover:w-[60px] md:group-hover:mt-[-150px] max-md:w-[60px]">
         <Image
           src={imgsrc}
-          layout="responsive"
-          width={100}
-          height={100}
+          fill
           alt=""
         />
       </div>
-      <div className="w-[65%] group-hover:mr-[-50%]">
-        <div className="font-[600] text-[30px] group-hover:opacity-50">
+      <div className="w-[65%] md:group-hover:mr-[-50%]">
+        <div className="font-[600] text-[30px] group-hover:opacity-50 max-md:opacity-50 max-md:text-[20px]">
           {name}
         </div>
-        <div className="text-[25px] h-0 overflow-hidden group-hover:h-fit">
+        <div className="text-[25px] h-0 overflow-hidden  group-hover:h-fit max-md:h-fit max-md:text-[16px]">
           {address}
         </div>
       </div>
@@ -107,9 +105,11 @@ function ContactCard({
 }
 function Point({ text, imgsrc }: { text: string; imgsrc: string }) {
   return (
-    <div className="flex gap-6 items-end">
-      <Image src={imgsrc} width={38} height={35} alt="" />
-      <div className="text-[30px] font-[500]">{text}</div>
+    <div className="flex gap-6 items-end max-md:gap-3 ">
+      <div className="h-[35px] aspect-square relative max-md:h-[20px] max-md:mb-1">
+        <Image src={imgsrc} fill objectFit="contain" alt="" />
+      </div>
+      <div className="text-[30px] font-[500] max-md:text-[20px]">{text}</div>
     </div>
   );
 }

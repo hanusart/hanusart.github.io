@@ -59,7 +59,7 @@ export default function InfoBox({
       </div>
       <div
         className={clsx("-ml-32 w-[580px] aspect-square relative max-md:m-0 max-md:w-[50dvw] max-md:-mt-[15dvw] max-md:mb-5", {
-          "-mr-32 -ml-0": PictureLeft,
+          "-mr-32 ml-0": PictureLeft,
         })}
       >
         <Image src={imgsrc} fill alt="" objectFit="contain" />

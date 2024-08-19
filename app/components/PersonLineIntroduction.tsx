@@ -15,24 +15,27 @@ export default function PersonLineIntroduction({
   role: string;
 }) {
   return (
-    <div className="group mb-40">
+    <div className="group mb-40 max-md:mb-32">
+      <div className="w-[250px] aspect-square relative max-md:w-[140px]">
+        <div
+          className={`aspect-square w-full absolute mix-blend-color -mb-[250px] bg-[${colorCode}] rounded-full`}
+        ></div>
+        <Image
+          className={`rounded-full bg-[#${colorCode}]`}
+          src={imgsrc}
+          fill
+          alt=""
+        />
+      </div>
       <div
-        className={`h-[250px] w-[250px] absolute mix-blend-color -mb-[250px] bg-[${colorCode}] rounded-full`}
-      ></div>
-      <Image
-        className={`rounded-full bg-[#${colorCode}]`}
-        src={imgsrc}
-        height={250}
-        width={250}
-        alt=""
-      />
-      <div
-        className={`flex flex-col mr-10 border-r-[3px] pr-5 m-[-60px] absolute z-10 border-[#${colorCode}]`}
+        className={`flex flex-col mr-10 border-r-[3px] pr-5 max-md:pr-3 m-[-60px] absolute z-10 border-[#${colorCode}] max-md:mr-3 max-md:w-32`}
       >
         <div className="h-[80px] w-1"></div>
-        <div className="text-[20px] font-[600]">{name}</div>
-        <div className="text-[17px] font-[400] mt-2">{role}</div>
-        <div className="text-[17px] font-[400] h-0 overflow-hidden group-hover:h-12 group-hover:mt-4">
+        <div className="text-[20px] font-[600] max-md:text-[16px]">{name}</div>
+        <div className="text-[17px] font-[400] mt-2 max-md:text-[14px] opacity-50">
+          {role}
+        </div>
+        <div className="text-[17px] font-[400] h-0 max-md:hidden overflow-hidden group-hover:h-12 group-hover:mt-4 max-md:h-12 max-md:mt-4">
           <div>{field}</div>
           <div>{university}</div>
         </div>
