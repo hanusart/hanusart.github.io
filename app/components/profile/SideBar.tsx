@@ -2,8 +2,12 @@
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import LogOut from "./LogOut";
+import { useState } from "react";
+
 export default function SideBar({ id }: { id: string }) {
   const path = usePathname();
+  const [showLogout, setLogout] = useState(false);
   return (
     <div className="bg-[#FFE7EF80] p-4 flex flex-col items-center gap-6 rounded-3xl mt-20 h-fit">
       <div className="p-2 rounded-full bg-[#FFE7EF] w-fit -mt-20">
@@ -60,14 +64,33 @@ export default function SideBar({ id }: { id: string }) {
           active={path.startsWith("/profile/support")}
           textCSS=""
         />
-        <Items
-          link={`/profile/${id}`}
-          name="خروج از حساب کاربری"
-          red={false}
-          iconUrl="/profile_icons/logout.svg"
-          active={false}
-          textCSS="text-red-400"
-        />
+        <button
+          onClick={() => {
+            setLogout((current) => !current);
+          }}
+          className="bg-white/70 flex items-center justify-between px-3 py-4 gap-1 rounded-xl border border-[#FFE7EF] hover:bg-thisextralightpurple ${textCSS} w-full"
+        >
+          <div className="flex gap-3 items-center w-full">
+            <div className="h-[20px] aspect-square relative">
+              <Image src={"/profile_icons/logout.svg"} fill alt="" />
+            </div>
+            <div
+              className={`text-[20px] font-[600] text-[#DF5D86] text-nowrap max-md:text-[15px] w-full text-start pl-5`}
+            >
+              خروج از حساب کاربری
+            </div>
+          </div>
+        </button>
+        {showLogout ? (
+          <LogOut
+            yesToDo={() => {
+              setLogout(false);
+            }}
+            noToDo={() => {
+              setLogout(false);
+            }}
+          />
+        ) : null}
       </div>
     </div>
   );
@@ -104,7 +127,7 @@ function Items({
           {name}
         </div>
       </div>
-      <div className="h-3 w-3">
+      <div className="h-3 aspect-square">
         {red ? (
           <div className="bg-red-500 h-full w-full rounded-full"></div>
         ) : null}
