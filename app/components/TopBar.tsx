@@ -1,6 +1,10 @@
+"use client";
+import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import Signup from "./Signup";
 export default function TopBar() {
+  const [signup, setSignup] = useState(false);
   return (
     <div className="w-full flex justify-center">
       <div className="flex text-thispurple gap-6 w-full max-w-screen-xl align-middle px-10 max-md:px-5 my-10">
@@ -33,12 +37,15 @@ export default function TopBar() {
           >
             مشاوره رایگان
           </Link>
-          <Link
-            href={"/signup"}
+          <button
+            onClick={() => {
+              setSignup(true);
+            }}
             className="bg-thispink rounded-2xl w-[175px] text-center content-center"
           >
             ورود / ثبت‌نام
-          </Link>
+          </button>
+          <Signup active={signup} />
         </div>
       </div>
     </div>

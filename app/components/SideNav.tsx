@@ -9,7 +9,10 @@ import AzmoonAmali from "./menuBar/AzmoonAmali";
 import MoshaverehBarnamehRizi from "./menuBar/MoshaverehBarnamehRizi";
 import KelasHayeMa from "./menuBar/KelasHayeMa";
 import { useEffect, useState } from "react";
+import Signup from "./Signup";
+
 export default function SideNav() {
+  const [signup, setSignup] = useState(false);
   function NavItems({ text, where }: { text: string; where: string }) {
     const pathName = usePathname();
     return (
@@ -38,12 +41,14 @@ export default function SideNav() {
       >
         <Image src={"/Menu.svg"} fill alt="" />
       </button>
-      <Link
-        href={"/signup"}
+      <button
+        onClick={() => {
+          setSignup(true);
+        }}
         className="bg-thispurple text-thispink rounded-xl w-[175px] text-center content-center h-fit py-3 text-[18px]"
       >
         ورود / ثبت‌نام
-      </Link>
+      </button>
       <div
         className={`${
           showNav ? "w-[100%]" : "w-[0%]"
@@ -75,6 +80,7 @@ export default function SideNav() {
           <NavItems where="/contact" text={"تماس با ما"} />
         </div>
       </div>
+      <Signup active={signup} />
     </div>
   );
 }
