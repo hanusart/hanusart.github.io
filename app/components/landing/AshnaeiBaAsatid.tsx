@@ -7,23 +7,28 @@ export default async function AshnaeiBaAsatid() {
   console.log("this is data:", teachers);
   return (
     <div className="bg-thislightgreen py-20 text-thisdarkgreen mt-20 w-full px-5 min-h-[800px] flex flex-col items-center text-center max-md:py-10">
-      <div className="text-[48px] font-[600] max-md:text-[32px] w-full text-center">آشنایی با اساتید هانوس</div>
+      <div className="text-[48px] font-[600] max-md:text-[32px] w-full text-center">
+        آشنایی با اساتید هانوس
+      </div>
       <div className="text-[30px] w-[627px] mt-8 text-center opacity-75 max-md:w-full max-md:text-[20px]">
         لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده
         از طراحان گرافیک است. 
       </div>
       <div className="flex flex-wrap justify-around w-full mt-12 max-w-screen-xl px-10 max-md:px-0 gap-y-5">
         {Array.isArray(teachers.data) &&
-          teachers.data?.map((teacher: TeachersType) => (
-            <Teachers
-              key={teacher.id}
-              name={teacher.attributes.name}
-              field={teacher.attributes.course}
-              job={teacher.attributes.major}
-              resumeLink={""}
-              imgsrc={"/pictures/teachers/danial.png"}
-            />
-          ))}
+          teachers.data?.map(
+            (teacher: TeachersType) =>
+              [1, 2, 3, 4].includes(teacher.id) && (
+                <Teachers
+                  key={teacher.id}
+                  name={teacher.attributes.name}
+                  field={teacher.attributes.course}
+                  job={teacher.attributes.major}
+                  resumeLink={""}
+                  imgsrc={"/pictures/teachers/danial.png"}
+                />
+              )
+          )}
         {/* <Teachers
           name={"آیلین شباهنگ"}
           field={"خلاقیت تصویری"}
@@ -72,7 +77,9 @@ function Teachers({
 }) {
   return (
     <div className="flex flex-col items-center text-thisdarkgreen bg-thislightgreen hover:bg-thisgreen rounded-full overflow-clip group w-[260px] h-[360px] hover:h-fit justify-between max-md:w-[45%] max-md:px-4 max-md:h-fit max-md:bg-thisgreen">
-      <div className="text-[27px] font-[600] mt-10 max-md:text-[17px] ">{name}</div>
+      <div className="text-[27px] font-[600] mt-10 max-md:text-[17px] ">
+        {name}
+      </div>
       <div className="text-[20px] font-[500] group-hover:mb-3 opacity-50 max-md:hidden">
         {field}
       </div>

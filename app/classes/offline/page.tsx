@@ -5,7 +5,7 @@ import { MoshaverRaigan } from "@/Data/buttonLinks";
 import { getClasses } from "@/services/getClasses";
 import { ClassesType } from "@/Types/ClassesType";
 import { getClassWithPoints } from "@/services/getClassWithPoints";
-import LoremDesc from "@/app/components/loremDesc";
+import LoremDesc from "@/app/components/LoremDesc";
 export default async function page() {
   const data = await getClasses();
   const data2 = await getClassWithPoints();

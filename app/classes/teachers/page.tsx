@@ -3,7 +3,7 @@ import PeopleIntroduction from "@/app/components/PeopleIntroduction";
 import { SabtName, MoshaverRaigan } from "@/Data/buttonLinks";
 import { getTeachers } from "@/services/getTeachers";
 import { TeachersType } from "@/Types/TeachersType";
-import LoremDesc from "@/app/components/loremDesc";
+import LoremDesc from "@/app/components/LoremDesc";
 export default async function page() {
   const teachers = await getTeachers();
   return (
@@ -25,17 +25,18 @@ export default async function page() {
       />
       {Array.isArray(teachers.data) &&
         teachers.data?.map((teacher: TeachersType) => (
+          [1, 2, 3, 4].includes(teacher.id) &&
           <PeopleIntroduction
             key={teacher.id}
             titlePart={
-              <div>
-                <div className="text-[27px] font-[600] mb-2">
+              <div className="flex flex-col gap-2 max-md:gap-0 max-md:items-center">
+                <div className="text-[27px] max-md:text-[22px] font-[600]">
                   {teacher.attributes.name}
                 </div>
-                <div className="text-[20px] font-[400] opacity-60 mb-2">
+                <div className="text-[20px] max-md:text-[18px] font-[400] opacity-60">
                   مدرس {teacher.attributes.course}
                 </div>
-                <div className="text-[20px] font-[400] opacity-60">
+                <div className="text-[20px] max-md:text-[18px] font-[400] opacity-60">
                   {teacher.attributes.major} {teacher.attributes.university}
                 </div>
               </div>
@@ -43,7 +44,7 @@ export default async function page() {
             desc={teacher.attributes.description}
             borderColor={"border-[#ACC866]"}
             imgBgColor={"bg-[#ACC866]/30"}
-            imgsrc={""}
+            imgsrc={"/pictures/teachers/danial.png"}
           />
         ))}
     </div>

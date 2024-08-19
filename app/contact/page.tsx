@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import InfoBox from "../components/InfoBox";
 import { ErtebatBaMoshaver, ChannelTelegram } from "@/Data/buttonLinks";
-import LoremDesc from "../components/loremDesc";
+import LoremDesc from "@/app/components/LoremDesc";
 export default function Page() {
   return (
     <div className="w-full">

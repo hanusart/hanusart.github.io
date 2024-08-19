@@ -1,5 +1,5 @@
 import Image from "next/image";
-import LoremDesc from "../loremDesc";
+import LoremDesc from "@/app/components/LoremDesc";
 import Link from "next/link";
 import { MoshaverRaigan, SabtName } from "@/Data/buttonLinks";
 export default function DarJostojo() {

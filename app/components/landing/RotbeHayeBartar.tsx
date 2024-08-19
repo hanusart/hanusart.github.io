@@ -22,7 +22,13 @@ export default function RotbeHayeBartar() {
     const incrementSlide = () => {
       setSlide((prevSlide) => {
         const newSlide = prevSlide + 1;
-        return newSlide > SlideCount + 4 ? 5 : newSlide;
+        if (newSlide > SlideCount + 4) {
+          if (slider.current) {
+            // @ts-ignore
+            slider.current.style.right = null;
+          }
+        }
+        return newSlide > SlideCount + 4 ? 4 : newSlide;
       });
     };
     const intervalId = setInterval(incrementSlide, 2000);
@@ -37,7 +43,9 @@ export default function RotbeHayeBartar() {
 
   return (
     <div className="w-full mt-20 flex flex-col items-center max-md:px-5">
-      <div className="text-[48px] font-[600] max-md:text-[32px] w-full text-center">رتبه های برتر خانواده هانوس </div>
+      <div className="text-[48px] font-[600] max-md:text-[32px] w-full text-center">
+        رتبه های برتر خانواده هانوس{" "}
+      </div>
       <div className="text-[30px] w-[627px] mt-8 text-center opacity-75 max-md:w-full max-md:text-[20px]">
         لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده
         از طراحان گرافیک است.
@@ -47,7 +55,10 @@ export default function RotbeHayeBartar() {
           {AllRanks}
         </div>
       </div>
-      <Link href={"/ranks"} className="flex text-[25px] text-thislightpurple font-[600] w-full justify-end my-10 max-md:my-0">
+      <Link
+        href={"/ranks"}
+        className="flex text-[25px] text-thislightpurple font-[600] w-full justify-end my-10 max-md:my-0"
+      >
         <div className="flex items-center gap-2 max-md:scale-75 max-md:-ml-8">
           <div>مشاهده همه رتبه‌ها</div>
           <svg

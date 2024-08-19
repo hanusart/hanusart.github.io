@@ -3,7 +3,7 @@ import PeopleIntroduction from "@/app/components/PeopleIntroduction";
 import { SabtNameClass, MoshaverRaigan } from "@/Data/buttonLinks";
 import { getAdvisors } from "@/services/getAdvisors";
 import { AdvisorType } from "@/Types/AdvisorType";
-import LoremDesc from "@/app/components/loremDesc";
+import LoremDesc from "@/app/components/LoremDesc";
 export default async function page() {
   const data = await getAdvisors();
   return (
@@ -25,19 +25,19 @@ export default async function page() {
           <PeopleIntroduction
             key={advisor.id}
             titlePart={
-              <div>
-                <div className="text-[27px] font-[600] mb-2">
+              <div className="flex flex-col items-center">
+                <div className="text-[27px] font-[600] mb-2 max-md:text-[22px]">
                   {advisor.attributes.name}
                 </div>
-                <div className="text-[20px] font-[400] opacity-60">
-                  {advisor.attributes.major} / {advisor.attributes.university}
+                <div className="text-[20px] font-[400] opacity-60 text-center max-md:text-[18px]">
+                  {advisor.attributes.major} از {advisor.attributes.university}
                 </div>
               </div>
             }
             desc={advisor.attributes.description}
             borderColor={`border-[${advisor.attributes.colorCode}]`}
-            imgBgColor={`bg-[${advisor.attributes.colorCode}]/30`}
-            imgsrc={""}
+            imgBgColor={`bg-[${advisor.attributes.colorCode}]`}
+            imgsrc={"/pictures/teachers/danial.png"}
           />
         ))}
     </div>

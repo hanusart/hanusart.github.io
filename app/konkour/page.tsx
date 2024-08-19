@@ -1,5 +1,5 @@
 import InfoBox from "../components/InfoBox";
-import LoremDesc from "../components/loremDesc";
+import LoremDesc from "@/app/components/LoremDesc";
 import {
   MoshaverRaigan,
   ErtebatBaMoshaver,

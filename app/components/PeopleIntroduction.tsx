@@ -14,24 +14,29 @@ export default function PeopleIntroduction({
 }) {
   return (
     <div className={"w-full mt-28"}>
-      <div className="flex">
-        <div
-          className={"w-fit h-fit rounded-full mix-blend-color overflow-hidden"}
-        >
-          <div
-            className={`h-[250px] w-[250px] absolute mix-blend-color -mb-[250px] ${imgBgColor} rounded-full`}
-          ></div>
-          <Image
-            className={`rounded-full ${imgBgColor} `}
-            src={imgsrc}
-            height={250}
-            width={250}
-            alt=""
-          />
+      <div className="flex max-md:flex-col max-md:items-center max-md:px-3">
+        <div className={"w-fit h-fit rounded-full overflow-hidden max-md:mb-5"}>
+          <div className="w-[250px] relative aspect-square max-md:w-[150px]">
+            <Image
+              className={`rounded-full ${imgBgColor} `}
+              src={imgsrc}
+              fill
+              objectFit="contain"
+              alt=""
+            />
+          </div>
         </div>
-        <div className={`flex border-r-4 mr-7 pr-7 items-center ${borderColor}`}>{titlePart}</div>
+        <div
+          className={`flex border-r-4 mx-7 pr-7 items-center ${borderColor} max-md:border-r-0 max-md:border-b-2 max-md:w-full justify-center max-md:pr-0 max-md:pb-6`}
+        >
+          {titlePart}
+        </div>
       </div>
-      <div className={`border-r-4 mt-10 leading-[50px] text-[24px] pr-7 text-black/70 ${borderColor}`}>{desc}</div>
+      <div
+        className={`border-r-4 mt-10 max-md:mt-5 leading-[50px] text-[24px] pr-7 text-black/70 max-md:text-[16px] max-md:leading-8 ${borderColor} max-md:border-none`}
+      >
+        {desc}
+      </div>
     </div>
   );
 }

@@ -3,7 +3,7 @@ import Image from "next/image";
 import { SabtName, ErtebatBaMoshaver } from "@/Data/buttonLinks";
 import { getTopStudents } from "@/services/getTopStudents";
 import { TopStudentType } from "@/Types/TopStudentType";
-import LoremDesc from "../components/loremDesc";
+import LoremDesc from "@/app/components/LoremDesc";
 export default async function Page() {
   const data = await getTopStudents();
   return (

@@ -2,7 +2,7 @@ import InfoBox from "../components/InfoBox";
 import ClassWithPoints from "../components/classes/ClassWithPoints";
 import { MoshaverRaigan, SabtName } from "@/Data/buttonLinks";
 import { getClassWithPoints } from "@/services/getClassWithPoints";
-import LoremDesc from "../components/loremDesc";
+import LoremDesc from "@/app/components/LoremDesc";
 export default async function page() {
   const data = await getClassWithPoints();
   return (

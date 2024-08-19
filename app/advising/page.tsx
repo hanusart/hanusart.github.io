@@ -1,7 +1,7 @@
 import InfoBox from "../components/InfoBox";
 import AshnaeiMoshaveran from "../components/landing/AshnaeiMoshaveran";
 import Image from "next/image";
-import LoremDesc from "../components/loremDesc";
+import LoremDesc from "@/app/components/LoremDesc";
 export default function page() {
   const MoshaverRaigan = {
     link: "",
