@@ -12,6 +12,7 @@ export default function NoClass() {
           fill
           alt=""
           objectFit="contain"
+          priority={true}
         />
       </div>
       <Link

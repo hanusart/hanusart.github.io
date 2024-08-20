@@ -15,7 +15,7 @@ export default function Signup({ active }: { active: boolean }) {
         >
           <div className="bg-white w-[80%] h-[500px] rounded-2xl flex flex-col items-center justify-center p-5 max-md:h-fit">
             <div className="h-[200px] aspect-square relative -mt-52 max-md:h-[100px] max-md:-mt-20">
-              <Image src={"/phone.png"} fill alt="" objectFit="contain" />
+              <Image priority={true} src={"/phone.png"} fill alt="" objectFit="contain" />
             </div>
             <div className="my-20 text-[25px] max-md:my-10 max-md:text-[18px]">
               لطفا شماره موبایل خود را وارد کنید

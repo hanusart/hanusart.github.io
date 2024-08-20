@@ -23,6 +23,7 @@ export default function PersonLineIntroduction({
         <Image
           className={`rounded-full bg-[#${colorCode}]`}
           src={imgsrc}
+          priority={true}
           fill
           alt=""
         />

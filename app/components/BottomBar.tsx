@@ -41,6 +41,7 @@ export default function BottomBar() {
           <Image
             src={"pictures/icons/envelope.svg"}
             height={1}
+            priority={true}
             width={30}
             alt=""
           />
@@ -52,6 +53,7 @@ export default function BottomBar() {
           <Image
             src={"pictures/icons/instagram.svg"}
             height={1}
+            priority={true}
             width={30}
             alt=""
           />
@@ -64,6 +66,7 @@ export default function BottomBar() {
             src={"pictures/icons/telegram.svg"}
             height={1}
             width={30}
+            priority={true}
             alt=""
           />
         </Link>

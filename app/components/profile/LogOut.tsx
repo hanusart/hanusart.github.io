@@ -10,7 +10,7 @@ export default function LogOut({
     <div className="fixed top-0 right-0 h-screen w-screen bg-[#471959BF] flex justify-center items-center z-50 text-center">
       <div className="bg-white w-[80%] h-[500px] rounded-2xl flex flex-col items-center justify-center p-5 max-md:h-fit">
         <div className="h-[200px] aspect-square relative -mt-52 max-md:h-[100px] max-md:-mt-20">
-          <Image src={"/exit.png"} fill alt="" objectFit="contain" />
+          <Image priority={true} src={"/exit.png"} fill alt="" objectFit="contain" />
         </div>
         <div className="my-20 text-[25px] max-md:my-10">
           آیا میخواهید از حساب کاربری خود خارج شوید؟

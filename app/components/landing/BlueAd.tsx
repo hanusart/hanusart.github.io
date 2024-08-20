@@ -8,6 +8,7 @@ export default function BlueAd() {
         <Image
           className="max-md:-mt-20"
           src={"/computerworker.png"}
+          priority={true}
           fill
           objectFit="contain"
           alt=""

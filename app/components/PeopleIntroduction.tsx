@@ -20,6 +20,7 @@ export default function PeopleIntroduction({
             <Image
               className={`rounded-full ${imgBgColor} `}
               src={imgsrc}
+              priority={true}
               fill
               objectFit="contain"
               alt=""

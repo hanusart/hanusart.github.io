@@ -34,7 +34,7 @@ function Classes({ text, imgsrc }: { text: string; imgsrc: string }) {
     return (
       <div className="text-thislightpurple hover:text-thispurple max-md:w-[45%]">
         <div className="p-5 bg-thisextralightpurple rounded-2xl hover:bg-thispink hover:rounded-full transition-all duration-500">
-          <Image src={imgsrc} height={225} width={225} alt="" />
+          <Image priority={true} src={imgsrc} height={225} width={225} alt="" />
         </div>
         <div className="text-[30px] mt-5 font-[600] max-md:text-[20px]">{text}</div>
       </div>

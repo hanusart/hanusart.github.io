@@ -39,7 +39,7 @@ export default function SideNav() {
           setNav((current) => !current);
         }}
       >
-        <Image src={"/Menu.svg"} fill alt="" />
+        <Image src={"/Menu.svg"} fill alt=""  priority={true} />
       </button>
       <button
         onClick={() => {
@@ -61,7 +61,7 @@ export default function SideNav() {
               setNav((current) => !current);
             }}
           >
-            <Image src={"/Close.svg"} fill alt="" />
+            <Image  priority={true} src={"/Close.svg"} fill alt="" />
           </div>
         </div>
         <div className="w-screen flex flex-col gap-4 h-fit pb-32 overflow-scroll text-thispurple max-w-screen-xl align-middle px-10 text-[20px] font-[600]">
@@ -92,6 +92,7 @@ function NavCat({ text, menu }: { text: string; menu: any }) {
         <Image
           className="mt-2"
           src={"/arrow.svg"}
+          priority={true}
           height={6}
           width={10}
           alt=""

@@ -12,6 +12,7 @@ export default function page() {
           className="rounded-2xl"
           src={data.imgsrc}
           width={790}
+          priority={true}
           height={1}
           alt={data.imgname}
         />
@@ -24,13 +25,14 @@ export default function page() {
           </div>
           <div className="flex items-center gap-3">
             <div className="w-[28px] max-md:w-[20px] relative aspect-square">
-              <Image src={"/pictures/blog/editor.svg"} fill alt="" />
+              <Image priority={true} src={"/pictures/blog/editor.svg"} fill alt="" />
             </div>
             {data.writer}
           </div>
           <div className="flex items-center gap-3">
             <div className="w-[28px] max-md:w-[20px] relative aspect-square">
               <Image
+              priority={true}
                 src={"/pictures/blog/clock.svg"}
                 fill
                 alt=""

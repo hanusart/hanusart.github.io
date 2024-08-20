@@ -87,6 +87,7 @@ function ContactCard({
     >
       <div className="relative w-[90px] aspect-square group-hover:w-[60px] md:group-hover:mt-[-150px] max-md:w-[60px]">
         <Image
+        priority={true}
           src={imgsrc}
           fill
           alt=""
@@ -107,7 +108,7 @@ function Point({ text, imgsrc }: { text: string; imgsrc: string }) {
   return (
     <div className="flex gap-6 items-end max-md:gap-3 ">
       <div className="h-[35px] aspect-square relative max-md:h-[20px] max-md:mb-1">
-        <Image src={imgsrc} fill objectFit="contain" alt="" />
+        <Image  priority={true} src={imgsrc} fill objectFit="contain" alt="" />
       </div>
       <div className="text-[30px] font-[500] max-md:text-[20px]">{text}</div>
     </div>

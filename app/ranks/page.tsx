@@ -59,6 +59,7 @@ function Ranks({
         <Image
           className="rounded-2xl"
           src={imgsrc}
+          priority={true}
           fill
           alt=""
           objectFit="contain"
