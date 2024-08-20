@@ -3,6 +3,7 @@ export async function getTeamHanus() {
   try {
     const res = await fetch(url, {
       method: "GET",
+      next: {revalidate: 60}
       //   headers: { Authorization: `bearer ${token.slice(6, token.length)}` },
     });
     return res.json();

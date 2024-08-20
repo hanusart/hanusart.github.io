@@ -3,6 +3,7 @@ export async function getMajorIntro(id: string) {
   try {
     const res = await fetch(url, {
       method: "GET",
+      next: {revalidate: 60}
     });
     return res.json();
   } catch (error) {

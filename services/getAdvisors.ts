@@ -4,6 +4,7 @@ export async function getAdvisors() {
     const res = await fetch(url, {
       method: "GET",
       //   headers: { Authorization: `bearer ${token.slice(6, token.length)}` },
+      next: { revalidate: 60 },
     });
     return res.json();
   } catch (error) {
