@@ -29,6 +29,7 @@ export default function Slide({
         <Image
           className="absolute opacity-40"
           src={imgsrc}
+          priority={true}
           alt=""
           fill
         />

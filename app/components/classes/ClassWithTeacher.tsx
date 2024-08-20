@@ -28,7 +28,7 @@ export default function ClassWithTeacher({
       }
     >
       <div className="w-[300px] max-md:w-[80%] relative aspect-square -mt-24">
-        <Image src={imgsrc} fill alt="" />
+        <Image priority={true} src={imgsrc} fill alt="" />
       </div>
       <div className="flex flex-col gap-6 items-center w-full">
         <div className="text-[40px] font-[600] text-center max-md:text-[25px]">
@@ -37,7 +37,7 @@ export default function ClassWithTeacher({
         <div className="flex items-center justify-between w-full px-10 max-md:px-0 max-md:flex-col">
           <div className="flex items-center gap-3">
             <div className="relative w-[50px] max-md:w-[40px] aspect-square bg-[#ACC86680] rounded-full overflow-hidden">
-              <Image src={tImgSrc} fill alt={tName} />
+              <Image priority={true} src={tImgSrc} fill alt={tName} />
             </div>
             <span className="text-[25px] font-[600] w-fit max-md:text-[18px]">
               {tName}
@@ -54,6 +54,7 @@ export default function ClassWithTeacher({
       <div className="flex gap-5 items-center">
         <div className="h-8 max-md:h-6 aspect-square relative">
           <Image
+          priority={true}
             src={"/pictures/icons/clockgreen.svg"}
             fill
             alt=""

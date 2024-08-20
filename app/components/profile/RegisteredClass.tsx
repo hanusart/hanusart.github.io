@@ -39,7 +39,7 @@ export default function RegisteredClass({
         <div className="flex items-center justify-between w-full max-md:px-0 max-md:flex-col">
           <div className="flex items-center gap-3">
             <div className="relative w-[50px] max-md:w-[40px] aspect-square bg-[#ACC86680] rounded-full overflow-hidden">
-              <Image src={tImgSrc} fill alt={tName} />
+              <Image priority={true} src={tImgSrc} fill alt={tName} />
             </div>
             <span className="text-[25px] font-[600] w-fit max-md:text-[18px]">
               {tName}
@@ -66,7 +66,7 @@ export default function RegisteredClass({
         </div>
       </div>
       <div className="-ml-32 h-[400px] aspect-square relative max-md:m-0 max-md:h-[200px] max-md:-mt-[15dvw] max-md:mb-5">
-        <Image src={imgsrc} fill alt="" objectFit="contain" />
+        <Image priority={true} src={imgsrc} fill alt="" objectFit="contain" />
       </div>
     </div>
   );
@@ -75,6 +75,7 @@ function Points({ text, imgsrc }: { text: string; imgsrc: string }) {
   return (
     <div className="flex gap-2 items-center">
       <Image
+      priority={true}
         src={imgsrc}
         width={20}
         height={20}

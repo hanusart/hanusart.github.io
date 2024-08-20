@@ -34,6 +34,7 @@ function ListItem({
       <Image
         className="rounded-2xl"
         src={imgsrc}
+        priority={true}
         height={1}
         width={113}
         alt=""

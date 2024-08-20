@@ -48,6 +48,7 @@ export default function Page() {
             }}
           >
             <Image
+              priority={true}
               src={"/pictures/blog/rightarrow.svg"}
               width={50}
               height={20}
@@ -61,6 +62,7 @@ export default function Page() {
             }}
           >
             <Image
+              priority={true}
               src={"/pictures/blog/leftarrow.svg"}
               width={50}
               height={20}

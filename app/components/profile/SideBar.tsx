@@ -17,6 +17,7 @@ export default function SideBar({ id }: { id: string }) {
           width={100}
           alt=""
           className="rounded-full"
+          priority={true}
         />
       </div>
       <div className="text-[20px] font-[600] flex flex-col items-center">
@@ -72,7 +73,7 @@ export default function SideBar({ id }: { id: string }) {
         >
           <div className="flex gap-3 items-center w-full">
             <div className="h-[20px] aspect-square relative">
-              <Image src={"/profile_icons/logout.svg"} fill alt="" />
+              <Image priority={true} src={"/profile_icons/logout.svg"} fill alt="" />
             </div>
             <div
               className={`text-[20px] font-[600] text-[#DF5D86] text-nowrap max-md:text-[15px] w-full text-start pl-5`}
@@ -119,7 +120,7 @@ function Items({
     >
       <div className="flex gap-3 items-center w-full">
         <div className="h-[20px] aspect-square relative">
-          <Image src={iconUrl} fill alt="" />
+          <Image priority={true} src={iconUrl} fill alt="" />
         </div>
         <div
           className={`text-[20px] font-[600] text-thispurple/75 text-nowrap max-md:text-[15px] w-full`}

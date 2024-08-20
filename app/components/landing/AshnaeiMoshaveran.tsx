@@ -79,6 +79,7 @@ function Moshaver({
       <Image
         className={`rounded-full ${bgColor} `}
         src={imgsrc}
+        priority={true}
         height={250}
         width={250}
         alt=""

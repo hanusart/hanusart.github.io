@@ -92,6 +92,7 @@ function Rank({
       <Image
         className="rounded-2xl"
         src={imgsrc}
+        priority={true}
         width={200}
         height={10}
         alt=""

@@ -55,6 +55,7 @@ function NavCat({ text, menu }: { text: string; menu: any }) {
           src={"/arrow.svg"}
           height={6}
           width={10}
+          priority={true}
           alt=""
         />
       </div>

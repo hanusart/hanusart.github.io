@@ -93,7 +93,7 @@ function Teachers({
         رزومه استاد
       </Link>
       <div>
-        <Image src={imgsrc} height={230} width={230} alt="" />
+        <Image priority={true} src={imgsrc} height={230} width={230} alt="" />
       </div>
     </div>
   );

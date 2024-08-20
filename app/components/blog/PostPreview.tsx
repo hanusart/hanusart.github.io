@@ -42,6 +42,7 @@ export default function PostPreview({
               width={16}
               height={1}
               alt=""
+              priority={true}
             />
           </div>
         </div>

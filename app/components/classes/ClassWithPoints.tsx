@@ -77,7 +77,7 @@ export default function ClassWithPoints({
         </div>
       </div>
       <div className="w-[580px] max-md:w-[80%] aspect-square relative -ml-20 max-md:ml-0 max-md:-mt-20 max-md:-mb-16">
-        <Image src={imgsrc} fill alt="" objectFit="contain" />
+        <Image priority={true} src={imgsrc} fill alt="" objectFit="contain" />
       </div>
     </div>
   );
@@ -86,7 +86,7 @@ function Points({ text, imgsrc }: { text: string; imgsrc: string }) {
   return (
     <div className="flex items-start gap-5 mt-5 max-md:mt-3 max-md:gap-3">
       <div className="h-8 max-md:h-6 aspect-square relative">
-        <Image src={imgsrc} fill alt="" />
+        <Image priority={true} src={imgsrc} fill alt="" />
       </div>
       <div className="text-[30px] leading-8 font-[500] max-md:text-[18px] max-md:leading-6">
         {text}

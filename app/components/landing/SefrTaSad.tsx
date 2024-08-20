@@ -28,7 +28,7 @@ export default function SefrTaSad() {
           </div>
         </div>
         <div className="w-[500px] aspect-square relative max-md:w-[60vw] max-md:-mt-20" >
-          <Image src={"/konkour.png"} fill alt="" objectFit="contain"/>
+          <Image priority={true} src={"/konkour.png"} fill alt="" objectFit="contain"/>
         </div>
       </div>
       <div className="flex text-[30px] gap-x-5 gap-y-2 font-[600] max-md:text-[20px] max-md:flex-col text-nowrap mt-10 max-md:w-full px-10">
@@ -52,7 +52,7 @@ function Points({ text, imgsrc }: { text: string; imgsrc: string }) {
   return (
     <div className="flex gap-5 items-center w-full">
       <div className="h-[30px] aspect-square relative max-md:h-[25px]">
-        <Image src={imgsrc} fill alt="" objectFit="contain"/>
+        <Image  priority={true} src={imgsrc} fill alt="" objectFit="contain"/>
       </div>
       <div className="text-[30px] font-[500] max-md:text-[20px]">{text}</div>
     </div>

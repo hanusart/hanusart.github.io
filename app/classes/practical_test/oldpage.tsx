@@ -35,6 +35,7 @@ export default function page() {
           }
         >
           <Image
+          priority={true}
             className={"-mr-20"}
             src="/pictures/InfoBoxPic/InfoBoxPic22.png"
             height={460}
@@ -56,6 +57,7 @@ export default function page() {
                 <div className="flex items-center gap-3">
                   <div className="h-fit w-fit bg-[#BEE1FF] rounded-full overflow-hidden">
                     <Image
+                    priority={true}
                       src="/pictures/moshavers/nader.png"
                       height={60}
                       width={60}
@@ -111,7 +113,7 @@ export default function page() {
 function Points({ text, imgsrc }: { text: string; imgsrc: string }) {
   return (
     <div className="flex gap-5 items-center">
-      <Image src={imgsrc} width={30} height={30} alt="" />
+      <Image priority={true} src={imgsrc} width={30} height={30} alt="" />
       <div className="text-[25px] font-[500]">{text}</div>
     </div>
   );

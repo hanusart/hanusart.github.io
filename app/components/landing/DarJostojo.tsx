@@ -31,6 +31,7 @@ export default function DarJostojo() {
       </div>
       <div className="-ml-32 w-[612px] aspect-square relative max-md:m-0 max-md:w-[80dvw] max-md:-mt-[15dvw]">
         <Image
+          priority={true}
           src={"/pictures/InfoBoxPic/study.png"}
           fill
           alt=""
