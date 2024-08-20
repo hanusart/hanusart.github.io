@@ -1,4 +1,5 @@
 import { TeachersType } from "./TeachersType";
+import { Avatar } from "./Avatar";
 export type ClassWithPointsType = {
   id: number;
   attributes: {
@@ -14,5 +15,6 @@ export type ClassWithPointsType = {
     createdAt: string;
     updatedAt: string;
     publishedAt: string;
+    avatar: { data: Avatar };
   };
 };

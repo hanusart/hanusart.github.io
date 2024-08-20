@@ -2,9 +2,11 @@ import InfoBox from "../components/InfoBox";
 import ClassWithPoints from "../components/classes/ClassWithPoints";
 import { MoshaverRaigan, SabtName } from "@/Data/buttonLinks";
 import { getClassWithPoints } from "@/services/getClassWithPoints";
+import { ClassWithPointsType } from "@/Types/ClassWithPointsType";
 import LoremDesc from "@/app/components/LoremDesc";
 export default async function page() {
   const data = await getClassWithPoints();
+  console.log(data.data);
   return (
     <div className="w-full">
       <InfoBox
@@ -83,31 +85,35 @@ export default async function page() {
         secondaryButton={null}
         PictureLeft
       />
-      {data.data[0] && (
-        <ClassWithPoints
-          key={data.data[0].id}
-          title={data.data[0].attributes.name}
-          desc={data.data[0].attributes.description}
-          imgsrc="/pictures/InfoBoxPic/InfoBoxPic20.png"
-          tName={
-            "مدرس: " + data.data[0].attributes.teacher.data.attributes.name
-          }
-          jalasat={
-            "تعداد جلسات: " +
-            data.data[0].attributes.number_of_sessions +
-            " جلسه"
-          }
-          hours={
-            data.data[0].attributes.number_of_hours +
-            " ساعت آموزش مفید و کاربردی"
-          }
-          support={data.data[0].attributes.support}
-          price={data.data[0].attributes.price}
-          sabtNameLink=""
-          infoLink=""
-          colorCode={"bg-[#FAF3FF]"}
-        />
-      )}
+      {data.data &&
+        data.data.map(
+          (classs: ClassWithPointsType) =>
+            classs.attributes.name == "کلاس طراحی هانوس / ویژه آزمون عملی" && (
+              <ClassWithPoints
+                key={classs.id}
+                title={classs.attributes.name}
+                desc={classs.attributes.description}
+                imgsrc="/pictures/InfoBoxPic/InfoBoxPic20.png"
+                tName={
+                  "مدرس: " + classs.attributes.teacher.data.attributes.name
+                }
+                jalasat={
+                  "تعداد جلسات: " +
+                  classs.attributes.number_of_sessions +
+                  " جلسه"
+                }
+                hours={
+                  classs.attributes.number_of_hours +
+                  " ساعت آموزش مفید و کاربردی"
+                }
+                support={classs.attributes.support}
+                price={classs.attributes.price}
+                sabtNameLink=""
+                infoLink=""
+                colorCode={"bg-[#FAF3FF]"}
+              />
+            )
+        )}
     </div>
   );
 }
