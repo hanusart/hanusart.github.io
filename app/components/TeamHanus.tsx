@@ -2,7 +2,8 @@ import PersonLineIntroduction from "./PersonLineIntroduction";
 import { HanusTeamType } from "@/Types/HanusTeamType";
 import { getTeamHanus } from "@/services/getTeamHanus";
 export default async function TeamHanus() {
-  const teamMembers = await getTeamHanus();
+  const data = await getTeamHanus();
+  console.log(data.data);
   return (
     <div className="flex flex-col items-center mb-10 max-md:mb-20 max-md:w-full px-5">
       <div className="text-[48px] font-[600] max-md:text-[32px] ">تیم هانوس</div>
@@ -11,15 +12,15 @@ export default async function TeamHanus() {
         از طراحان گرافیک است. 
       </div>
       <div className="gap-x-10 gap-y-10 mt-12 flex flex-wrap justify-center items-center max-w-screen-xl max-md:gap-x-3">
-        {Array.isArray(teamMembers.data) &&
-          teamMembers.data.map((member: HanusTeamType) => (
+        {Array.isArray(data.data) &&
+          data.data.map((member: HanusTeamType) => (
             <PersonLineIntroduction
               key={member.id}
               name={member.attributes.name}
               field={member.attributes.major}
               university={member.attributes.university}
               role={member.attributes.role}
-              imgsrc={"/pictures/team/mahasti.png"}
+              imgsrc={member.attributes.avatar.data.attributes.url}
               colorCode={member.attributes.colorCode}
             />
           ))}

@@ -16,9 +16,12 @@ export default function PeopleIntroduction({
     <div className={"w-full mt-28"}>
       <div className="flex max-md:flex-col max-md:items-center max-md:px-3">
         <div className={"w-fit h-fit rounded-full overflow-hidden max-md:mb-5"}>
-          <div className="w-[250px] relative aspect-square max-md:w-[150px]">
+          <div
+            className="w-[250px] relative aspect-square max-md:w-[150px]"
+            style={{ backgroundColor: imgBgColor }}
+          >
             <Image
-              className={`rounded-full ${imgBgColor} `}
+              className={"rounded-full"}
               src={imgsrc}
               priority={true}
               fill

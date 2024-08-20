@@ -1,3 +1,4 @@
+import { Avatar } from "./Avatar";
 export type HanusTeamType = {
   id: number;
   attributes: {
@@ -10,5 +11,6 @@ export type HanusTeamType = {
     publishedAt: string;
     university: string;
     colorCode: string;
+    avatar: { data: Avatar };
   };
 };

@@ -18,10 +18,12 @@ export default function PersonLineIntroduction({
     <div className="group mb-40 max-md:mb-32">
       <div className="w-[250px] aspect-square relative max-md:w-[140px]">
         <div
-          className={`aspect-square w-full absolute mix-blend-color -mb-[250px] bg-[${colorCode}] rounded-full`}
+          className="aspect-square w-full absolute mix-blend-color -mb-[250px] rounded-full"
+          style={{ backgroundColor: colorCode + "3F" }}
         ></div>
         <Image
-          className={`rounded-full bg-[#${colorCode}]`}
+          style={{ backgroundColor: colorCode + "3F" }}
+          className="rounded-full"
           src={imgsrc}
           priority={true}
           fill
@@ -29,7 +31,8 @@ export default function PersonLineIntroduction({
         />
       </div>
       <div
-        className={`flex flex-col mr-10 border-r-[3px] pr-5 max-md:pr-3 m-[-60px] absolute z-10 border-[#${colorCode}] max-md:mr-3 max-md:w-32`}
+        className="flex flex-col mr-10 border-r-[3px] pr-5 max-md:pr-3 m-[-60px] absolute z-10 max-md:mr-3 max-md:w-32"
+        style={{ borderColor: colorCode }}
       >
         <div className="h-[80px] w-1"></div>
         <div className="text-[20px] font-[600] max-md:text-[16px]">{name}</div>

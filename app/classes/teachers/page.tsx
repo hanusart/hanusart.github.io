@@ -24,29 +24,31 @@ export default async function page() {
         PictureLeft={false}
       />
       {Array.isArray(teachers.data) &&
-        teachers.data?.map((teacher: TeachersType) => (
-          [1, 2, 3, 4].includes(teacher.id) &&
-          <PeopleIntroduction
-            key={teacher.id}
-            titlePart={
-              <div className="flex flex-col gap-2 max-md:gap-0 max-md:items-center">
-                <div className="text-[27px] max-md:text-[22px] font-[600]">
-                  {teacher.attributes.name}
-                </div>
-                <div className="text-[20px] max-md:text-[18px] font-[400] opacity-60">
-                  مدرس {teacher.attributes.course}
-                </div>
-                <div className="text-[20px] max-md:text-[18px] font-[400] opacity-60">
-                  {teacher.attributes.major} {teacher.attributes.university}
-                </div>
-              </div>
-            }
-            desc={teacher.attributes.description}
-            borderColor={"border-[#ACC866]"}
-            imgBgColor={"bg-[#ACC866]/30"}
-            imgsrc={"/pictures/teachers/danial.png"}
-          />
-        ))}
+        teachers.data?.map(
+          (teacher: TeachersType) =>
+            [1, 2, 3, 4].includes(teacher.id) && (
+              <PeopleIntroduction
+                key={teacher.id}
+                titlePart={
+                  <div className="flex flex-col gap-2 max-md:gap-0 max-md:items-center">
+                    <div className="text-[27px] max-md:text-[22px] font-[600]">
+                      {teacher.attributes.name}
+                    </div>
+                    <div className="text-[20px] max-md:text-[18px] font-[400] opacity-60">
+                      مدرس {teacher.attributes.course}
+                    </div>
+                    <div className="text-[20px] max-md:text-[18px] font-[400] opacity-60">
+                      {teacher.attributes.major} {teacher.attributes.university}
+                    </div>
+                  </div>
+                }
+                desc={teacher.attributes.description}
+                borderColor={"border-[#ACC866]"}
+                imgBgColor={"#ACC8663F"}
+                imgsrc={teacher.attributes.avatar.data.attributes.url}
+              />
+            )
+        )}
     </div>
   );
 }

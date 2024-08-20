@@ -21,35 +21,15 @@ export default async function page() {
         secondaryButton={MoshaverRaigan}
         PictureLeft={false}
       />
-      <div className="bg-[#F2F8FF] w-dvw flex justify-center mb-12"></div>
-      <div className="w-full flex flex-wrap justify-between pt-20 gap-y-10">
-        {Array.isArray(data.data) &&
-          data.data.map((classs: ClassWithPointsType) => (
-            <ClassWithTeacher
-              key={classs.id}
-              title={classs.attributes.name}
-              imgsrc={classs.attributes.avatar.data.attributes.url}
-              tName={classs.attributes.teacher.data.attributes.name}
-              tResumeLink={""}
-              tImgSrc={"/pictures/teachers/danial.png"}
-              hours={
-                classs.attributes.number_of_hours + " ساعت آموزش مفید و کاربردی"
-              }
-              price={classs.attributes.price}
-              sabtNameLink=""
-              infoLink=""
-            />
-          ))}
-      </div>
       {data.data &&
-        data.data.map(
-          (classs: ClassWithPointsType) =>
-            classs.attributes.name == "کلاس طراحی هانوس / ویژه آزمون عملی" && (
+        data.data.map((classs: ClassWithPointsType) => (
+          <>
+            {classs.attributes.name == "پکیج صفر تا صد کنکور هنر" && (
               <ClassWithPoints
                 key={classs.id}
                 title={classs.attributes.name}
                 desc={classs.attributes.description}
-                imgsrc="/pictures/InfoBoxPic/InfoBoxPic20.png"
+                imgsrc={classs.attributes.avatar.data.attributes.url}
                 tName={
                   "مدرس: " + classs.attributes.teacher.data.attributes.name
                 }
@@ -66,10 +46,65 @@ export default async function page() {
                 price={classs.attributes.price}
                 sabtNameLink=""
                 infoLink=""
-                colorCode={"bg-[#FAF3FF]"}
+                colorCode={`bg-[${classs.attributes.colorCode}]`}
               />
-            )
-        )}
+            )}
+          </>
+        ))}
+      <div className="w-full flex flex-wrap justify-between pt-20 gap-y-10">
+        {Array.isArray(data.data) &&
+          data.data.map(
+            (classs: ClassWithPointsType) =>
+              classs.attributes.name != "کلاس طراحی هانوس / ویژه آزمون عملی" &&
+              classs.attributes.name != "پکیج صفر تا صد کنکور هنر" && (
+                <ClassWithTeacher
+                  key={classs.id}
+                  title={classs.attributes.name}
+                  imgsrc={classs.attributes.avatar.data.attributes.url}
+                  tName={classs.attributes.teacher.data.attributes.name}
+                  tResumeLink={""}
+                  tImgSrc={"/pictures/teachers/danial.png"}
+                  hours={
+                    classs.attributes.number_of_hours +
+                    " ساعت آموزش مفید و کاربردی"
+                  }
+                  price={classs.attributes.price}
+                  sabtNameLink=""
+                  infoLink=""
+                />
+              )
+          )}
+      </div>
+      {data.data &&
+        data.data.map((classs: ClassWithPointsType) => (
+          <>
+            {classs.attributes.name == "کلاس طراحی هانوس / ویژه آزمون عملی" && (
+              <ClassWithPoints
+                key={classs.id}
+                title={classs.attributes.name}
+                desc={classs.attributes.description}
+                imgsrc={classs.attributes.avatar.data.attributes.url}
+                tName={
+                  "مدرس: " + classs.attributes.teacher.data.attributes.name
+                }
+                jalasat={
+                  "تعداد جلسات: " +
+                  classs.attributes.number_of_sessions +
+                  " جلسه"
+                }
+                hours={
+                  classs.attributes.number_of_hours +
+                  " ساعت آموزش مفید و کاربردی"
+                }
+                support={classs.attributes.support}
+                price={classs.attributes.price}
+                sabtNameLink=""
+                infoLink=""
+                colorCode={`bg-[${classs.attributes.colorCode}]`}
+              />
+            )}
+          </>
+        ))}
     </div>
   );
 }

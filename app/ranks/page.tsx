@@ -33,7 +33,7 @@ export default async function Page() {
               rank={student.attributes.rank}
               major={student.attributes.major}
               university={student.attributes.university}
-              imgsrc=""
+              imgsrc={student.attributes.avatar.data.attributes.url}
             />
           ))}
       </div>
@@ -55,7 +55,7 @@ function Ranks({
 }) {
   return (
     <div className="flex flex-col items-center bg-[#D18BFF33] hover:bg-[#D18BFF66] p-4 rounded-3xl text-[23px] font-[500] max-md:text-[18px]">
-      <div className="w-[200px] relatvie aspect-[3/4] max-md:w-full rounded-2xl bg-red-500">
+      <div className="w-[200px] relatvie aspect-[3/4] max-md:w-full rounded-2xl">
         <Image
           className="rounded-2xl"
           src={imgsrc}

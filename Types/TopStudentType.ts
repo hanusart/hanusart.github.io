@@ -1,3 +1,4 @@
+import { Avatar } from "./Avatar";
 export type TopStudentType = {
   id: number;
   attributes: {
@@ -9,5 +10,6 @@ export type TopStudentType = {
     createdAt: string;
     updatedAt: string;
     publishedAt: string;
+    avatar: { data: Avatar };
   };
 };

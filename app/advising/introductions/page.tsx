@@ -10,9 +10,7 @@ export default async function page() {
     <div className="w-full">
       <InfoBox
         title={<span>گروه مشاوره و برنامه ریزی تیم هانوس</span>}
-        desc={
-          <LoremDesc/>
-        }
+        desc={<LoremDesc />}
         imgsrc="/pictures/InfoBoxPic/InfoBoxPic17.png"
         bgColor="bg-[#FFE7EF80]"
         hasButtons={true}
@@ -25,7 +23,7 @@ export default async function page() {
           <PeopleIntroduction
             key={advisor.id}
             titlePart={
-              <div className="flex flex-col items-center">
+              <div className="flex flex-col max-md:items-center">
                 <div className="text-[27px] font-[600] mb-2 max-md:text-[22px]">
                   {advisor.attributes.name}
                 </div>
@@ -36,8 +34,8 @@ export default async function page() {
             }
             desc={advisor.attributes.description}
             borderColor={`border-[${advisor.attributes.colorCode}]`}
-            imgBgColor={`bg-[${advisor.attributes.colorCode}]`}
-            imgsrc={"/pictures/teachers/danial.png"}
+            imgBgColor={advisor.attributes.colorCode + "3F"}
+            imgsrc={advisor.attributes.avatar.data.attributes.url}
           />
         ))}
     </div>

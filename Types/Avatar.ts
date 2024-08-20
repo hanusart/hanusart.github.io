@@ -31,6 +31,18 @@ export type Avatar = {
         height: number;
         sizeInBytes: number;
       };
+      medium: {
+        ext: string;
+        url: string;
+        hash: string;
+        mime: string;
+        name: string;
+        path: string;
+        size: number;
+        width: number;
+        height: number;
+        sizeInBytes: number;
+      };
       thumbnail: {
         ext: string;
         url: string;

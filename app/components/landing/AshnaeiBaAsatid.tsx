@@ -4,7 +4,6 @@ import { getTeachers } from "@/services/getTeachers";
 import { TeachersType } from "@/Types/TeachersType";
 export default async function AshnaeiBaAsatid() {
   const teachers = await getTeachers();
-  console.log("this is data:", teachers);
   return (
     <div className="bg-thislightgreen py-20 text-thisdarkgreen mt-20 w-full px-5 min-h-[800px] flex flex-col items-center text-center max-md:py-10">
       <div className="text-[48px] font-[600] max-md:text-[32px] w-full text-center">
@@ -18,14 +17,19 @@ export default async function AshnaeiBaAsatid() {
         {Array.isArray(teachers.data) &&
           teachers.data?.map(
             (teacher: TeachersType) =>
-              [1, 2, 3, 4].includes(teacher.id) && (
+              [
+                "فاطمه اکبری",
+                "روژینا آزادی",
+                "المیرا آزاد",
+                "دانیال قزوینیان",
+              ].includes(teacher.attributes.name) && (
                 <Teachers
                   key={teacher.id}
                   name={teacher.attributes.name}
                   field={teacher.attributes.course}
                   job={teacher.attributes.major}
                   resumeLink={""}
-                  imgsrc={"/pictures/teachers/danial.png"}
+                  imgsrc={teacher.attributes.avatar.data.attributes.url}
                 />
               )
           )}

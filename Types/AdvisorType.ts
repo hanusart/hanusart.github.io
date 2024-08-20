@@ -1,3 +1,4 @@
+import { Avatar } from "./Avatar";
 export type AdvisorType = {
   id: number;
   attributes: {
@@ -10,5 +11,6 @@ export type AdvisorType = {
     publishedAt: string;
     university: string;
     colorCode: string;
+    avatar: { data: Avatar };
   };
 };
