@@ -3,46 +3,62 @@ import { useEffect, useState, useRef } from "react";
 import PostPreview from "../components/blog/PostPreview";
 import Slide from "../components/blog/Slide";
 import Image from "next/image";
-import blogData from "@/Data/blogData.json";
+import { getBlogPosts } from "@/services/getBlogPosts";
+import { BlogPostType } from "@/Types/BlogPostType";
+import markdownUtils from "@/utilities/markdownUtils";
+
 export default function Page() {
-  const PrePosts = blogData;
-  const SlideCount = PrePosts.length;
+  const [data, setData] = useState<{ data: BlogPostType[] }>();
+  useEffect(() => {
+    const fetchBlogPosts = async () => {
+      try {
+        const data = await getBlogPosts();
+        setData(data);
+      } catch (error) {
+        console.log("Failed to fetch blog posts.");
+      }
+    };
+    fetchBlogPosts();
+  }, []);
+  const SlideCount = data?.data.length;
   const [currentSlide, setSlide] = useState(1);
   const slider = useRef<HTMLDivElement>(null);
   useEffect(() => {
     const incrementSlide = () => {
-      setSlide((prevSlide) => {
-        const newSlide = prevSlide + 1;
-        return newSlide > SlideCount ? 1 : newSlide;
-      });
+      if (SlideCount) {
+        setSlide((prevSlide) => {
+          const newSlide = prevSlide + 1;
+          return newSlide > SlideCount ? 1 : newSlide;
+        });
+      }
     };
     const intervalId = setInterval(incrementSlide, 3000);
     return () => clearInterval(intervalId);
-  }, [SlideCount]);
-  useEffect(() => {
-    console.log(currentSlide);
-    if (slider.current) {
-      slider.current.style.right = `${-1200 * (currentSlide - 1)}px`; // Use template literal correctly
-    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [currentSlide]);
+
   useEffect(() => {
-    console.log(currentSlide);
-    if (currentSlide >= SlideCount + 1) {
-      setSlide(1);
-    } else if (currentSlide <= 0) {
-      setSlide(SlideCount);
+    // console.log(currentSlide);
+    if (SlideCount) {
+      if (currentSlide >= SlideCount + 1) {
+        setSlide(1);
+      } else if (currentSlide <= 0) {
+        setSlide(SlideCount);
+      }
     }
-    if (slider.current) {
-      slider.current.style.right = `${-1200 * (currentSlide - 1)}px`;
+    if (slider.current && SlideCount) {
+      const parentWidth = slider.current.offsetWidth / SlideCount;
+      // console.log(parentWidth); // Get the parent's width
+      slider.current.style.right = `${-parentWidth * (currentSlide - 1)}px`;
     }
   }, [currentSlide, SlideCount]);
 
   return (
     <div className="w-full flex flex-col items-center">
-      <div className="flex h-[784px] relative overflow-hidden rounded-3xl mb-20 max-xl:scale-90 max-xl:-my-10 max-lg:scale-75 max-lg:-my-20 max-md:scale-50 max-md:-my-44 max-sm:scale-[30%] max-sm:-my-64">
-        <div className="flex justify-between w-[1200px] p-10 mt-[310px]">
+      <div className="flex md:h-[784px] max-md:w-screen max-md:aspect-square relative overflow-hidden xl:rounded-3xl mb-20">
+        <div className="flex justify-between max-w-[1200px] w-screen px-10 mt-[350px] max-md:mt-[48vw] max-md:px-5">
           <div
-            className="h-10 w-10 z-20 hover:scale-125 cursor-pointer opacity-60"
+            className="max-h-10 h-[7vw] aspect-square z-20 hover:scale-125 cursor-pointer opacity-60 relative"
             onClick={() => {
               setSlide((current) => current + 1);
             }}
@@ -50,13 +66,12 @@ export default function Page() {
             <Image
               priority={true}
               src={"/pictures/blog/rightarrow.svg"}
-              width={50}
-              height={20}
+              fill
               alt=""
             />
           </div>
           <div
-            className="h-10 w-10 z-20 hover:scale-125 cursor-pointer opacity-60"
+            className="max-h-10 h-[7vw] aspect-square z-20 hover:scale-125 cursor-pointer opacity-60 relative"
             onClick={() => {
               setSlide((current) => current - 1);
             }}
@@ -64,8 +79,7 @@ export default function Page() {
             <Image
               priority={true}
               src={"/pictures/blog/leftarrow.svg"}
-              width={50}
-              height={20}
+              fill
               alt=""
             />
           </div>
@@ -74,29 +88,34 @@ export default function Page() {
           className="flex absolute w-fit transition-all ease-in-out duration-300"
           ref={slider}
         >
-          {PrePosts.map((item, index) => (
-            <Slide
-              key={item.id}
-              link={item.link}
-              title={item.title}
-              desc={item.desc}
-              tags={item.tags}
-              imgsrc={item.imgsrc}
-            />
-          ))}
+          {Array.isArray(data?.data) &&
+            data.data.map((item: BlogPostType) => (
+              <Slide
+                key={item.id}
+                link={`/blog/post/${item.id}`}
+                title={item.attributes.title}
+                desc={
+                  markdownUtils.processMarkdown(item.attributes.description) +
+                  "..."
+                }
+                tags={item.attributes.tag.data.categories}
+                imgsrc={item.attributes.picture.data.attributes.url}
+              />
+            ))}
         </div>
       </div>
-      <div className="flex flex-wrap w-[100dvw] max-w-screen-xl justify-around gap-5 p-10">
-        {PrePosts.map((item) => (
-          <PostPreview
-            key={item.id}
-            link={item.link}
-            title={item.title}
-            desc={item.desc}
-            tags={item.tags}
-            imgsrc={item.imgsrc}
-          />
-        ))}
+      <div className="flex flex-wrap md:w-screen max-w-screen-xl justify-around gap-5 p-10">
+        {Array.isArray(data?.data) &&
+          data.data.map((item: BlogPostType) => (
+            <PostPreview
+              key={item.id}
+              link={`/blog/post/${item.id}`}
+              title={item.attributes.title}
+              desc={item.attributes.description}
+              tags={item.attributes.tag.data.categories}
+              imgsrc={item.attributes.picture.data.attributes.url}
+            />
+          ))}
       </div>
     </div>
   );

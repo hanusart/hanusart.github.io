@@ -33,8 +33,7 @@ export default async function page() {
               </div>
             }
             desc={advisor.attributes.description}
-            borderColor={`border-[${advisor.attributes.colorCode}]`}
-            imgBgColor={advisor.attributes.colorCode + "3F"}
+            colorCode={advisor.attributes.colorCode}
             imgsrc={advisor.attributes.avatar.data.attributes.url}
           />
         ))}

@@ -77,7 +77,13 @@ export default function ClassWithPoints({
         </div>
       </div>
       <div className="w-[580px] max-md:w-[80%] aspect-square relative -ml-20 max-md:ml-0 max-md:-mt-20 max-md:-mb-16">
-        <Image priority={true} src={imgsrc} fill alt="" objectFit="contain" />
+        <Image
+          priority={true}
+          src={process.env.NEXT_PUBLIC_API_URL + imgsrc}
+          fill
+          alt=""
+          objectFit="contain"
+        />
       </div>
     </div>
   );

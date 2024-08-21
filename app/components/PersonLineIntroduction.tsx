@@ -16,15 +16,15 @@ export default function PersonLineIntroduction({
 }) {
   return (
     <div className="group mb-40 max-md:mb-32">
-      <div className="w-[250px] aspect-square relative max-md:w-[140px]">
+      <div className="h-[250px] relative aspect-square max-md:h-[150px]">
         <div
-          className="aspect-square w-full absolute mix-blend-color -mb-[250px] rounded-full"
+          className="h-full w-full absolute z-50 mix-blend-color -mb-[250px] rounded-full"
           style={{ backgroundColor: colorCode + "3F" }}
         ></div>
         <Image
           style={{ backgroundColor: colorCode + "3F" }}
           className="rounded-full"
-          src={imgsrc}
+          src={process.env.NEXT_PUBLIC_API_URL + imgsrc}
           priority={true}
           fill
           alt=""

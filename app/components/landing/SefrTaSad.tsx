@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ErtebatBaMoshaver,KharidPKG } from "@/Data/buttonLinks";
 export default function SefrTaSad() {
   return (
-    <div className="flex flex-col items-center justify-center bg-[#7DBEFF1A] w-[100dvw] py-20 max-md:py-10">
+    <div className="flex flex-col items-center justify-center bg-[#7DBEFF1A] w-screen py-20 max-md:py-10 md:mt-20">
       <div className="flex gap-x-12 items-center max-md:flex-col-reverse">
         <div className="w-[650px] max-md:w-full max-md:px-10">
           <div className="text-[48px] font-[600] max-md:text-[32px] max-md:text-center">پکیج صفر تا صد کنکور هنر</div>

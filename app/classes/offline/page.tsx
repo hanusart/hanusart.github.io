@@ -63,7 +63,7 @@ export default async function page() {
                   imgsrc={classs.attributes.avatar.data.attributes.url}
                   tName={classs.attributes.teacher.data.attributes.name}
                   tResumeLink={""}
-                  tImgSrc={"/pictures/teachers/danial.png"}
+                  tImgSrc={classs.attributes.teacher.data.attributes.avatar.data.attributes.formats.small.url}
                   hours={
                     classs.attributes.number_of_hours +
                     " ساعت آموزش مفید و کاربردی"

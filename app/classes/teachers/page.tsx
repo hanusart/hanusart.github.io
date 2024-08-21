@@ -43,8 +43,7 @@ export default async function page() {
                   </div>
                 }
                 desc={teacher.attributes.description}
-                borderColor={"border-[#ACC866]"}
-                imgBgColor={"#ACC8663F"}
+                colorCode={"#ACC866"}
                 imgsrc={teacher.attributes.avatar.data.attributes.url}
               />
             )
