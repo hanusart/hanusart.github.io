@@ -35,7 +35,7 @@ export default function RotbeHayeBartar() {
     return () => clearInterval(intervalId);
   }, [SlideCount]);
   useEffect(() => {
-    console.log(currentSlide);
+    // console.log(currentSlide);
     if (slider.current) {
       slider.current.style.right = `${-220 * (currentSlide - 1)}px`;
     }

@@ -3,7 +3,7 @@ import { HanusTeamType } from "@/Types/HanusTeamType";
 import { getTeamHanus } from "@/services/getTeamHanus";
 export default async function TeamHanus() {
   const data = await getTeamHanus();
-  console.log(data.data);
+  // console.log(data.data);
   return (
     <div className="flex flex-col items-center mb-10 max-md:mb-20 max-md:w-full px-5">
       <div className="text-[48px] font-[600] max-md:text-[32px] ">تیم هانوس</div>

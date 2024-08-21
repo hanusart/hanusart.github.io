@@ -111,7 +111,6 @@ export default function Page() {
               key={item.id}
               link={`/blog/post/${item.id}`}
               title={item.attributes.title}
-              desc={item.attributes.description}
               tags={item.attributes.tag.data.categories}
               imgsrc={item.attributes.picture.data.attributes.url}
             />

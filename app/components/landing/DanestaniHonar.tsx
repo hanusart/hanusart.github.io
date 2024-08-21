@@ -1,20 +1,20 @@
-import blogData from "@/Data/blogData.json";
 import PostPreview from "../blog/PostPreview";
 import Link from "next/link";
-export default function DanestaniHonar() {
+import { BlogPostType } from "@/Types/BlogPostType";
+import { getBlogPosts } from "@/services/getBlogPosts";
+export default async function DanestaniHonar() {
   const prepre = [];
-  for (let i = 0; i < 3; i++) {
-    const post = blogData[i];
+  for (let i = 1; i < 4; i++) {
+    const post: { data: BlogPostType } = await getBlogPosts(i.toString());
     const posttag = [];
-    posttag.push(post.tags[0]);
+    posttag.push(post.data.attributes.tag.data.categories[0]);
     prepre.push(
       <PostPreview
-        key={post.id}
-        link={post.link}
-        title={post.title}
-        desc={post.desc}
+        key={post.data.id}
+        link={`/blog/post/${post.data.id}`}
+        title={post.data.attributes.title}
         tags={posttag}
-        imgsrc={post.imgsrc}
+        imgsrc={post.data.attributes.picture.data.attributes.url}
       />
     );
   }
@@ -27,7 +27,7 @@ export default function DanestaniHonar() {
         لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده
         از طراحان گرافیک است.
       </div>
-      <div className="flex justify-around mt-10 w-full max-w-[1300px] flex-wrap gap-y-4">
+      <div className="flex md:justify-around max-md:justify-center mt-10 w-full max-w-[1300px] flex-wrap gap-y-4">
         {prepre}
       </div>
       <Link

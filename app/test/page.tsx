@@ -6,7 +6,7 @@ import { ClassWithPointsType } from "@/Types/ClassWithPointsType";
 import LoremDesc from "@/app/components/LoremDesc";
 export default async function page() {
   const data = await getClassWithPoints();
-  console.log(data.data);
+  // console.log(data.data);
   return (
     <div className="w-full">
       <InfoBox

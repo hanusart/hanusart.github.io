@@ -7,7 +7,7 @@ import Image from "next/image";
 export default async function page({ params }: { params: { id: string } }) {
   const data = await getBlogPosts(params.id);
   const post: BlogPostType = data.data;
-  console.log(data);
+  // console.log(data);
   return (
     <div className="flex w-full justify-between gap-8">
       {post && (

@@ -32,7 +32,7 @@ function ListItem({
 }) {
   return (
     <Link href={link} className="flex py-5">
-      <div className="min-w-[113px] relative aspect-square">
+      <div className="min-w-[113px] relative aspect-[4/3]">
         <Image
           className="rounded-xl"
           src={process.env.NEXT_PUBLIC_API_URL + imgsrc}

@@ -1,7 +1,7 @@
 import { getMajorIntro } from "@/services/getMajorIntro";
 export default async function page({ params }: { params: { id: string } }) {
   const data = await getMajorIntro(params.id);
-  console.log(data);
+  // console.log(data);
   return (
     <div className="w-full">
       {data.data != null ? (
