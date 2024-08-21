@@ -1,21 +1,35 @@
 "use client";
 import Image from "next/image";
-import Ranks from "@/Data/Ranks.json";
+// import Ranks from "@/Data/Ranks.json";
 import { useRef, useState, useEffect } from "react";
 import Link from "next/link";
+import { getTopStudents } from "@/services/getTopStudents";
+import { TopStudentType } from "@/Types/TopStudentType";
 export default function RotbeHayeBartar() {
-  const AllRanks: any = [];
-  Ranks.map((i, index) => {
-    AllRanks.push(
-      <Rank key={index} name={i.name} imgsrc={i.imgsrc} rank={i.rank} />
-    );
-  });
-  Ranks.map((i, index) => {
-    AllRanks.push(
-      <Rank key={index} name={i.name} imgsrc={i.imgsrc} rank={i.rank} />
-    );
-  });
-  const SlideCount = Ranks.length;
+  // const AllRanks: any = [];
+  const [data, setData] = useState<{ data: TopStudentType[] }>();
+  useEffect(() => {
+    const fetchRanks = async () => {
+      try {
+        const data = await getTopStudents();
+        setData(data);
+      } catch (error) {
+        console.log("Failed to fetch blog posts.");
+      }
+    };
+    fetchRanks();
+  }, []);
+  // Ranks.map((i, index) => {
+  //   AllRanks.push(
+  //     <Rank key={index} name={i.name} imgsrc={i.imgsrc} rank={i.rank} />
+  //   );
+  // });
+  // Ranks.map((i, index) => {
+  //   AllRanks.push(
+  //     <Rank key={index} name={i.name} imgsrc={i.imgsrc} rank={i.rank} />
+  //   );
+  // });
+  const SlideCount = data?.data.length || 0;
   const [currentSlide, setSlide] = useState(1);
   const slider = useRef<HTMLDivElement>(null);
   useEffect(() => {
@@ -44,7 +58,7 @@ export default function RotbeHayeBartar() {
   return (
     <div className="w-full mt-20 flex flex-col items-center max-md:px-5">
       <div className="text-[48px] font-[600] max-md:text-[32px] w-full text-center">
-        رتبه های برتر خانواده هانوس{" "}
+        رتبه های برتر خانواده هانوس
       </div>
       <div className="text-[30px] w-[627px] mt-8 text-center opacity-75 max-md:w-full max-md:text-[20px]">
         لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده
@@ -52,7 +66,30 @@ export default function RotbeHayeBartar() {
       </div>
       <div className="relative flex mt-10 h-[320px] w-full max-md:scale-75 max-md:mt-0">
         <div ref={slider} className="flex absolute slider">
-          {AllRanks}
+          {data?.data.map((rank) => (
+            <Rank
+              key={rank.id}
+              name={rank.attributes.name}
+              imgsrc={rank.attributes.avatar.data.attributes.url}
+              rank={rank.attributes.rank}
+            />
+          ))}
+          {data?.data.map((rank) => (
+            <Rank
+              key={rank.id}
+              name={rank.attributes.name}
+              imgsrc={rank.attributes.avatar.data.attributes.url}
+              rank={rank.attributes.rank}
+            />
+          ))}
+          {data?.data.map((rank) => (
+            <Rank
+              key={rank.id}
+              name={rank.attributes.name}
+              imgsrc={rank.attributes.avatar.data.attributes.url}
+              rank={rank.attributes.rank}
+            />
+          ))}
         </div>
       </div>
       <Link
@@ -91,7 +128,7 @@ function Rank({
     <div className="flex flex-col items-center bg-[#D18BFF33] p-4 rounded-3xl text-[20px] ml-[20px] w-[200px]">
       <Image
         className="rounded-2xl"
-        src={imgsrc}
+        src={process.env.NEXT_PUBLIC_API_URL + imgsrc}
         priority={true}
         width={200}
         height={10}

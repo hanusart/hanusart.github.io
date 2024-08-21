@@ -55,14 +55,14 @@ function Ranks({
 }) {
   return (
     <div className="flex flex-col items-center bg-[#D18BFF33] hover:bg-[#D18BFF66] p-4 rounded-3xl text-[23px] font-[500] max-md:text-[18px]">
-      <div className="w-[200px] relatvie aspect-[3/4] max-md:w-full rounded-2xl">
+      <div className="w-[200px] relative aspect-[3/4] max-md:w-full rounded-2xl">
         <Image
-          className="rounded-2xl"
-          src={imgsrc}
+          className="rounded-xl"
+          src={process.env.NEXT_PUBLIC_API_URL + imgsrc}
           priority={true}
           fill
           alt=""
-          objectFit="contain"
+          objectFit="cover"
         />
       </div>
       <div className="text-thislightpurple md:my-5 max-md:mt-5">{name}</div>
