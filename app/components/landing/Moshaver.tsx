@@ -19,26 +19,26 @@ export default function Moshaver({
   resumeLink: string;
   colorCode: string;
 }) {
-  const useStyles = createUseStyles({
-    hover: {
-      backgroundColor: colorCode,
-    },
-  });
-  const classes = useStyles();
-  const ref = useRef<HTMLAnchorElement>(null);
-  const handleMouseOver = () => {
-    if (ref.current) {
-      ref.current.style.backgroundColor = colorCode;
-      ref.current.style.borderColor = colorCode;
-    }
-  };
+  // const useStyles = createUseStyles({
+  //   hover: {
+  //     backgroundColor: colorCode,
+  //   },
+  // });
+  // const classes = useStyles();
+  // const ref = useRef<HTMLAnchorElement>(null);
+  // const handleMouseOver = () => {
+  //   if (ref.current) {
+  //     ref.current.style.backgroundColor = colorCode;
+  //     ref.current.style.borderColor = colorCode;
+  //   }
+  // };
 
-  const handleMouseOut = () => {
-    if (ref.current) {
-      ref.current.style.backgroundColor = "";
-      ref.current.style.borderColor = "";
-    }
-  };
+  // const handleMouseOut = () => {
+  //   if (ref.current) {
+  //     ref.current.style.backgroundColor = "";
+  //     ref.current.style.borderColor = "";
+  //   }
+  // };
   return (
     <div className="group md:mb-52 max-md:mb-48">
       <div className="h-[250px] relative aspect-square max-md:h-[150px]">
@@ -67,7 +67,7 @@ export default function Moshaver({
         <div className="max-md:w-32 text-[20px] font-[400] max-md:text-[15px] opacity-50 h-0 overflow-y-hidden md:group-hover:h-7 md:group-hover:mt-4 max-md:h-7 max-md:mt-2">
           {field}
         </div>
-        <Link
+        {/* <Link
           ref={ref}
           onMouseOver={handleMouseOver}
           onMouseOut={handleMouseOut}
@@ -76,7 +76,7 @@ export default function Moshaver({
         >
           مشاهده رزومه
           <span className="max-md:hidden"> مشاور</span>
-        </Link>
+        </Link> */}
       </div>
     </div>
   );

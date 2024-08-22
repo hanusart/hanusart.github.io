@@ -39,7 +39,7 @@ export default function BottomBar() {
           className="h-[60px] w-[60px] bg-[#4719591A] flex justify-center rounded-xl hover:bg-[#471959BF]"
         >
           <Image
-            src={"pictures/icons/envelope.svg"}
+            src={"/pictures/icons/envelope.svg"}
             height={1}
             priority={true}
             width={30}
@@ -51,7 +51,7 @@ export default function BottomBar() {
           className="h-[60px] w-[60px] bg-[#4719591A] flex justify-center rounded-xl hover:bg-[#471959BF]"
         >
           <Image
-            src={"pictures/icons/instagram.svg"}
+            src={"/pictures/icons/instagram.svg"}
             height={1}
             priority={true}
             width={30}
@@ -63,7 +63,7 @@ export default function BottomBar() {
           className="h-[60px] w-[60px] bg-[#4719591A] flex justify-center rounded-xl items-center hover:bg-[#471959BF]"
         >
           <Image
-            src={"pictures/icons/telegram.svg"}
+            src={"/pictures/icons/telegram.svg"}
             height={1}
             width={30}
             priority={true}
