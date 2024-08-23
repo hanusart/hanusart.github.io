@@ -75,7 +75,7 @@ function Points({ text, imgsrc }: { text: string; imgsrc: string }) {
   return (
     <div className="flex gap-2 items-center">
       <Image
-      priority={true}
+        priority={true}
         src={imgsrc}
         width={20}
         height={20}

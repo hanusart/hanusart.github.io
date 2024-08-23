@@ -147,7 +147,7 @@ function Points({ text, imgsrc }: { text: string; imgsrc: string }) {
   return (
     <div className="flex gap-5 mt-4 max-md:gap-3">
       <div className="w-8 max-md:w-6 aspect-square relative">
-        <Image src={imgsrc} fill alt=""  priority={true} />
+        <Image src={imgsrc} fill alt="" priority={true} />
       </div>
       <div className="text-[30px] font-[500] max-md:text-[18px]">{text}</div>
     </div>

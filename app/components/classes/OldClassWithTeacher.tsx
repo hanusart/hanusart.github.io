@@ -42,7 +42,13 @@ export default function OldClassWithTeacher({
           <div className="flex items-center gap-8">
             <div className="flex items-center gap-3">
               <div className="h-fit w-fit bg-[#ACC86680] rounded-full overflow-hidden">
-                <Image priority={true} src={tImgSrc} height={60} width={60} alt={tName} />
+                <Image
+                  priority={true}
+                  src={tImgSrc}
+                  height={60}
+                  width={60}
+                  alt={tName}
+                />
               </div>
               <span className="text-[25px] font-[600]">{tName}</span>
             </div>
@@ -91,7 +97,7 @@ export default function OldClassWithTeacher({
 function Points({ text, imgsrc }: { text: string; imgsrc: string }) {
   return (
     <div className="flex gap-5 items-center">
-      <Image  priority={true} src={imgsrc} width={30} height={30} alt="" />
+      <Image priority={true} src={imgsrc} width={30} height={30} alt="" />
       <div className="text-[25px] font-[500]">{text}</div>
     </div>
   );

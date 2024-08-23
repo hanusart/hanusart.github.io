@@ -29,15 +29,12 @@ export default function MorefiClasses() {
   );
 }
 
-function Classes({
-  text,
-  imgsrc,
-}: {
-  text: string;
-  imgsrc: string;
-}) {
+function Classes({ text, imgsrc }: { text: string; imgsrc: string }) {
   return (
-    <Link href={"/classes/offline"} className="text-thislightpurple hover:text-thispurple max-md:w-[45%]">
+    <Link
+      href={"/classes/offline"}
+      className="text-thislightpurple hover:text-thispurple max-md:w-[45%]"
+    >
       <div className="p-5 bg-thisextralightpurple rounded-2xl hover:bg-thispink hover:rounded-full transition-all duration-500">
         <Image priority={true} src={imgsrc} height={225} width={225} alt="" />
       </div>

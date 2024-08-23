@@ -54,8 +54,8 @@ function Ranks({
   university: string;
 }) {
   return (
-    <div className="flex flex-col items-center bg-[#D18BFF33] hover:bg-[#D18BFF66] p-4 rounded-3xl text-[23px] font-[500] max-md:text-[18px]">
-      <div className="w-[200px] relative aspect-[3/4] max-md:w-full rounded-2xl">
+    <div className="flex flex-col items-center bg-[#D18BFF33] hover:bg-[#D18BFF66] p-6 rounded-3xl text-[23px] font-[500] max-md:text-[18px]">
+      <div className="w-[200px] relative aspect-[8.9/10] max-md:w-full rounded-2xl">
         <Image
           className="rounded-xl"
           src={process.env.NEXT_PUBLIC_API_URL + imgsrc}
@@ -65,12 +65,12 @@ function Ranks({
           objectFit="cover"
         />
       </div>
-      <div className="text-thislightpurple md:my-5 max-md:mt-5">{name}</div>
-      <div className="font-[700] text-[25px] max-md:text-[20px] mt-2">
+      <div className="text-thislightpurple mt-4">{name}</div>
+      <div className="font-[700] text-[25px] max-md:text-[20px] mt-6">
         رتبه {rank}
       </div>
-      <div className="text-thislightpurple mt-2">{major}</div>
-      <div className="text-thislightpurple mt-2 mb-2">{university}</div>
+      <div className="text-thislightpurple mt-1">{major}</div>
+      <div className="text-thislightpurple mt-1">{university}</div>
     </div>
   );
 }

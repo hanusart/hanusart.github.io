@@ -25,14 +25,19 @@ export default function page() {
           </div>
           <div className="flex items-center gap-3">
             <div className="w-[28px] max-md:w-[20px] relative aspect-square">
-              <Image priority={true} src={"/pictures/blog/editor.svg"} fill alt="" />
+              <Image
+                priority={true}
+                src={"/pictures/blog/editor.svg"}
+                fill
+                alt=""
+              />
             </div>
             {data.writer}
           </div>
           <div className="flex items-center gap-3">
             <div className="w-[28px] max-md:w-[20px] relative aspect-square">
               <Image
-              priority={true}
+                priority={true}
                 src={"/pictures/blog/clock.svg"}
                 fill
                 alt=""

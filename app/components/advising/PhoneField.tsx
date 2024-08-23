@@ -14,9 +14,7 @@ export default function PhoneField() {
             name="phone"
             id=""
           />
-          <button
-            className="bg-thispurple text-[#FFE7EF] rounded-xl px-8 text-[30px] py-3 max-md:text-[20px]"
-          >
+          <button className="bg-thispurple text-[#FFE7EF] rounded-xl px-8 text-[30px] py-3 max-md:text-[20px]">
             ثبت‌شماره
           </button>
         </div>

@@ -7,7 +7,9 @@ export default function BottomBar() {
         <div className="w-[410px] max-md:w-full">
           <div className="flex items-center gap-4 mb-6 max-md:justify-center">
             <Image src={"/logo.png"} height={1} width={72} alt="" />
-            <div className="text-[30px] font-[600] max-md:text-[20px]">گروه کنکور هنر هانوس</div>
+            <div className="text-[30px] font-[600] max-md:text-[20px]">
+              گروه کنکور هنر هانوس
+            </div>
           </div>
           <div className="text-thislightpurple text-[25px] max-md:text-[18px] max-md:text-center">
             لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با

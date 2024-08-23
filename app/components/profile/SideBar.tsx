@@ -73,7 +73,12 @@ export default function SideBar({ id }: { id: string }) {
         >
           <div className="flex gap-3 items-center w-full">
             <div className="h-[20px] aspect-square relative">
-              <Image priority={true} src={"/profile_icons/logout.svg"} fill alt="" />
+              <Image
+                priority={true}
+                src={"/profile_icons/logout.svg"}
+                fill
+                alt=""
+              />
             </div>
             <div
               className={`text-[20px] font-[600] text-[#DF5D86] text-nowrap max-md:text-[15px] w-full text-start pl-5`}

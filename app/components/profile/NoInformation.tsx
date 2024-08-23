@@ -7,7 +7,13 @@ export default function NoInformation() {
         لطفا اطلاعات ثبت نام خود را جهت کمک به تیم مشاوره هانوس تکمیل کنید
       </div>
       <div className="h-[280px] relative aspect-square max-md:w-[180px]">
-        <Image priority={true} src={"/pictures/profile/noinfo.png"} fill alt="" objectFit="contain" />
+        <Image
+          priority={true}
+          src={"/pictures/profile/noinfo.png"}
+          fill
+          alt=""
+          objectFit="contain"
+        />
       </div>
       <Link
         className={` max-md:w-full max-md:h-fit py-4 max-md:text-[18px] bg-thispurple px-6 rounded-2xl h-[80px] w-[483px] flex justify-center items-center text-thispink text-[30px] font-[600]`}

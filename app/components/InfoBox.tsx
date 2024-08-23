@@ -23,7 +23,7 @@ export default function InfoBox({
   return (
     <div
       className={clsx(
-        `w-full rounded-2xl flex px-10 max-md:px-7 py-20 max-w-screen-xl mb-12 ${bgColor} items-center max-md:py-0 max-md:pb-7 max-md:flex-col-reverse max-md:justify-center max-md:mb-20`,
+        `w-full rounded-2xl flex px-10 max-md:px-7 py-14 max-w-screen-xl mb-12 ${bgColor} items-center max-md:py-0 max-md:pb-7 max-md:flex-col-reverse max-md:justify-center max-md:mb-20`,
         { "flex-row-reverse": PictureLeft }
       )}
     >

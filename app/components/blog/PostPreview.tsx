@@ -29,9 +29,9 @@ export default function PostPreview({
             {title}
           </div>
           <div className="relative overflow-hidden">
-          <div className="max-md:h-14 aspect-square bg-white group-hover:bg-[#EDF9E8] absolute -left-12 -top-5 blur-sm"></div>
-          <div className="max-md:h-14 aspect-square bg-white group-hover:bg-[#EDF9E8] absolute -right-12 -top-5 blur-sm"></div>
-          <div className="flex md:flex-wrap gap-2 overflow-x-scroll no-scrollbar max-md:pl-5 max-md:pr-3">
+            <div className="max-md:h-14 aspect-square bg-white group-hover:bg-[#EDF9E8] absolute -left-12 -top-5 blur-sm"></div>
+            <div className="max-md:h-14 aspect-square bg-white group-hover:bg-[#EDF9E8] absolute -right-12 -top-5 blur-sm"></div>
+            <div className="flex md:flex-wrap gap-2 overflow-x-scroll no-scrollbar max-md:pl-5 max-md:pr-3">
               {tagSet}
             </div>
           </div>

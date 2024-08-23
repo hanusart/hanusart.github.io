@@ -6,6 +6,7 @@ import TopBar from "./components/TopBar";
 import NavBar from "./components/NavBar";
 import BottomBar from "./components/BottomBar";
 import SideNav from "./components/SideNav";
+import AddressBar from "./components/AddressBar";
 
 export const metadata: Metadata = {
   title: "گروه کنکور هنر هانوس",
@@ -26,6 +27,7 @@ export default function RootLayout({
         <TopBar />
         <NavBar />
         <SideNav />
+        <AddressBar />
         <div className="flex flex-col items-center justify-center mt-10 text-thispurple w-full max-w-screen-xl px-10 max-md:pt-10 max-md:px-5">
           {children}
         </div>

@@ -2,8 +2,6 @@ import ClassWithTeacher from "@/app/components/classes/ClassWithTeacher";
 import ClassWithPoints from "@/app/components/classes/ClassWithPoints";
 import InfoBox from "@/app/components/InfoBox";
 import { MoshaverRaigan } from "@/Data/buttonLinks";
-import { getClasses } from "@/services/getClasses";
-import { ClassesType } from "@/Types/ClassesType";
 import { getClassWithPoints } from "@/services/getClassWithPoints";
 import LoremDesc from "@/app/components/LoremDesc";
 import { ClassWithPointsType } from "@/Types/ClassWithPointsType";
@@ -60,17 +58,30 @@ export default async function page() {
                 <ClassWithTeacher
                   key={classs.id}
                   title={classs.attributes.name}
+                  desc={classs.attributes.description}
                   imgsrc={classs.attributes.avatar.data.attributes.url}
-                  tName={classs.attributes.teacher.data.attributes.name}
-                  tResumeLink={""}
-                  tImgSrc={classs.attributes.teacher.data.attributes.avatar.data.attributes.formats.small.url}
+                  tName={
+                    "مدرس: " + classs.attributes.teacher.data.attributes.name
+                  }
+                  jalasat={
+                    "تعداد جلسات: " +
+                    classs.attributes.number_of_sessions +
+                    " جلسه"
+                  }
                   hours={
                     classs.attributes.number_of_hours +
                     " ساعت آموزش مفید و کاربردی"
                   }
+                  support={classs.attributes.support}
+                  tResumeLink={""}
+                  tImgSrc={
+                    classs.attributes.teacher.data.attributes.avatar.data
+                      .attributes.formats.small.url
+                  }
                   price={classs.attributes.price}
                   sabtNameLink=""
                   infoLink=""
+                  colorCode={`bg-[${classs.attributes.colorCode}]`}
                 />
               )
           )}

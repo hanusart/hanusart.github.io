@@ -36,7 +36,9 @@ export default function Slide({
         />
         <div className="flex justify-between md:p-16 items-end bottom-0 absolute w-full max-md:py-10 max-md:px-20">
           <div className="z-10 text-white">
-            <div className="text-[40px] text-[600] max-w-[550px] max-md:text-[20px]">{title}</div>
+            <div className="text-[40px] text-[600] max-w-[550px] max-md:text-[20px]">
+              {title}
+            </div>
             <div className="text-[25px] text-[500] opacity-50 mt-4 max-w-[450px] max-md:text-[16px]">
               {desc}
             </div>
