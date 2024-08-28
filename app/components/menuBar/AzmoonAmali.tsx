@@ -6,7 +6,7 @@ import { MenuItemsType } from "@/Types/MenuItemsType";
 export default async function KonkourHonar() {
   const options: any = [];
   const data: { data: MenuItemsType[] } = await getMenuPExams();
-  data.data.map((item, index) => {
+  data?.data?.map((item, index) => {
     options.push(
       <MenuBarOption
         key={index}

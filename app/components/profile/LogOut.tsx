@@ -1,4 +1,6 @@
+import { setSecureCookie } from "@/utilities/cookies";
 import Image from "next/image";
+import { useRouter } from "next/navigation";
 export default function LogOut({
   yesToDo,
   noToDo,
@@ -27,6 +29,7 @@ export default function LogOut({
   );
 }
 function YesOrNo({ yesToDo, noToDo }: { yesToDo: any; noToDo: any }) {
+  const router = useRouter();
   return (
     <div className="h-[80px] max-md:h-fit flex justify-between text-[25px] max-md:text-[18px] gap-2 max-md:w-full">
       <div
@@ -39,6 +42,9 @@ function YesOrNo({ yesToDo, noToDo }: { yesToDo: any; noToDo: any }) {
       </div>
       <div
         onClick={() => {
+          setSecureCookie("token", "", 0);
+          router.push("/");
+          router.refresh();
           yesToDo();
         }}
         className="cursor-pointer flex h-full rounded-xl w-[483px] items-center justify-center py-3 max-md:w-full bg-[#FFE7EF] text-[#DF5D86]"

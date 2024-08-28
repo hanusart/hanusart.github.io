@@ -5,7 +5,13 @@ import { usePathname } from "next/navigation";
 import LogOut from "./LogOut";
 import { useState } from "react";
 
-export default function SideBar({ id }: { id: string }) {
+export default function SideBar({
+  id,
+  me,
+}: {
+  id: string;
+  me: { mobile?: string; first_name?: string; last_name?: string };
+}) {
   const path = usePathname();
   const [showLogout, setLogout] = useState(false);
   return (
@@ -21,8 +27,10 @@ export default function SideBar({ id }: { id: string }) {
         />
       </div>
       <div className="text-[20px] font-[600] flex flex-col items-center">
-        <div className="">فاطمه زهرا کریمی</div>
-        <div className="text-thislightpurple">۰۹۱۹۸۹۳۲۹۵۹</div>
+        <div className="">
+          {me.first_name || "" + " " + (me.last_name || "")}
+        </div>
+        <div className="text-thislightpurple">{me.mobile}</div>
       </div>
       <div className="flex md:flex-col gap-y-3 rounded-2xl w-full max-md:flex-wrap justify-between">
         <Items

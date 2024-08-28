@@ -4,20 +4,20 @@ import { BlogPostType } from "@/Types/BlogPostType";
 import { getBlogPosts } from "@/services/getBlogPosts";
 export default async function DanestaniHonar() {
   const prepre = [];
-  for (let i = 1; i < 4; i++) {
-    const post: { data: BlogPostType } = await getBlogPosts(i.toString());
-    const posttag = [];
-    posttag.push(post.data.attributes.tag.data.categories[0]);
-    prepre.push(
-      <PostPreview
-        key={post.data.id}
-        link={`/blog/post/${post.data.id}`}
-        title={post.data.attributes.title}
-        tags={posttag}
-        imgsrc={post.data.attributes.picture.data.attributes.url}
-      />
-    );
-  }
+  // for (let i = 1; i < 4; i++) {
+  //   const post: { data: BlogPostType } = await getBlogPosts(i.toString());
+  //   const posttag = [];
+  //   posttag.push(post.data.attributes.tag.data.categories[0]);
+  //   prepre.push(
+  //     <PostPreview
+  //       key={post.data.id}
+  //       link={`/blog/post/${post.data.id}`}
+  //       title={post.data.attributes.title}
+  //       tags={posttag}
+  //       imgsrc={post.data.attributes.picture.data.attributes.url}
+  //     />
+  //   );
+  // }
   return (
     <div className="bg-thislightgreen text-thisdarkgreen mt-20 w-dvw h-fit flex flex-col items-center px-10">
       <div className="text-[48px] font-[600] max-md:text-[32px] w-full text-center mt-20">

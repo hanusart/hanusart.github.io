@@ -7,6 +7,8 @@ import NavBar from "./components/NavBar";
 import BottomBar from "./components/BottomBar";
 import SideNav from "./components/SideNav";
 import AddressBar from "./components/AddressBar";
+import { cookies } from "next/headers";
+import { getMe } from "@/services/getMe";
 
 export const metadata: Metadata = {
   title: "گروه کنکور هنر هانوس",
@@ -15,16 +17,25 @@ export const metadata: Metadata = {
   //   "width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0",
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const token = cookies().get("token");
+  let username = "";
+  let id = null;
+  if (token) {
+    const me = await getMe(token.value);
+    username = me?.username;
+    id = me?.id;
+  }
+
   return (
     <html lang="en" dir="rtl" className="w-screen overflow-x-hidden m-0 p-0">
       <body className="w-screen overflow-x-hidden flex flex-col items-center">
         <Intro />
-        <TopBar />
+        <TopBar id={id} username={username} />
         <NavBar />
         <SideNav />
         <AddressBar />

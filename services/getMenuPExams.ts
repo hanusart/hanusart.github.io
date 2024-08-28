@@ -3,7 +3,6 @@ export async function getMenuPExams() {
   try {
     const res = await fetch(url, {
       method: "GET",
-      next: { revalidate: 60 },
     });
     return res.json();
   } catch (error) {

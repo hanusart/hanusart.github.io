@@ -1,56 +1,104 @@
-export default function page() {
+import { cookies } from "next/headers";
+import { handleUserInfo } from "../actions";
+import { getMe } from "@/services/getMe";
+
+export default async function page() {
+  const token = cookies().get("token");
+  let me: User = {};
+  if (token) {
+    me = await getMe(token.value);
+  }
   return (
     <div className="w-full">
       <form
         id="informationForm"
-        action="post"
+        action={handleUserInfo}
         className="bg-[#FFE7EF1A] border border-[#47195940] rounded-xl p-10 max-md:p-5 flex flex-col gap-10 max-md:gap-6 text-[24px] max-md:text-[16px]"
       >
         <div className="flex justify-around w-full gap-10 max-md:gap-6 max-md:flex-col">
           <div className="flex flex-col">
-            <label htmlFor="firstName">نام*</label>
-            <input className="w-[540px] max-md:w-full" type="text" required />
+            <label htmlFor="first_name">نام*</label>
+            <input
+              name="first_name"
+              className="w-[540px] max-md:w-full"
+              type="text"
+              defaultValue={me.first_name}
+              required
+            />
           </div>
           <div className="flex flex-col">
-            <label htmlFor="firstName">نام‌خانوادگی*</label>
-            <input className="w-[540px] max-md:w-full" type="text" required />
+            <label htmlFor="last_name">نام‌خانوادگی*</label>
+            <input
+              name="last_name"
+              defaultValue={me.last_name}
+              className="w-[540px] max-md:w-full"
+              type="text"
+              required
+            />
           </div>
         </div>
         <div className="flex justify-around w-full gap-10 max-md:gap-6 max-md:flex-col">
           <div className="flex flex-col w-[540px] max-md:w-full ">
             <label>تاریخ تولد* مثال ( ۱۳۹۹/۰۳/۰۴ )</label>
             <div className="flex gap-6 w-[540px] max-md:w-full max-md:gap-1">
-              <input type="number" placeholder="روز" required />
-              <input type="number" placeholder="ماه" required />
-              <input type="number" placeholder="سال" required />
+              <input
+                name="birth_day"
+                defaultValue={me.birth_day}
+                type="number"
+                placeholder="روز"
+                required
+              />
+              <input
+                name="birth_month"
+                defaultValue={me.birth_month}
+                type="number"
+                placeholder="ماه"
+                required
+              />
+              <input
+                name="birth_year"
+                defaultValue={me.birth_year}
+                type="number"
+                placeholder="سال"
+                required
+              />
             </div>
           </div>
           <div className="flex justify-between w-[540px] max-md:w-full max-md:flex-col gap-y-6">
             <div className="flex flex-col w-[256px] max-md:w-full">
-              <label htmlFor="ostan">استان*</label>
-              <input type="text" name="ostan" required />
+              <label htmlFor="province">استان*</label>
+              <input
+                defaultValue={me.province}
+                type="text"
+                name="province"
+                required
+              />
             </div>
             <div className="flex flex-col w-[256px] max-md:w-full">
-              <label htmlFor="shahr">شهر*</label>
-              <input type="text" name="shahr" required />
+              <label htmlFor="city">شهر*</label>
+              <input defaultValue={me.city} type="text" name="city" required />
             </div>
           </div>
         </div>
         <div className="flex justify-around w-full gap-10 max-md:gap-6 max-md:flex-col">
           <div className="flex flex-col">
-            <label htmlFor="phonenumber">شماره موبایل*</label>
+            <label htmlFor="mobile2">شماره موبایل*</label>
             <input
               className="w-[540px] max-md:w-full"
               type="number"
-              name="phonenumber"
+              name="mobile2"
+              defaultValue={me.mobile2}
             />
           </div>
           <div className="flex flex-col">
-            <label htmlFor="parentnumber">شماره تماس پدر یا مادر*</label>
+            <label htmlFor="parent_mobile_number">
+              شماره تماس پدر یا مادر*
+            </label>
             <input
               className="w-[540px] max-md:w-full"
               type="number"
-              name="parentnumber"
+              name="parent_mobile_number"
+              defaultValue={me.parent_mobile_number}
             />
           </div>
         </div>
@@ -61,7 +109,12 @@ export default function page() {
           </div> */}
           <div className="flex flex-col w-full">
             <label htmlFor="email">آدرس ایمیل</label>
-            <input className="w-full" type="email" name="email" />
+            <input
+              className="w-full"
+              type="email"
+              name="email"
+              defaultValue={me.email}
+            />
           </div>
         </div>
         <div className="flex justify-around w-full gap-10 max-md:gap-6 max-md:flex-col">
@@ -72,11 +125,22 @@ export default function page() {
           <div className="flex justify-between w-[680px] max-md:w-full gap-7 max-md:flex-col">
             <div className="flex flex-col">
               <label>سال کنکور قبلی شما ( مثال ۱۴۰۲ )</label>
-              <input className="w-[400px] max-md:w-full" type="text" />
+              <input
+                name="previous_konkur_year"
+                className="w-[400px] max-md:w-full"
+                type="text"
+                defaultValue={me.previous_konkur_year}
+              />
             </div>
             <div className="flex flex-col">
               <label>رشته متوسطه دوم*</label>
-              <input className="w-[256px] max-md:w-full" type="text" required />
+              <input
+                name="high_school_major"
+                className="w-[256px] max-md:w-full"
+                type="text"
+                required
+                defaultValue={me.high_school_major}
+              />
             </div>
           </div>
         </div>
@@ -87,12 +151,22 @@ export default function page() {
           </div>
           <div className="flex flex-col justify-between w-[680px] max-md:w-full">
             <label>نوع سهمیه خود را ذکر کنید ( مثال سهمیه جانبازان )</label>
-            <input className="w-[680px] max-md:w-full" type="text" />
+            <input
+              name="quota_type"
+              className="w-[680px] max-md:w-full"
+              type="text"
+              defaultValue={me.quota_type}
+            />
           </div>
         </div>
         <div className="flex flex-col  w-[1120px] max-md:w-full ">
           <label>رشته مورد هدف ( مثال طراحی صحنه )</label>
-          <input className=" w-[1120px] max-md:w-full " type="text" />
+          <input
+            name="target_major"
+            className=" w-[1120px] max-md:w-full "
+            type="text"
+            defaultValue={me.target_major}
+          />
         </div>
       </form>
       <button

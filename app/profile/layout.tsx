@@ -1,14 +1,22 @@
+import { cookies } from "next/headers";
 import SideBar from "../components/profile/SideBar";
-export default function ProfileLayout({
+import { getMe } from "@/services/getMe";
+export default async function ProfileLayout({
   children,
-  params
+  params,
 }: {
   children: React.ReactNode;
-  params: { id: string }
+  params: { id: string };
 }) {
+  const token = cookies().get("token");
+  let me = {};
+  if (token) {
+    me = await getMe(token?.value);
+  }
+
   return (
     <div className="relative flex w-full gap-10 max-md:flex-col">
-      <SideBar id={params.id}/>
+      <SideBar id={params.id} me={me} />
       <>{children}</>
     </div>
   );

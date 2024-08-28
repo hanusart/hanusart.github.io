@@ -14,7 +14,7 @@ export default async function AshnaeiMoshaverin() {
         از طراحان گرافیک است.
       </div>
       <div className="flex w-full justify-around mt-12 flex-wrap gap-y-10 overflow-hidden gap-x-2">
-        {data.data.map((advisor: AdvisorType) => (
+        {data?.data?.map((advisor: AdvisorType) => (
           <Moshaver
             key={advisor.id}
             name={advisor.attributes.name}

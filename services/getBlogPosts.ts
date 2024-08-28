@@ -8,7 +8,6 @@ export async function getBlogPosts(id?: string) {
   try {
     const res = await fetch(url, {
       method: "GET",
-      next: { revalidate: 60 },
     });
     if (!res.ok) {
       throw new Error("Network response was not ok");
