@@ -3,7 +3,7 @@ import Link from "next/link";
 import { BlogPostType } from "@/Types/BlogPostType";
 import { getBlogPosts } from "@/services/getBlogPosts";
 export default async function DanestaniHonar() {
-  const prepre = [];
+  const prepre:any[] = [];
   // for (let i = 1; i < 4; i++) {
   //   const post: { data: BlogPostType } = await getBlogPosts(i.toString());
   //   const posttag = [];

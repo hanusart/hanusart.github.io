@@ -1,5 +1,5 @@
 import Link from "next/link";
-  export default function UserInfo({me}:{me:User}) {
+  export default function UserInfo({me}:{me:Partial<User>}) {
   console.log("me is111111", me);
   return (
     <div>

@@ -4,7 +4,7 @@ import { getMe } from "@/services/getMe";
 
 export default async function page() {
   const token = cookies().get("token");
-  let me: User = {};
+  let me: Partial<User> = {};
   if (token) {
     me = await getMe(token.value);
   }

@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import MoreInfoModule from "./MoreInfoModule";
 import { useState } from "react";
+import { startPayment } from "@/app/actions";
 export default function ClassWithTeacher({
   title,
   desc,
@@ -123,12 +124,12 @@ export default function ClassWithTeacher({
         >
           مشاهده اطلاعات بیشتر دوره
         </div>
-        <Link
-          className="text-[30px] bg-thisdarkgreen px-6 rounded-xl w-full text-thislightgreen h-[80px] flex justify-center items-center max-md:w-full max-md:h-fit py-4 max-md:text-[20px]"
-          href={""}
-        >
+        <button onClick={async ()=>{
+          console.log("registering a class");
+          await startPayment("hello");
+        }} className="text-[30px] bg-thisdarkgreen px-6 rounded-xl w-full text-thislightgreen h-[80px] flex justify-center items-center max-md:w-full max-md:h-fit py-4 max-md:text-[20px]">
           ثبت‌نام کلاس
-        </Link>
+        </button>
       </div>
     </>
   );
