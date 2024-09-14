@@ -3,6 +3,7 @@ export async function getClassWithPoints() {
   try {
     const res = await fetch(url, {
       method: "GET",
+      cache: "no-store",
     });
     return res.json();
   } catch (error) {

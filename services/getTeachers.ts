@@ -3,7 +3,7 @@ export async function getTeachers() {
   try {
     const res = await fetch(url, {
       method: "GET",
-      next: {revalidate: 60}
+      cache: "no-store",
       //   headers: { Authorization: `bearer ${token.slice(6, token.length)}` },
     });
     return res.json();

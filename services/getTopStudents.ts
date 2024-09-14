@@ -3,7 +3,7 @@ export async function getTopStudents() {
   try {
     const res = await fetch(url, {
       method: "GET",
-      next: {revalidate: 60}
+      cache: "no-store",
     });
     return res.json();
   } catch (error) {
