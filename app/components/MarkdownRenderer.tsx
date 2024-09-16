@@ -9,9 +9,11 @@ interface MarkdownRendererProps {
 
 const MarkdownRenderer: React.FC<MarkdownRendererProps> = ({ content }) => {
   return (
+    <div className="markdown">
     <ReactMarkdown remarkPlugins={[remarkGfm]} rehypePlugins={[rehypeRaw]}>
       {content}
     </ReactMarkdown>
+    </div>
   );
 };
 

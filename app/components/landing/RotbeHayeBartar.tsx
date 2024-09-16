@@ -29,7 +29,7 @@ export default function RotbeHayeBartar() {
   //     <Rank key={index} name={i.name} imgsrc={i.imgsrc} rank={i.rank} />
   //   );
   // });
-  const SlideCount = data?.data.length || 0;
+  const SlideCount = data?.data?.length || 0;
   const [currentSlide, setSlide] = useState(1);
   const slider = useRef<HTMLDivElement>(null);
   useEffect(() => {
@@ -66,7 +66,7 @@ export default function RotbeHayeBartar() {
       </div>
       <div className="relative flex mt-10 h-[320px] w-full max-md:scale-75 max-md:mt-0">
         <div ref={slider} className="flex absolute slider">
-          {data?.data.map((rank) => (
+          {data?.data?.map((rank) => (
             <Rank
               key={rank.id}
               name={rank.attributes.name}
@@ -74,7 +74,7 @@ export default function RotbeHayeBartar() {
               rank={rank.attributes.rank}
             />
           ))}
-          {data?.data.map((rank) => (
+          {data?.data?.map((rank) => (
             <Rank
               key={rank.id}
               name={rank.attributes.name}
@@ -82,7 +82,7 @@ export default function RotbeHayeBartar() {
               rank={rank.attributes.rank}
             />
           ))}
-          {data?.data.map((rank) => (
+          {data?.data?.map((rank) => (
             <Rank
               key={rank.id}
               name={rank.attributes.name}

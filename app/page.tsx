@@ -14,11 +14,11 @@ export default function Home() {
        <MorefiClasses/>
       <AshnaeiBaAsatid/>
       <BlueAd/>
-      <VizhegiHa/>
+       <VizhegiHa/>
        <AshnaeiMoshaverin/>
         <SefrTaSad/>
        <RotbeHayeBartar/> 
-       <DanestaniHonar/>  
+       <DanestaniHonar/>   
     </div>
   );
 }

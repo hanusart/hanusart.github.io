@@ -4,6 +4,7 @@ import { getTeachers } from "@/services/getTeachers";
 import { TeachersType } from "@/Types/TeachersType";
 export default async function AshnaeiBaAsatid() {
   const teachers = await getTeachers();
+  if (!teachers) return <div></div>;
   return (
     <div className="w-screen bg-thislightgreen mt-20 md:h-[800px]">
       <div className="bg-thislightgreen py-20 text-thisdarkgreen  w-full px-5  flex flex-col items-center text-center max-md:py-10">
@@ -15,7 +16,7 @@ export default async function AshnaeiBaAsatid() {
           از طراحان گرافیک است.
         </div>
         <div className="flex max-md:flex-wrap justify-around w-full mt-12 max-w-screen-xl px-10 max-md:px-0 gap-y-5">
-          {Array.isArray(teachers.data) &&
+          {Array.isArray(teachers?.data) &&
             teachers.data?.map(
               (teacher: TeachersType) =>
                 [

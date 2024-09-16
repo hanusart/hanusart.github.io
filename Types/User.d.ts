@@ -6,7 +6,7 @@ type User = {
   birth_year?: string;
   birth_month?: string;
   birth_day?: string;
-  mobile2: string;
+  mobile2?: string;
   parent_mobile_number: string;
   email: string;
   previous_konkur_year: string;

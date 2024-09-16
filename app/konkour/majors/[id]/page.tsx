@@ -10,10 +10,10 @@ import BeforeAfter from "@/app/components/BeforeAfter";
 export default async function page({ params }: { params: { id: string } }) {
   const data: { data: MajorType } = await getMajorIntro(params.id);
   const majorsdata: { data: MenuItemsType[] } = await getMenuMajors();
-  const numberOfMajors = majorsdata.data.length;
   const thisMajor = Number(params.id);
   const beforeMajor = thisMajor - 1;
   const afterMajor = thisMajor + 1;
+
   return (
     <div className="w-full">
       {data.data != null ? (
@@ -28,7 +28,7 @@ export default async function page({ params }: { params: { id: string } }) {
             desc={<LoremDesc />}
             imgsrc={
               process.env.NEXT_PUBLIC_API_URL +
-              data.data.attributes?.icon.data.attributes.url
+              data.data.attributes?.icon?.data?.attributes?.url
             }
             bgColor="bg-[#FFE7EF80]"
             PictureLeft={false}

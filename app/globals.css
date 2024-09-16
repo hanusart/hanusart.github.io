@@ -119,3 +119,8 @@ body {
     scrollbar-width: none; /* Firefox */
   }
 }
+
+
+.markdown > * {
+  all: revert;
+}
