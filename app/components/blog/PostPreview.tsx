@@ -39,11 +39,10 @@ export default function PostPreview({
         <div className="w-full pr-[1px] relative overflow-hidden">
           <div className="rounded-xl overflow-hidden max-md:m-2 md:w-[310px] group-hover:bg-black h-[220px] max-md:h-[41vw] relative max-md:aspect-square">
             <Image
-              className="group-hover:opacity-70 group-hover:scale-[105%]"
+              className="group-hover:opacity-70 group-hover:scale-[105%] object-cover"
               src={process.env.NEXT_PUBLIC_API_URL + imgsrc}
               fill
               alt=""
-              className="object-cover"
             />
           </div>
           <div className="flex gap-x-2 justify-center items-center absolute bottom-0 -left-44 group-hover:left-0 px-5 py-4 text-white text-[20px] max-md:hidden">
