@@ -9,7 +9,7 @@ export default function MenuBarOption({
   width: string;
 }) {
   return (
-    <Link
+    <a
       className={
         "group/item h-fit opacity-60 flex items-center hover:opacity-100 gap-2" +
         width
@@ -20,6 +20,6 @@ export default function MenuBarOption({
       <span className="text-nowrap text-[16px] max-md:text-[12px] font-[500]">
         {name}
       </span>
-    </Link>
+    </a>
   );
 }
