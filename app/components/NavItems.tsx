@@ -1,9 +1,8 @@
 import clsx from "clsx";
-import Link from "next/link";
 
 function NavItems({ text, where }: { text: string; where: string }) {
   return (
-    <Link
+    <a
       href={where}
       className={clsx(
         "flex items-center cursor-pointer border-thispurple align-middle text-thislightpurple",
@@ -11,7 +10,7 @@ function NavItems({ text, where }: { text: string; where: string }) {
       )}
     >
       <span>{text}</span>
-    </Link>
+    </a>
   );
 }
 
