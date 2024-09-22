@@ -1,4 +1,3 @@
-"use client";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
 import clsx from "clsx";
@@ -8,6 +7,8 @@ import KonkourHonar from "./menuBar/KonkourHonar";
 import AzmoonAmali from "./menuBar/AzmoonAmali";
 import MoshaverehBarnamehRizi from "./menuBar/MoshaverehBarnamehRizi";
 import KelasHayeMa from "./menuBar/KelasHayeMa";
+import NavItems from "./NavItems";
+import NavCat from "./NavCat";
 
 export default function NavBar() {
   return (
@@ -27,39 +28,6 @@ export default function NavBar() {
         <NavItems where="/about" text={"درباره ما"} />
         <NavItems where="/contact" text={"تماس با ما"} />
       </div>
-    </div>
-  );
-}
-
-function NavItems({ text, where }: { text: string; where: string }) {
-  const pathName = usePathname();
-  return (
-    <Link
-      href={where}
-      className={clsx(
-        "flex items-center hover:border-b-2 cursor-pointer border-thispurple align-middle text-thislightpurple hover:text-thispurple",
-        { "text-thispurple border-b-2": pathName == where }
-      )}
-    >
-      <span>{text}</span>
-    </Link>
-  );
-}
-function NavCat({ text, menu }: { text: string; menu: any }) {
-  return (
-    <div className="group relative flex flex-col">
-      <div className="flex items-center cursor-pointer gap-2 text-thislightpurple hover:text-thispurple h-full">
-        <span>{text}</span>
-        <Image
-          className="mt-2"
-          src={"/arrow.svg"}
-          height={6}
-          width={10}
-          priority={true}
-          alt=""
-        />
-      </div>
-      <span className="hidden group-hover:block">{menu}</span>
     </div>
   );
 }

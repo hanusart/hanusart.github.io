@@ -43,7 +43,7 @@ export default function PostPreview({
               src={process.env.NEXT_PUBLIC_API_URL + imgsrc}
               fill
               alt=""
-              objectFit="cover"
+              className="object-cover"
             />
           </div>
           <div className="flex gap-x-2 justify-center items-center absolute bottom-0 -left-44 group-hover:left-0 px-5 py-4 text-white text-[20px] max-md:hidden">

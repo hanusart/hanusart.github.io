@@ -27,11 +27,10 @@ export default function Slide({
     <Link href={link}>
       <div className="group relative flex flex-col justify-between max-w-[1200px] w-screen max-h-[790px] h-[100vw] overflow-hidden bg-black">
         <Image
-          className="absolute opacity-40"
+          className="absolute opacity-40 object-cover"
           src={process.env.NEXT_PUBLIC_API_URL + imgsrc}
           priority={true}
           alt=""
-          objectFit="cover"
           fill
         />
         <div className="flex justify-between md:p-16 items-end bottom-0 absolute w-full max-md:py-10 max-md:px-20">

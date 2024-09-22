@@ -17,7 +17,7 @@ export default function LogOut({
             src={"/exit.png"}
             fill
             alt=""
-            objectFit="contain"
+            className="object-contain"
           />
         </div>
         <div className="my-20 text-[25px] max-md:my-10">

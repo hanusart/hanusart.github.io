@@ -91,7 +91,7 @@ export default function TopBar({
                     }
                     fill
                     alt=""
-                    objectFit="contain"
+                    className="object-contain"
                   />
                 </div>
                 <div className="h-[160px] aspect-square absolute -mt-52 max-lg:h-[100px] top-28 max-lg:top-36">
@@ -100,7 +100,7 @@ export default function TopBar({
                     src={"/phone.png"}
                     fill
                     alt=""
-                    objectFit="contain"
+                    className="object-contain"
                   />
                 </div>
                 <div className="w-full">

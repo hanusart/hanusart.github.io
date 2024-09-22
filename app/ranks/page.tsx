@@ -57,12 +57,11 @@ function Ranks({
     <div className="flex flex-col items-center bg-[#D18BFF33] hover:bg-[#D18BFF66] p-6 rounded-3xl text-[23px] font-[500] max-md:text-[18px]">
       <div className="w-[200px] relative aspect-[8.9/10] max-md:w-full rounded-2xl">
         <Image
-          className="rounded-xl"
+          className="rounded-xl object-cover"
           src={process.env.NEXT_PUBLIC_API_URL + imgsrc}
           priority={true}
           fill
           alt=""
-          objectFit="cover"
         />
       </div>
       <div className="text-thislightpurple mt-4">{name}</div>

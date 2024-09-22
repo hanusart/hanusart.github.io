@@ -12,7 +12,7 @@ export default function NoInformation() {
           src={"/pictures/profile/noinfo.png"}
           fill
           alt=""
-          objectFit="contain"
+          className="object-contain"
         />
       </div>
       <Link

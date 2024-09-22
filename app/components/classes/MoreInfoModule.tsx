@@ -40,7 +40,7 @@ export default function MoreInfoModule({
               src={"/Close-Outline.svg"}
               fill
               alt=""
-              objectFit="contain"
+              className="object-contain"
             />
           </div>
           <div
@@ -54,7 +54,7 @@ export default function MoreInfoModule({
                     src={process.env.NEXT_PUBLIC_API_URL + imgsrc}
                     fill
                     alt=""
-                    objectFit="contain"
+                    className="object-contain"
                   />
                 </div>
                 <div className="text-[60px] font-[600] max-md:text-[30px] w-full my-10">

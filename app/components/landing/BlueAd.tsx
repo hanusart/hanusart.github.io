@@ -6,11 +6,10 @@ export default function BlueAd() {
     <div className="flex w-full mt-20 max-w-screen-xl bg-thislightblue px-10 py-20 rounded-2xl align-middle justify-around max-md:flex-col items-center max-md:py-10">
       <div className="relative w-[360px] aspect-square max-md:w-[80%] -mt-10 -mb-10">
         <Image
-          className="max-md:-mt-20"
+          className="max-md:-mt-20 object-contain"
           src={"/computerworker.png"}
           priority={true}
           fill
-          objectFit="contain"
           alt=""
         />
       </div>

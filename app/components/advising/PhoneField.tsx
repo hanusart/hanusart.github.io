@@ -24,7 +24,7 @@ export default function PhoneField() {
           src="/pictures/InfoBoxPic/InfoBoxPic00.png"
           fill
           alt=""
-          objectFit="contain"
+          className="object-contain"
         />
       </div>
     </div>

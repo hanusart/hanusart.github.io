@@ -113,7 +113,7 @@ export default function ClassWithPoints({
             src={process.env.NEXT_PUBLIC_API_URL + imgsrc}
             fill
             alt=""
-            objectFit="contain"
+            className="object-contain"
           />
         </div>
       </div>

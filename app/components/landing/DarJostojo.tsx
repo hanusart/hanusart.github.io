@@ -35,7 +35,7 @@ export default function DarJostojo() {
           src={"/pictures/InfoBoxPic/study.png"}
           fill
           alt=""
-          objectFit="contain"
+          className="object-contain"
         />
       </div>
     </div>

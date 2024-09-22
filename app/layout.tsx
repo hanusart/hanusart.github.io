@@ -9,6 +9,7 @@ import SideNav from "./components/SideNav";
 import AddressBar from "./components/AddressBar";
 import { cookies } from "next/headers";
 import { getMe } from "@/services/getMe";
+import Links from "./components/Links";
 
 export const metadata: Metadata = {
   title: "گروه کنکور هنر هانوس",
@@ -37,12 +38,12 @@ export default async function RootLayout({
         <Intro />
         <TopBar id={id} username={username} />
         <NavBar />
-        <SideNav />
-        <AddressBar />
+        <SideNav links={<Links />} />
+        {/* <AddressBar /> */}
         <div className="flex flex-col items-center justify-center mt-10 text-thispurple w-full max-w-screen-xl px-10 max-md:pt-10 max-md:px-5">
           {children}
         </div>
-        <BottomBar />
+        {/* <BottomBar /> */}
       </body>
     </html>
   );

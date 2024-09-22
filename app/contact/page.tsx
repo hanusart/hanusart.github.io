@@ -137,7 +137,7 @@ function ContactCard({
       className="group flex bg-[#D18BFF1A] hover:bg-[#7DBEFF1A] w-full h-[150px] items-center justify-around rounded-2xl px-5 max-md:w-full max-md:h-[100px]"
     >
       <div className="relative w-[90px] aspect-square group-hover:w-[60px] md:group-hover:mt-[-150px] max-md:w-[60px]">
-        <Image priority={true} src={imgsrc} fill alt="" objectFit="contain" />
+        <Image priority={true} src={imgsrc} fill alt="" className="object-contain" />
       </div>
       <div className="w-[65%] md:group-hover:mr-[-50%]">
         <div className="font-[600] text-[30px] group-hover:opacity-50 max-md:opacity-50 max-md:text-[20px]">
@@ -167,15 +167,17 @@ function ContactCard2({
       className="group flex bg-[#FFE7EF80] hover:bg-[#7DBEFF1A] w-full h-[150px] items-center justify-around rounded-2xl px-5 max-md:w-full max-md:h-[100px]"
     >
       <div className="relative w-[80px] aspect-square">
-        <Image priority={true} src={imgsrc} fill alt="" objectFit="contain" />
+        <Image
+          priority={true}
+          src={imgsrc}
+          fill
+          alt=""
+          className="object-contain"
+        />
       </div>
       <div className="flex justify-between items-center w-[80%]">
-        <div className="font-[600] text-[30px] md:mr-2">
-          {name}
-        </div>
-        <div className="text-[25px] font-[600] md:ml-5">
-          {address}
-        </div>
+        <div className="font-[600] text-[30px] md:mr-2">{name}</div>
+        <div className="text-[25px] font-[600] md:ml-5">{address}</div>
       </div>
     </Link>
   );
@@ -184,7 +186,13 @@ function Point({ text, imgsrc }: { text: string; imgsrc: string }) {
   return (
     <div className="flex gap-6 items-end max-md:gap-3 ">
       <div className="h-[35px] aspect-square relative max-md:h-[20px] max-md:mb-1">
-        <Image priority={true} src={imgsrc} fill objectFit="contain" alt="" />
+        <Image
+          priority={true}
+          src={imgsrc}
+          fill
+          className="object-contain"
+          alt=""
+        />
       </div>
       <div className="text-[30px] font-[500] max-md:text-[20px]">{text}</div>
     </div>

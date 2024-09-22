@@ -66,7 +66,7 @@ export default function RegisteredClass({
         </div>
       </div>
       <div className="-ml-32 h-[400px] aspect-square relative max-md:m-0 max-md:h-[200px] max-md:-mt-[15dvw] max-md:mb-5">
-        <Image priority={true} src={imgsrc} fill alt="" objectFit="contain" />
+        <Image priority={true} src={imgsrc} fill alt="" className="object-contain" />
       </div>
     </div>
   );

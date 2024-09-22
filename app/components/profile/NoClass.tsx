@@ -11,7 +11,7 @@ export default function NoClass() {
           src={"/pictures/profile/noclass.png"}
           fill
           alt=""
-          objectFit="contain"
+          className="object-contain"
           priority={true}
         />
       </div>

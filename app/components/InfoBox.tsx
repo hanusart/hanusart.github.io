@@ -62,7 +62,7 @@ export default function InfoBox({
           "-mr-32 ml-0": PictureLeft,
         })}
       >
-        <Image  priority={true} src={imgsrc} fill alt="" objectFit="contain" />
+        <Image  priority={true} src={imgsrc} fill alt="" className="object-contain" />
       </div>
     </div>
   );

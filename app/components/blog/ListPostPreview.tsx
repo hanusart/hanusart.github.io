@@ -34,12 +34,12 @@ function ListItem({
     <Link href={link} className="flex py-5">
       <div className="min-w-[113px] relative aspect-[4/3]">
         <Image
-          className="rounded-xl"
+          className="rounded-xl object-cover"
           src={process.env.NEXT_PUBLIC_API_URL + imgsrc}
           priority={true}
           fill
           alt=""
-          objectFit="cover"
+          
         />
       </div>
       <div className="py-1 pr-5 flex flex-col justify-between">

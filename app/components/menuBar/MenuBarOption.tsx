@@ -10,7 +10,6 @@ export default function MenuBarOption({
 }) {
   return (
     <Link
-      onClick={() => {}}
       className={
         "group/item h-fit opacity-60 flex items-center hover:opacity-100 gap-2" +
         width

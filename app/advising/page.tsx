@@ -74,7 +74,7 @@ function AdviseType({
       className="w-fit p-16 flex items-center bg-[#D9FF8E33] hover:bg-[#D9FF8E80] rounded-3xl hover:rounded-full gap-x-10 max-md:flex-col max-md:p-7"
     >
       <div className="w-[220px] aspect-square relative max-md:w-full max-md:-mt-20 max-md:mb-2">
-        <Image priority={true} src={imgsrc} fill alt="" objectFit="contain" />
+        <Image priority={true} src={imgsrc} fill alt="" className="object-contain" />
       </div>
       <div className="text-[35px] font-[600] w-[180px] max-md:text-center max-md:text-[20px] max-md:w-full">
         {text}

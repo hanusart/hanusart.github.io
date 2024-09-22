@@ -8,7 +8,6 @@ export default function MenuBarTitle({
 }) {
   return (
     <Link
-      onClick={() => {}}
       className="w-fit h-7 opacity-60 flex items-center hover:opacity-100 gap-3"
       href={link}
     >
