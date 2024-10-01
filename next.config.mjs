@@ -9,6 +9,30 @@ const nextConfig = {
       },
     ],
   },
+  headers: async () => {
+    return [
+      {
+        source: "/",
+        locale: false,
+        headers: [
+          {
+            key: "Cache-Control",
+            value: "public, max-age:60, must-revalidate",
+          },
+        ],
+      },
+      {
+        source: "/:all*(svg|jpg|png)",
+        locale: false,
+        headers: [
+          {
+            key: "Cache-Control",
+            value: "public, max-age=9999999999, must-revalidate",
+          },
+        ],
+      },
+    ];
+  },
 };
 
 export default nextConfig;
