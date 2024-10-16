@@ -16,19 +16,23 @@ export default async function page({ params }: { params: { id: string } }) {
 
   return (
     <div className="w-full">
-      {data.data != null ? (
+      {data?.data != null ? (
         <>
           <InfoBox
             title={
               <>
                 <span>معرفی رشته </span>
-                <div className="font-[700]">{data.data.attributes?.title}</div>
+                <div className="font-[700]">
+                  {data?.data?.attributes?.title}
+                </div>
               </>
             }
             desc={<LoremDesc />}
             imgsrc={
-              process.env.NEXT_PUBLIC_API_URL +
-              data.data.attributes?.icon?.data?.attributes?.url
+              data?.data?.attributes?.icon?.data?.attributes?.url
+                ? process.env.NEXT_PUBLIC_API_URL +
+                  data?.data?.attributes.icon.data.attributes.url
+                : "/pictures/InfoBoxPic/InfoBoxPic10.png"
             }
             bgColor="bg-[#FFE7EF80]"
             PictureLeft={false}
@@ -36,17 +40,17 @@ export default async function page({ params }: { params: { id: string } }) {
             primaryButton={null}
             secondaryButton={MoshaverRaigan}
           />
-          <div className="text-[25px] mt-10 text-justify max-md:px-10">
-            <MarkdownRenderer content={data.data.attributes?.description} />
+          <div className="md:text-[22px] mt-10 max-md:px-10 max-sm:px-2">
+            <MarkdownRenderer content={data?.data?.attributes?.description} />
           </div>
           <BeforeAfter
             category="رشته "
             after={{
-              name: majorsdata.data[afterMajor - 1]?.attributes.title,
+              name: majorsdata?.data[afterMajor - 1]?.attributes.title,
               link: `/konkour/majors/${afterMajor}`,
             }}
             before={{
-              name: majorsdata.data[beforeMajor - 1]?.attributes.title,
+              name: majorsdata?.data[beforeMajor - 1]?.attributes.title,
               link: `/konkour/majors/${beforeMajor}`,
             }}
           />

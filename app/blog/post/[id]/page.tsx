@@ -6,7 +6,7 @@ import MarkdownRenderer from "@/app/components/MarkdownRenderer";
 import Image from "next/image";
 export default async function page({ params }: { params: { id: string } }) {
   const data = await getBlogPosts(params.id);
-  const post: BlogPostType = data.data;
+  const post: BlogPostType = data?.data;
   // console.log(data);
   return (
     <div className="flex w-full justify-between gap-8">
@@ -53,7 +53,7 @@ export default async function page({ params }: { params: { id: string } }) {
               زمان مطالعه: {post.attributes.study_time}
             </div>
           </div>
-          <div className="text-[24px] font-[400] text-[#000000B2] mt-10 leading-[48px] max-md:text-[18px] max-md:leading-8 text-justify">
+          <div className="text-[24px] font-[400] text-[#000000B2] mt-10  max-md:text-[18px] text-justify">
             <MarkdownRenderer content={post.attributes.description} />
           </div>
           <div className="flex flex-wrap text-[25px] max-md:text-[18px] text-nowrap mt-32 border-t-4 border-[#47195926] gap-3 pt-5">

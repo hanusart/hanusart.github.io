@@ -19,8 +19,8 @@ export default async function page() {
         secondaryButton={MoshaverRaigan}
         PictureLeft={false}
       />
-      {data.data &&
-        data.data.map((classs: ClassWithPointsType) => (
+      {data?.data &&
+        data?.data?.map((classs: ClassWithPointsType) => (
           <>
             {classs.attributes.name == "پکیج صفر تا صد کنکور هنر" && (
               <ClassWithPoints
@@ -50,8 +50,8 @@ export default async function page() {
           </>
         ))}
       <div className="w-full flex flex-wrap justify-between pt-20 gap-y-10">
-        {Array.isArray(data.data) &&
-          data.data.map(
+        {Array.isArray(data?.data) &&
+          data?.data?.map(
             (classs: ClassWithPointsType) =>
               classs.attributes.name != "کلاس طراحی هانوس / ویژه آزمون عملی" &&
               classs.attributes.name != "پکیج صفر تا صد کنکور هنر" && (
@@ -86,8 +86,8 @@ export default async function page() {
               )
           )}
       </div>
-      {data.data &&
-        data.data.map((classs: ClassWithPointsType) => (
+      {data?.data &&
+        data?.data?.map((classs: ClassWithPointsType) => (
           <>
             {classs.attributes.name == "کلاس طراحی هانوس / ویژه آزمون عملی" && (
               <ClassWithPoints

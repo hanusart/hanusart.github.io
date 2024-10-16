@@ -51,7 +51,7 @@ export default function TopBar({
         </form>
         <div className="max-md:hidden flex gap-6 text-[20px] font-[600]">
           <Link
-            href={"/"}
+            href={"/contact"}
             className="flex items-center justify-center border border-thispurple rounded-2xl w-[175px] text-center content-center"
           >
             مشاوره رایگان

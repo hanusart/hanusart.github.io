@@ -6,6 +6,7 @@ import { AdvisorType } from "@/Types/AdvisorType";
 import LoremDesc from "@/app/components/LoremDesc";
 export default async function page() {
   const data = await getAdvisors();
+  const colors = ["#7DBEFF", "#D18BFF", "#FFAFC8", "#ACC866"];
   return (
     <div className="w-full">
       <InfoBox
@@ -18,8 +19,8 @@ export default async function page() {
         secondaryButton={MoshaverRaigan}
         PictureLeft={false}
       />
-      {Array.isArray(data.data) &&
-        data.data.map((advisor: AdvisorType) => (
+      {Array.isArray(data?.data) &&
+        data?.data?.map((advisor: AdvisorType, index: number) => (
           <PeopleIntroduction
             key={advisor.id}
             titlePart={
@@ -33,7 +34,7 @@ export default async function page() {
               </div>
             }
             desc={advisor.attributes.description}
-            colorCode={advisor.attributes.colorCode}
+            colorCode={colors[index]}
             imgsrc={advisor.attributes.avatar.data.attributes.url}
           />
         ))}

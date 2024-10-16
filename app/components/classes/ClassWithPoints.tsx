@@ -55,10 +55,10 @@ export default function ClassWithPoints({
       >
         <div className="flex flex-col text-right justify-around mx-10 min-h-[550px] max-md:w-full">
           <div>
-            <div className="absolute text-[60px] font-[600] text-nowrap top-20 max-md:relative max-md:text-[30px] w-full max-md:text-center">
+            <div className="absolute text-[60px] font-[600] md:text-nowrap top-20 max-md:relative max-md:text-[30px] w-full max-md:text-center">
               {title}
             </div>
-            <div className="text-[30px] font-[400] w-[620px] opacity-50 mt-32 max-md:text-[20px] max-md:w-full max-md:text-center">
+            <div className="text-[30px] font-[400] w-[620px] opacity-50 mt-32 max-md:text-[18px] max-md:w-full max-md:text-center">
               {desc}
             </div>
           </div>
@@ -123,10 +123,10 @@ export default function ClassWithPoints({
 function Points({ text, imgsrc }: { text: string; imgsrc: string }) {
   return (
     <div className="flex items-start gap-5 mt-5 max-md:mt-3 max-md:gap-3">
-      <div className="h-8 max-md:h-6 aspect-square relative">
+      <div className="h-8 max-md:h-5 max-md:mt-0.5 aspect-square relative">
         <Image priority={true} src={imgsrc} fill alt="" />
       </div>
-      <div className="text-[30px] leading-8 font-[500] max-md:text-[18px] max-md:leading-6">
+      <div className="text-[30px] leading-8 font-[500] max-md:text-[16px] max-md:leading-6">
         {text}
       </div>
     </div>

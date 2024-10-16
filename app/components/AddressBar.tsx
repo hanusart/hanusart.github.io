@@ -7,6 +7,7 @@ export default function AddressBar() {
   const names = [
     { path: "/", name: "خانه" },
     { path: "/konkour", name: "کنکور هنر" },
+    { path: "/register", name: "ثبت‌نام" },
     { path: "/test", name: "آزمون عملی" },
     { path: "/classes", name: "کلاس‌های ما" },
     { path: "/advising", name: "مشاوره و برنامه‌ریزی" },
@@ -25,19 +26,21 @@ export default function AddressBar() {
   names.forEach((name) => {
     if (pathname.includes(name.path)) {
       elements.push(
-        <Link className="pr-5 hover:text-thispurple" href={name.path}>
+        <Link className="pr-5 mr-5 hover:text-thispurple" href={name.path}>
           {name.name}
         </Link>
       );
     }
   });
   return (
-    <div className="w-full max-w-screen-xl mt-10 px-10">
+    <>
       {pathname != "/" ? (
-        <div className="bg-[#47195908] text-[#47195980] text-[20px] py-7 rounded-2xl flex gap-5 divide-[#47195980] divide-x divide-x-reverse leading-5">
-          {elements}
+        <div className="w-full max-w-screen-xl mt-10 px-5 md:px-10">
+          <div className="bg-[#47195908] text-[#47195980] md:text-[20px] py-4 md:py-7 rounded-2xl flex flex-wrap gap-y-3 divide-[#47195980] divide-x divide-x-reverse leading-5">
+            {elements}
+          </div>
         </div>
       ) : null}
-    </div>
+    </>
   );
 }

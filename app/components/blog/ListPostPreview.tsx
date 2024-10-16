@@ -6,7 +6,7 @@ export default async function ListPostPreview() {
   const data = await getBlogPosts();
   return (
     <div className="h-fit w-[380px] flex flex-col bg-[#FFE7EF80] px-5 rounded-2xl max-md:hidden divide-y divide-solid divide-[#47195926]">
-      {data.data.map((item: BlogPostType) => (
+      {data?.data?.map((item: BlogPostType) => (
         <div key={item.id}>
           <ListItem
             imgsrc={item.attributes.picture.data.attributes.url}
@@ -39,7 +39,6 @@ function ListItem({
           priority={true}
           fill
           alt=""
-          
         />
       </div>
       <div className="py-1 pr-5 flex flex-col justify-between">

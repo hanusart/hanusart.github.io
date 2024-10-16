@@ -39,11 +39,11 @@ export default async function RootLayout({
         <TopBar id={id} username={username} />
         <NavBar />
         <SideNav links={<Links />} />
-        {/* <AddressBar /> */}
+        <AddressBar />
         <div className="flex flex-col items-center justify-center mt-10 text-thispurple w-full max-w-screen-xl px-10 max-md:pt-10 max-md:px-5">
           {children}
         </div>
-        {/* <BottomBar /> */}
+        <BottomBar />
       </body>
     </html>
   );

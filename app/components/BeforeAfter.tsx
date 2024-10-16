@@ -42,12 +42,12 @@ function Button({
       {name ? (
         <Link
           href={link}
-          className={`bg-[#FFE7EF80] text-[30px] p-5 rounded-2xl min-w-[300px] flex justify-between gap-6 ${
+          className={`bg-[#FFE7EF80] md:text-[22px] px-5 py-3 rounded-2xl min-w-[300px] flex justify-between gap-x-6 ${
             rightorleft == "right" ? " flex-row-reverse " : " text-left "
           }`}
         >
           <div
-            className={`w-full leading-10 flex lg:flex-col gap-x-2 ${
+            className={`w-full leading-9 flex lg:flex-col gap-x-1 ${
               rightorleft == "left" ? "justify-end" : null
             }`}
           >

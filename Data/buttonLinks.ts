@@ -11,7 +11,7 @@ export const ChannelTelegram = {
   name: "کانال تلگرام",
 };
 export const SabtName = {
-  link: "",
+  link: "/register",
   name: "ثبت‌نام",
 };
 export const SabtNameClass = {

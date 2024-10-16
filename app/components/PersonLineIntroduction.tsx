@@ -35,7 +35,7 @@ export default function PersonLineIntroduction({
         style={{ borderColor: colorCode }}
       >
         <div className="h-[80px] w-1"></div>
-        <div className="text-[20px] font-[600] max-md:text-[16px]">{name}</div>
+        <div className="text-[20px] font-[600] max-md:text-[16px] text-nowrap">{name}</div>
         <div className="text-[17px] font-[400] mt-2 max-md:text-[14px] opacity-50">
           {role}
         </div>

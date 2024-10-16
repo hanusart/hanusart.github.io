@@ -149,7 +149,7 @@ function Points({ text, imgsrc }: { text: string; imgsrc: string }) {
       <div className="w-8 max-md:w-6 aspect-square relative">
         <Image src={imgsrc} fill alt="" priority={true} />
       </div>
-      <div className="text-[30px] font-[500] max-md:text-[18px]">{text}</div>
+      <div className="text-[30px] font-[500] max-md:text-[18px] text-right">{text}</div>
     </div>
   );
 }

@@ -32,7 +32,7 @@ export default function SideNav({ links }: { links: ReactNode }) {
             <Image priority={true} src={"/Close.svg"} fill alt="" />
           </div>
         </div>
-        <div className="w-screen flex flex-col gap-4 h-fit pb-32 overflow-scroll text-thispurple max-w-screen-xl align-middle px-10 text-[20px] font-[600]">
+        <div className="no-scrollbar w-screen flex flex-col gap-4 pr-2 h-fit pb-32 overflow-scroll text-thispurple max-w-screen-xl align-middle text-[20px] font-[600]">
           {links}
         </div>
       </div>

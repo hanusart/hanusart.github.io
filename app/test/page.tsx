@@ -6,7 +6,6 @@ import { ClassWithPointsType } from "@/Types/ClassWithPointsType";
 import LoremDesc from "@/app/components/LoremDesc";
 export default async function page() {
   const data = await getClassWithPoints();
-  // console.log(data.data);
   return (
     <div className="w-full">
       <InfoBox
@@ -85,8 +84,8 @@ export default async function page() {
         secondaryButton={null}
         PictureLeft
       />
-      {data.data &&
-        data.data.map(
+      {data?.data &&
+        data?.data?.map(
           (classs: ClassWithPointsType) =>
             classs.attributes.name == "کلاس طراحی هانوس / ویژه آزمون عملی" && (
               <ClassWithPoints

@@ -25,8 +25,8 @@ export default async function Page() {
         از طراحان گرافیک است.
       </div>
       <div className="flex flex-wrap w-full justify-around gap-y-10 gap-x-3 max-md:gap-y-4">
-        {Array.isArray(data.data) &&
-          data.data.map((student: TopStudentType) => (
+        {Array.isArray(data?.data) &&
+          data?.data?.map((student: TopStudentType) => (
             <Ranks
               key={student.id}
               name={student.attributes.name}
@@ -54,7 +54,7 @@ function Ranks({
   university: string;
 }) {
   return (
-    <div className="flex flex-col items-center bg-[#D18BFF33] hover:bg-[#D18BFF66] p-6 rounded-3xl text-[23px] font-[500] max-md:text-[18px]">
+    <div className="flex flex-col items-center bg-[#D18BFF33] hover:bg-[#D18BFF66] md:p-6 p-4 rounded-3xl text-[23px] font-[500] max-md:text-[17px]">
       <div className="w-[200px] relative aspect-[8.9/10] max-md:w-full rounded-2xl">
         <Image
           className="rounded-xl object-cover"

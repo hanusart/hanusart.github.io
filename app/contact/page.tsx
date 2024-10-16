@@ -3,6 +3,7 @@ import Link from "next/link";
 import InfoBox from "../components/InfoBox";
 import { ErtebatBaMoshaver, ChannelTelegram } from "@/Data/buttonLinks";
 import LoremDesc from "@/app/components/LoremDesc";
+import TakeNumber from "./TakeNumber";
 export default function Page() {
   return (
     <div className="w-full">
@@ -16,17 +17,7 @@ export default function Page() {
                 برای درخواست مشاوره از تیم هانوس شماره تماس خود را وارد کنید.
                 اپراتور های ما در سریع ترین زمان ممکن با شما تماس خواهند گرفت.
               </div>
-              <div className="flex gap-5 w-full justify-center max-md:flex-col">
-                <input
-                  className="w-full py-5 #4719591A bg-[#4719591A]"
-                  type="number"
-                  name="phone"
-                  id=""
-                />
-                <button className="bg-thispurple text-[#FFE7EF] rounded-xl px-8 text-[30px] py-3 max-md:text-[20px]">
-                  ثبت‌شماره
-                </button>
-              </div>
+              <TakeNumber/>
             </div>
           </>
         }

@@ -45,7 +45,7 @@ export default function page() {
         PictureLeft
       />
       <InfoBox
-        title={<div className="text-nowrap">لورم ایپسوم متن ساختگی</div>}
+        title={<div className="md:text-nowrap">لورم ایپسوم متن ساختگی</div>}
         desc={
           <div className="opacity-50">
             <div>
@@ -126,7 +126,7 @@ export default function page() {
         PictureLeft={false}
       />
       <InfoBox
-        title={<span className="text-nowrap">درک عمومی ریاضی فیزیک</span>}
+        title={<span className="md:text-nowrap">درک عمومی ریاضی فیزیک</span>}
         desc={
           <div className="text-[#47195980]">
             <span>

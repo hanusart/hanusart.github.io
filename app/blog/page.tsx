@@ -89,7 +89,7 @@ export default function Page() {
           ref={slider}
         >
           {Array.isArray(data?.data) &&
-            data.data.map((item: BlogPostType) => (
+            data?.data.map((item: BlogPostType) => (
               <Slide
                 key={item.id}
                 link={`/blog/post/${item.id}`}
@@ -106,7 +106,7 @@ export default function Page() {
       </div>
       <div className="flex flex-wrap md:w-screen max-w-screen-xl justify-around gap-5 p-10">
         {Array.isArray(data?.data) &&
-          data.data.map((item: BlogPostType) => (
+          data?.data.map((item: BlogPostType) => (
             <PostPreview
               key={item.id}
               link={`/blog/post/${item.id}`}

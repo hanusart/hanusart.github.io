@@ -25,8 +25,8 @@ export default async function page() {
         secondaryButton={MoshaverRaigan}
         PictureLeft={false}
       />
-      {data.data &&
-        data.data.map((classs: ClassWithPointsType) => (
+      {data?.data &&
+        data?.data?.map((classs: ClassWithPointsType) => (
           <>
             {classs.attributes.name == "کلاس طراحی هانوس / ویژه آزمون عملی" && (
               <ClassWithPoints
