@@ -7,6 +7,11 @@ const nextConfig = {
         hostname: "admin.hanusart.ir",
         port: "",
       },
+      {
+        protocol: "https",
+        hostname: "trustseal.enamad.ir",
+        port: "",
+      },
     ],
   },
   headers: async () => {

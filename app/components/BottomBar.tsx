@@ -77,6 +77,21 @@ export default function BottomBar() {
         <div>شماره تماس: ۰۹۳۳۴۵۹۷۲۹۷</div>
         <div>Email: Hanus1398@gmail.com</div>
       </div>
+      <div className="flex flex-col items-center gap-y-5 py-12 text-[20px]">
+        <a
+          referrerPolicy="origin"
+          target="_blank"
+          href="https://trustseal.enamad.ir/?id=540682&Code=MCWyIrmyfLuRju5BDDzmnUuC980z2TXg"
+        >
+          <img
+            referrerPolicy="origin"
+            src="https://trustseal.enamad.ir/logo.aspx?id=540682&Code=MCWyIrmyfLuRju5BDDzmnUuC980z2TXg"
+            alt=""
+            style={{ cursor: "pointer" }}
+            code="MCWyIrmyfLuRju5BDDzmnUuC980z2TXg"
+          />
+        </a>
+      </div>
     </div>
   );
 }
