@@ -85,7 +85,6 @@ export default function BottomBar() {
           target="_blank"
           href="https://trustseal.enamad.ir/?id=540682&Code=MCWyIrmyfLuRju5BDDzmnUuC980z2TXg"
         >
-          /* tslint:disable-next-line */
           <img
             referrerPolicy="origin"
             src="https://trustseal.enamad.ir/logo.aspx?id=540682&Code=MCWyIrmyfLuRju5BDDzmnUuC980z2TXg"
