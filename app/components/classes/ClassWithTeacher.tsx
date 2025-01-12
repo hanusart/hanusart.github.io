@@ -4,6 +4,7 @@ import Image from "next/image";
 import MoreInfoModule from "./MoreInfoModule";
 import { useState } from "react";
 import { startPayment } from "@/app/actions";
+import { payClass } from "@/services/payment";
 export default function ClassWithTeacher({
   title,
   desc,
@@ -18,6 +19,9 @@ export default function ClassWithTeacher({
   colorCode,
   tImgSrc,
   tResumeLink,
+  username,
+  token,
+  id,
 }: {
   title: any;
   desc: any;
@@ -32,6 +36,9 @@ export default function ClassWithTeacher({
   colorCode: string;
   tImgSrc: string;
   tResumeLink: string;
+  username: string;
+  token?: string;
+  id: number;
 }) {
   const [showModule, setModule] = useState(false);
   function closeFunc() {
@@ -126,8 +133,15 @@ export default function ClassWithTeacher({
         </div>
         <button
           onClick={async () => {
-            console.log("registering a class");
-            await startPayment("hello");
+            console.log("registering a class", id);
+            if (!username || !token) {
+              alert("لطفا ابتدا وارد شوید");
+              return;
+            }
+            const data = await payClass(token, id);
+            if (data.url) {
+              document.location = data.url;
+            }
           }}
           className="text-[30px] bg-thisdarkgreen px-6 rounded-xl w-full text-thislightgreen h-[80px] flex justify-center items-center max-md:w-full max-md:h-fit py-4 max-md:text-[20px]"
         >

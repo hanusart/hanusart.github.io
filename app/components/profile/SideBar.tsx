@@ -34,6 +34,14 @@ export default function SideBar({
       </div>
       <div className="flex md:flex-col gap-y-3 rounded-2xl w-full max-md:flex-wrap justify-between">
         <Items
+          link={`/profile/payments`}
+          name="پرداخت های شما"
+          red={false}
+          iconUrl="/profile_icons/graduate.svg"
+          active={path.startsWith(`/profile/payments/`)}
+          textCSS=""
+        />
+        <Items
           link={`/profile/${id}`}
           name="کلاس های شما"
           red={false}

@@ -11,12 +11,12 @@ export default function Home() {
   return (
     <div className="flex flex-col items-center w-full">
       <DarJostojo />
-       <MorefiClasses/>
-      <AshnaeiBaAsatid/>
-      <BlueAd/>
-       <VizhegiHa/>
-       <AshnaeiMoshaverin/>
-        <SefrTaSad/>
+      <MorefiClasses />
+      <AshnaeiBaAsatid />
+      <BlueAd />
+      <VizhegiHa />
+      <AshnaeiMoshaverin />
+      <SefrTaSad/>
        <RotbeHayeBartar/> 
        <DanestaniHonar/>   
     </div>

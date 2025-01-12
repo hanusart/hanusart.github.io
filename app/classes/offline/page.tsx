@@ -5,8 +5,19 @@ import { MoshaverRaigan } from "@/Data/buttonLinks";
 import { getClassWithPoints } from "@/services/getClassWithPoints";
 import LoremDesc from "@/app/components/LoremDesc";
 import { ClassWithPointsType } from "@/Types/ClassWithPointsType";
+import { cookies } from "next/headers";
+import { getMe } from "@/services/getMe";
 export default async function page() {
   const data = await getClassWithPoints();
+  const token = cookies().get("token");
+  let username = "";
+  let id = null;
+  if (token) {
+    const me = await getMe(token.value);
+    username = me?.username;
+    id = me?.id;
+  }
+  console.log("inside class with point", data);
   return (
     <div className="w-full flex flex-col items-center">
       <InfoBox
@@ -29,22 +40,22 @@ export default async function page() {
                 desc={classs.attributes.description}
                 imgsrc={classs.attributes.avatar.data.attributes.url}
                 tName={
-                  "مدرس: " + classs.attributes.teacher.data.attributes.name
+                  "مدرس: " + classs?.attributes?.teacher?.data?.attributes?.name
                 }
                 jalasat={
                   "تعداد جلسات: " +
-                  classs.attributes.number_of_sessions +
+                  classs?.attributes.number_of_sessions +
                   " جلسه"
                 }
                 hours={
-                  classs.attributes.number_of_hours +
+                  classs?.attributes.number_of_hours +
                   " ساعت آموزش مفید و کاربردی"
                 }
-                support={classs.attributes.support}
-                price={classs.attributes.price}
+                support={classs?.attributes.support}
+                price={classs?.attributes.price}
                 sabtNameLink=""
                 infoLink=""
-                colorCode={`bg-[${classs.attributes.colorCode}]`}
+                colorCode={`bg-[${classs?.attributes.colorCode}]`}
               />
             )}
           </>
@@ -57,6 +68,9 @@ export default async function page() {
               classs.attributes.name != "پکیج صفر تا صد کنکور هنر" && (
                 <ClassWithTeacher
                   key={classs.id}
+                  username={username}
+                  token={token?.value}
+                  id={classs.id}
                   title={classs.attributes.name}
                   desc={classs.attributes.description}
                   imgsrc={classs.attributes.avatar.data.attributes.url}

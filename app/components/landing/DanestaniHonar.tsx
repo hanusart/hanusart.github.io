@@ -3,18 +3,18 @@ import Link from "next/link";
 import { BlogPostType } from "@/Types/BlogPostType";
 import { getBlogPosts } from "@/services/getBlogPosts";
 export default async function DanestaniHonar() {
-  const prepre:any[] = [];
+  const prepre: any[] = [];
   for (let i = 1; i < 4; i++) {
     const post: { data: BlogPostType } = await getBlogPosts(i.toString());
     const posttag = [];
     posttag.push(post?.data?.attributes.tag.data.categories[0]);
     prepre.push(
       <PostPreview
-        key={post.data.id}
-        link={`/blog/post/${post.data.id}`}
-        title={post.data.attributes.title}
+        key={post?.data.id}
+        link={`/blog/post/${post?.data.id}`}
+        title={post?.data.attributes.title}
         tags={posttag}
-        imgsrc={post.data.attributes.picture.data.attributes.url}
+        imgsrc={post?.data.attributes.picture.data.attributes.url}
       />
     );
   }

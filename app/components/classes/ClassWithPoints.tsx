@@ -94,6 +94,9 @@ export default function ClassWithPoints({
             <Link
               className="bg-thispurple px-6 rounded-xl w-[482px] text-thispink h-[80px] flex justify-center items-center max-md:w-full max-md:h-fit py-4"
               href={""}
+              onClick={() => {
+                console.log("here");
+              }}
             >
               ثبت‌نام کلاس
             </Link>

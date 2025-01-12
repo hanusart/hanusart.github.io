@@ -26,7 +26,11 @@ export default function AddressBar() {
   names.forEach((name) => {
     if (pathname.includes(name.path)) {
       elements.push(
-        <Link className="pr-5 mr-5 hover:text-thispurple" href={name.path}>
+        <Link
+          key={name.path}
+          className="pr-5 mr-5 hover:text-thispurple"
+          href={name.path}
+        >
           {name.name}
         </Link>
       );
