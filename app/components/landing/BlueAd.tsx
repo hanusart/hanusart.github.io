@@ -15,9 +15,10 @@ export default function BlueAd() {
       </div>
       <div className="flex flex-col gap-16 w-[512px] justify-between max-md:w-full">
         <div className="text-[30px] text-right font-[500] max-md:text-[20px] max-md:text-center">
-          لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده
-          از طراحان گرافیک است.
-        </div>
+          تیم مشاوران ما آماده‌اند تا شما را به‌صورت شخصی و با توجه به شرایطتان در
+          انتخاب منابع درست، شیوه‌ی مطالعه‌ی دروس کنکور هنر و تکنیک‌های موفقیت
+          راهنمایی کنند.
+</div>
         <div className="flex text-[30px] gap-x-5 gap-y-2 font-[600] max-md:text-[20px] max-md:flex-col text-nowrap">
           <Link
             className="bg-thispurple px-6 rounded-xl w-[320px] text-thispink h-[80px] flex justify-center items-center max-md:w-full max-md:h-fit py-4"

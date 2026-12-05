@@ -14,10 +14,9 @@ export default function BottomBar() {
             </div>
           </div>
           <div className="text-thislightpurple text-[25px] max-md:text-[18px] max-md:text-center">
-            لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
-            استفاده از طراحان گرافیک است. چاپگرها و متون بلکه روزنامه و مجله در
-            ستون
-          </div>
+            ماموریت ما ارائه‌ی تمامی خدماتی است که در سال کنکور هنر به آن نیاز دارید؛
+            از محتوای آموزشی باکیفیت تا مشاوره و برنامه‌ریزی تا روز کنکور.
+</div>
         </div>
       </div>
       <div className="flex justify-center gap-7">

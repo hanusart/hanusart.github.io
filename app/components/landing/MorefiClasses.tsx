@@ -7,9 +7,9 @@ export default function MorefiClasses() {
         معرفی کلاس های هانوس
       </div>
       <div className="text-[30px] font-[400] opacity-75 w-[627px] mt-8 max-md:w-full max-md:text-[20px]">
-        لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده
-        از طراحان گرافیک است. 
-      </div>
+        مجموعه‌ی هانوس، کلاس‌های آموزشی را با بهترین اساتید به همراه روش‌های
+        نوین آموزشی در اختیار شما قرار می‌دهد.
+</div>
       <div className="flex flex-wrap justify-between w-full mt-12 gap-y-5">
         <Classes
           text={"درک عمومی هنر"}

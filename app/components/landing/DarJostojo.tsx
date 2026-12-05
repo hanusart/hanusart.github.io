@@ -1,5 +1,4 @@
 import Image from "next/image";
-import LoremDesc from "@/app/components/LoremDesc";
 import Link from "next/link";
 import { MoshaverRaigan, SabtName } from "@/Data/buttonLinks";
 export default function DarJostojo() {
@@ -11,7 +10,11 @@ export default function DarJostojo() {
             هانوس در جست و جوی هنرمندان آینده
           </div>
           <div className="text-[30px] mt-8 max-md:mt-5 font-[400] max-md:text-[18px]">
-            <LoremDesc />
+            <div className="opacity-50 w-[500px] max-md:w-full">
+              ما تیمی از متخصصان و علاقه‌مندان به هنر هستیم که با هدف کمک به
+              داوطلبان کنکور هنر گرد هم آمده‌ایم تا مسیر شما هموارتر از آن چیزی
+              شود که فکرش را می‌کنید.
+            </div>
           </div>
         </div>
         <div className="flex text-[30px] gap-x-5 gap-y-2 font-[600] mt-10 max-md:text-[20px] max-md:flex-col text-nowrap">
