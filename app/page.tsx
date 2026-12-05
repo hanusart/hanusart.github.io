@@ -1,17 +1,25 @@
-import DarJostojo from "./components/landing/DarJostojo";
-import MorefiClasses from "./components/landing/MorefiClasses";
-import VizhegiHa from "./components/landing/VizhegiHa";
-import BlueAd from "./components/landing/BlueAd";
-import SefrTaSad from "./components/landing/SefrTaSad";
+import Hero from "./components/sections/Hero";
+import Features from "./components/sections/Features";
+import Classes from "./components/sections/Classes";
+import Teachers from "./components/sections/Teachers";
+import Advising from "./components/sections/Advising";
+import Advisors from "./components/sections/Advisors";
+import FullPackage from "./components/sections/FullPackage";
+import Majors from "./components/sections/Majors";
+import CallToAction from "./components/sections/CallToAction";
 
 export default function Home() {
   return (
-    <div className="flex flex-col items-center w-full">
-      <DarJostojo />
-      <MorefiClasses />
-      <BlueAd />
-      <VizhegiHa />
-      <SefrTaSad />
-    </div>
+    <>
+      <Hero />
+      <Features />
+      <Classes />
+      <Teachers />
+      <Advising />
+      <Advisors />
+      <FullPackage />
+      <Majors />
+      <CallToAction />
+    </>
   );
 }

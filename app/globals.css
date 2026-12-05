@@ -1,126 +1,26 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
-@font-face {
-  font-family: "Kalameh";
-  src: url("../fonts/Kalameh-Thin.ttf") format("truetype"); /* Thin */
-  font-weight: 100;
-  font-style: normal;
+
+html {
+  scroll-behavior: smooth;
+  /* Full-bleed sections can be a scrollbar-width wider than the page. */
+  overflow-x: clip;
 }
 
-@font-face {
-  font-family: "Kalameh";
-  src: url("../fonts/Kalameh-ExtraLight.ttf") format("truetype"); /* Extra Light */
-  font-weight: 200;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: "Kalameh";
-  src: url("../fonts/Kalameh-Light.ttf") format("truetype"); /* Light */
-  font-weight: 300;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: "Kalameh";
-  src: url("../fonts/Kalameh-Regular.ttf") format("truetype"); /* Regular */
-  font-weight: 400;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: "Kalameh";
-  src: url("../fonts/Kalameh-Medium.ttf") format("truetype"); /* Medium */
-  font-weight: 500;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: "Kalameh";
-  src: url("../fonts/Kalameh-SemiBold.ttf") format("truetype"); /* Semi Bold */
-  font-weight: 600;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: "Kalameh";
-  src: url("../fonts/Kalameh-Bold.ttf") format("truetype"); /* Bold */
-  font-weight: 700;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: "Kalameh";
-  src: url("../fonts/Kalameh-ExtraBold.ttf") format("truetype"); /* Extra Bold */
-  font-weight: 800;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: "Kalameh";
-  src: url("../fonts/Kalameh-Black.ttf") format("truetype"); /* Black */
-  font-weight: 900;
-  font-style: normal;
-}
-* {
-  transition: all 0.15s ease-in-out;
-  font-family: "Kalameh";
-}
-:root {
-  dir: rtl;
-}
-.slider {
-  transition: right 2s linear;
-}
-input {
-  background-color: #ffe7ef;
-  border-radius: 12px;
-  padding: 20px;
-  width: 100%;
-}
-label {
-  margin-bottom: 20px;
-}
-/* Chrome, Safari, Edge, Opera */
-input::-webkit-outer-spin-button,
-input::-webkit-inner-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
-}
-
-/* Firefox */
-input[type="number"] {
-  -moz-appearance: textfield;
-}
-html,
 body {
-  margin: 0;
-  padding: 0;
-  overflow-x: hidden; /* Prevent horizontal scrolling */
+  @apply bg-white font-sans text-brand antialiased;
 }
 
-.scaling-container {
-  transform-origin: top left; /* Ensure scaling happens from the top-left corner */
-  width: 100vw; /* Make the container width 100% of the viewport */
-}
-@media not all and (min-width: 768px) {
-  input {
-    padding: 10px;
-  }
+section[id] {
+  scroll-margin-top: 6rem;
 }
 
 @layer utilities {
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
   .no-scrollbar::-webkit-scrollbar {
     display: none;
   }
-  .no-scrollbar {
-    -ms-overflow-style: none; /* IE and Edge */
-    scrollbar-width: none; /* Firefox */
-  }
-}
-
-
-.markdown > * {
-  all: revert;
 }
