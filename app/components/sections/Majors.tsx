@@ -3,37 +3,54 @@ import SectionHeading from "../ui/SectionHeading";
 import majors from "@/data/majors.json";
 import practicalExams from "@/data/practical-exams.json";
 
+const chip = [
+  "bg-blush",
+  "bg-[#F1E1FF]",
+  "bg-[#E2F0FF]",
+  "bg-[#EEFBD3]",
+  "bg-[#FFF1CC]",
+];
+
+function Track({ items, reverse = false }: { items: string[]; reverse?: boolean }) {
+  const row = (hidden: boolean) => (
+    <ul className="flex shrink-0 gap-3 pl-3" aria-hidden={hidden || undefined}>
+      {items.map((m, i) => (
+        <li
+          key={m}
+          className={`whitespace-nowrap rounded-full border-2 border-brand px-5 py-2.5 text-base font-bold shadow-pop-sm md:text-lg ${chip[i % chip.length]}`}
+        >
+          {m}
+        </li>
+      ))}
+    </ul>
+  );
+  return (
+    <div className="mask-fade-x overflow-hidden py-2">
+      <div
+        className={`flex w-max hover:[animation-play-state:paused] ${reverse ? "animate-marquee-rev" : "animate-marquee"}`}
+      >
+        {row(false)}
+        {row(true)}
+      </div>
+    </div>
+  );
+}
+
 export default function Majors() {
   return (
-    <section id="majors" className="py-20">
+    <section id="majors" className="py-20 md:py-28">
       <Container>
         <SectionHeading
           eyebrow="رشته‌ها"
+          tone="rose"
           title="رشته‌های کنکور هنر"
           subtitle="از نقاشی و گرافیک تا سینما و موسیقی؛ در انتخاب رشته و آمادگی آزمون عملی کنار شما هستیم."
         />
-        <ul className="mt-10 flex flex-wrap justify-center gap-2.5">
-          {majors.map((m) => (
-            <li
-              key={m}
-              className="rounded-full border border-lilac/50 bg-white px-4 py-2 text-sm font-medium transition hover:border-brand hover:bg-brand hover:text-white md:text-base"
-            >
-              {m}
-            </li>
-          ))}
-        </ul>
-        <h3 className="mt-14 text-center text-2xl font-bold">آزمون‌های عملی</h3>
-        <ul className="mt-6 flex flex-wrap justify-center gap-2.5">
-          {practicalExams.map((m) => (
-            <li
-              key={m}
-              className="rounded-full bg-gradient-to-l from-blush to-lilac/30 px-4 py-2 text-sm font-medium md:text-base"
-            >
-              {m}
-            </li>
-          ))}
-        </ul>
       </Container>
+      <div className="mt-12 space-y-4">
+        <Track items={majors} />
+        <Track items={practicalExams} reverse />
+      </div>
     </section>
   );
 }

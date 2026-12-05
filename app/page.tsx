@@ -1,5 +1,5 @@
 import Hero from "./components/sections/Hero";
-import Features from "./components/sections/Features";
+import Ribbon from "./components/sections/Ribbon";
 import Classes from "./components/sections/Classes";
 import Teachers from "./components/sections/Teachers";
 import Advising from "./components/sections/Advising";
@@ -12,7 +12,7 @@ export default function Home() {
   return (
     <>
       <Hero />
-      <Features />
+      <Ribbon />
       <Classes />
       <Teachers />
       <Advising />

@@ -1,11 +1,11 @@
-type Variant = "primary" | "outline" | "light";
+type Variant = "primary" | "outline" | "lime";
 
 const styles: Record<Variant, string> = {
   primary:
-    "bg-brand text-white shadow-soft hover:bg-brand-light",
+    "border-brand bg-brand text-white shadow-[4px_4px_0_0_#D18BFF] hover:shadow-[7px_7px_0_0_#D18BFF]",
   outline:
-    "border-2 border-brand text-brand hover:bg-brand hover:text-white",
-  light: "bg-white text-brand shadow-soft hover:bg-blush",
+    "border-brand bg-white text-brand shadow-pop-sm hover:shadow-pop",
+  lime: "border-brand bg-lime text-brand shadow-pop-sm hover:shadow-pop",
 };
 
 export default function ButtonLink({
@@ -24,7 +24,7 @@ export default function ButtonLink({
     <a
       href={href}
       {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-      className={`inline-flex items-center justify-center gap-2 rounded-xl px-6 py-3 text-base font-semibold transition-colors duration-200 md:text-lg ${styles[variant]} ${className}`}
+      className={`inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-2xl border-2 px-6 py-3 text-base font-bold transition duration-200 hover:-translate-x-0.5 hover:-translate-y-0.5 active:translate-x-0 active:translate-y-0 active:shadow-none md:text-lg ${styles[variant]} ${className}`}
     >
       {children}
     </a>

@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Container from "./ui/Container";
+import { Wave } from "./ui/Doodles";
 import { navItems, site } from "@/data/site";
 
 const socials = [
@@ -10,14 +11,15 @@ const socials = [
 
 export default function SiteFooter() {
   return (
-    <footer className="mt-24 bg-brand-dark text-white">
+    <footer className="relative mt-32 bg-brand-dark text-white">
+      <Wave className="absolute -top-[59px] h-[60px] w-full text-brand-dark" />
       <Container className="grid gap-10 py-14 md:grid-cols-3">
         <div>
           <div className="flex items-center gap-3">
             <div className="rounded-xl bg-white p-1.5">
               <Image src="/img/logo.webp" width={44} height={44} alt="" />
             </div>
-            <span className="text-xl font-bold">{site.name}</span>
+            <span className="text-xl font-black">{site.name}</span>
           </div>
           <p className="mt-5 leading-8 text-white/70">
             ماموریت ما ارائه‌ی تمامی خدماتی است که در سال کنکور هنر به آن نیاز
@@ -62,7 +64,7 @@ export default function SiteFooter() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label={s.label}
-                className="flex h-11 w-11 items-center justify-center rounded-xl bg-white transition hover:bg-blush"
+                className="flex h-11 w-11 items-center justify-center rounded-xl border-2 border-white bg-white transition hover:-translate-y-0.5 hover:bg-lime"
               >
                 <Image src={s.icon} width={22} height={22} alt="" />
               </a>

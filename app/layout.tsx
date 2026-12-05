@@ -13,6 +13,7 @@ const kalameh = localFont({
     { path: "../fonts/Kalameh-SemiBold.ttf", weight: "600" },
     { path: "../fonts/Kalameh-Bold.ttf", weight: "700" },
     { path: "../fonts/Kalameh-ExtraBold.ttf", weight: "800" },
+    { path: "../fonts/Kalameh-Black.ttf", weight: "900" },
   ],
   variable: "--font-kalameh",
   display: "swap",
@@ -42,6 +43,9 @@ export default function RootLayout({
   return (
     <html lang="fa" dir="rtl" className={kalameh.variable}>
       <body>
+        <noscript>
+          <style>{`.reveal{opacity:1;transform:none}`}</style>
+        </noscript>
         <SiteHeader />
         <main>{children}</main>
         <SiteFooter />
