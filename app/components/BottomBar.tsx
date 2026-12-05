@@ -19,27 +19,11 @@ export default function BottomBar() {
             ستون
           </div>
         </div>
-        <div className="flex gap-x-20 max-md:flex-col max-md:w-full max-md:my-10">
-          <div>
-            <LinkItems text="کنکور هنر" link="" />
-            <LinkItems text="آزمون عملی" link="" />
-            <LinkItems text="کلاس‌های ما" link="" />
-            <LinkItems text="اساتید" link="" />
-            <LinkItems text="مشاورین" link="" />
-          </div>
-          <div>
-            <LinkItems text="رتبه های برتر" link="" />
-            <LinkItems text="بلاگ" link="" />
-            <LinkItems text="فروشگاه" link="" />
-            <LinkItems text="درباره ما" link="" />
-            <LinkItems text="تماس با ما" link="" />
-          </div>
-        </div>
-        <div className="h-32 w-32 bg-thislightpurple rounded-lg"></div>
       </div>
       <div className="flex justify-center gap-7">
         <Link
-          href={""}
+          href={"mailto:Hanus1398@gmail.com"}
+          target="_blank"
           className="h-[60px] w-[60px] bg-[#4719591A] flex justify-center rounded-xl hover:bg-[#471959BF]"
         >
           <Image
@@ -51,7 +35,8 @@ export default function BottomBar() {
           />
         </Link>
         <Link
-          href={""}
+          href={"https://www.instagram.com/Hanus.artschool"}
+          target="_blank"
           className="h-[60px] w-[60px] bg-[#4719591A] flex justify-center rounded-xl hover:bg-[#471959BF]"
         >
           <Image
@@ -63,7 +48,8 @@ export default function BottomBar() {
           />
         </Link>
         <Link
-          href={""}
+          href={"https://t.me/hanus_art"}
+          target="_blank"
           className="h-[60px] w-[60px] bg-[#4719591A] flex justify-center rounded-xl items-center hover:bg-[#471959BF]"
         >
           <Image
@@ -95,16 +81,5 @@ export default function BottomBar() {
         </a>
       </div>
     </div>
-  );
-}
-function LinkItems({ text, link }: { text: string; link: string }) {
-  return (
-    <Link
-      href={link}
-      className="flex items-center gap-2 text-[30px] max-md:text-[20px] text-thislightpurple hover:text-thispurple mb-2"
-    >
-      <div className="w-1.5 h-1.5 rounded-full bg-thispurple"></div>
-      {text}
-    </Link>
   );
 }

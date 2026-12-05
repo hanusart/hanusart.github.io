@@ -11,7 +11,7 @@ export const ChannelTelegram = {
   name: "کانال تلگرام",
 };
 export const SabtName = {
-  link: "/register",
+  link: "https://t.me/hanus_art",
   name: "ثبت‌نام",
 };
 export const SabtNameClass = {
@@ -19,14 +19,14 @@ export const SabtNameClass = {
   name: "ثبت‌نام کلاس",
 };
 export const TamasBaMa = {
-  link: "/contact",
+  link: "https://t.me/hanus_art",
   name: "تماس با ما",
 };
 export const DarbareMa = {
-  link: "/about",
+  link: "https://www.instagram.com/Hanus.artschool",
   name: "درباره ما",
 };
 export const KharidPKG = {
-  link: "/classes/offline",
+  link: "https://t.me/hanus_art",
   name: "خرید پکیج",
 };

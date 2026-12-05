@@ -32,7 +32,8 @@ export default function MorefiClasses() {
 function Classes({ text, imgsrc }: { text: string; imgsrc: string }) {
   return (
     <Link
-      href={"/classes/offline"}
+      href={"https://t.me/hanus_art"}
+      target="_blank"
       className="text-thislightpurple hover:text-thispurple max-md:w-[45%]"
     >
       <div className="p-5 bg-thisextralightpurple rounded-2xl hover:bg-thispink hover:rounded-full transition-all duration-500">
